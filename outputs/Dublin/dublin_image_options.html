@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dublin post — image options</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 24px; line-height: 1.5; }
+  h1 { font-size: 22px; font-weight: 600; margin: 0 0 4px; }
+  .sub { color: #666; font-size: 14px; margin: 0 0 24px; }
+  .pick { background: #f4f4f2; border: 1px solid #e0e0db; border-radius: 8px; padding: 12px 16px; font-size: 14px; margin: 0 0 28px; }
+  .pick code { background: #fff; border: 1px solid #ddd; border-radius: 4px; padding: 1px 6px; }
+  section { margin: 0 0 36px; }
+  h2 { font-size: 17px; font-weight: 600; margin: 0 0 2px; }
+  .slotnote { color: #666; font-size: 13px; margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  @media (min-width: 900px) { .grid { grid-template-columns: repeat(6, 1fr); } }
+  .card { border: 1px solid #e0e0db; border-radius: 8px; overflow: hidden; background: #fff; display: flex; flex-direction: column; }
+  .card a { display: block; aspect-ratio: 4/3; background: #eee; }
+  .card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .meta { padding: 8px 10px; font-size: 12px; }
+  .lab { display: inline-block; font-weight: 700; background: #1d6fb8; color: #fff; border-radius: 4px; padding: 0 7px; margin-right: 6px; }
+  .prov { color: #888; }
+  .hint { color: #b06a00; font-size: 11px; display: block; margin-top: 3px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1a1a1a; color: #e8e8e8; }
+    .sub, .slotnote, .prov { color: #aaa; }
+    .pick { background: #262626; border-color: #3a3a3a; } .pick code { background: #1a1a1a; border-color: #444; }
+    .card { background: #222; border-color: #3a3a3a; }
+  }
+</style>
+</head>
+<body>
+  <h1>Dublin post — image options</h1>
+  <p class="sub">3-days-in-dublin-gateway-itinerary · 6 candidates per slot (3 Unsplash + 3 Pexels). Click any image to open it full-size.</p>
+  <div class="pick">Reply in chat with one pick per slot — e.g. <code>hero A, doors D, gaol B, howth C</code>. Want different options for a slot? Say <code>re-search gaol with "Kilmainham cells"</code>.</div>
+
+  <section>
+    <h2>Slot 1 — Hero (Trinity College Long Room)</h2>
+    <p class="slotnote">Banner image + OG image. Goes at the very top of the post.</p>
+    <div class="grid">
+      <div class="card"><a href="https://images.unsplash.com/photo-1502700807168-484a3e7889d0?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1502700807168-484a3e7889d0?q=80&w=500" loading="lazy" alt="hero A"></a><div class="meta"><span class="lab">A</span>Unsplash<br><span class="prov">Alex Block</span></div></div>
+      <div class="card"><a href="https://images.unsplash.com/photo-1509330336708-10b331f3ae6f?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1509330336708-10b331f3ae6f?q=80&w=500" loading="lazy" alt="hero B"></a><div class="meta"><span class="lab">B</span>Unsplash<br><span class="prov">Hanna May</span></div></div>
+      <div class="card"><a href="https://images.unsplash.com/photo-1488155665162-7fc8d8093d18?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1488155665162-7fc8d8093d18?q=80&w=500" loading="lazy" alt="hero C"></a><div class="meta"><span class="lab">C</span>Unsplash<br><span class="prov">Stephen Bergin</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/1296000/pexels-photo-1296000.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/1296000/pexels-photo-1296000.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="hero D"></a><div class="meta"><span class="lab">D</span>Pexels<br><span class="prov">Ann Marie Kennon</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/11890538/pexels-photo-11890538.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/11890538/pexels-photo-11890538.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="hero E"></a><div class="meta"><span class="lab">E</span>Pexels<br><span class="prov">Jonathan Cooper</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/2881370/pexels-photo-2881370.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/2881370/pexels-photo-2881370.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="hero F"></a><div class="meta"><span class="lab">F</span>Pexels<br><span class="prov">K</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Slot 2 — Day 1 figure (Merrion Square Georgian doors)</h2>
+    <p class="slotnote">Section-break image inside the Day 1 section.</p>
+    <div class="grid">
+      <div class="card"><a href="https://images.unsplash.com/photo-1532028358058-44741b59154a?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1532028358058-44741b59154a?q=80&w=500" loading="lazy" alt="doors A"></a><div class="meta"><span class="lab">A</span>Unsplash<br><span class="prov">Robert Anasch</span></div></div>
+      <div class="card"><a href="https://images.unsplash.com/photo-1779372372057-e5b58c5d3f81?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1779372372057-e5b58c5d3f81?q=80&w=500" loading="lazy" alt="doors B"></a><div class="meta"><span class="lab">B</span>Unsplash<br><span class="prov">Jonathan Borba</span></div></div>
+      <div class="card"><a href="https://images.unsplash.com/photo-1775226125881-0993db9703a4?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1775226125881-0993db9703a4?q=80&w=500" loading="lazy" alt="doors C"></a><div class="meta"><span class="lab">C</span>Unsplash<br><span class="prov">Gérard Griffay</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/422844/dublin-famous-colorful-doors-422844.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/422844/dublin-famous-colorful-doors-422844.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="doors D"></a><div class="meta"><span class="lab">D</span>Pexels<br><span class="prov">ClickerHappy</span><span class="hint">filename: dublin colorful doors</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/2416654/pexels-photo-2416654.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/2416654/pexels-photo-2416654.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="doors E"></a><div class="meta"><span class="lab">E</span>Pexels<br><span class="prov">Lukas Kloeppel</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/37623577/pexels-photo-37623577.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/37623577/pexels-photo-37623577.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="doors F"></a><div class="meta"><span class="lab">F</span>Pexels<br><span class="prov">Ben Prater</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Slot 3 — Day 2 figure (Kilmainham Gaol interior)</h2>
+    <p class="slotnote">Section-break image inside the Day 2 section.</p>
+    <div class="grid">
+      <div class="card"><a href="https://images.unsplash.com/photo-1644955508643-e7b550b1ef51?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1644955508643-e7b550b1ef51?q=80&w=500" loading="lazy" alt="gaol A"></a><div class="meta"><span class="lab">A</span>Unsplash<br><span class="prov">Alexandra Mitache</span></div></div>
+      <div class="card"><a href="https://images.unsplash.com/photo-1565882135296-49e76ca5b2fd?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1565882135296-49e76ca5b2fd?q=80&w=500" loading="lazy" alt="gaol B"></a><div class="meta"><span class="lab">B</span>Unsplash<br><span class="prov">Gadiel Lazcano</span></div></div>
+      <div class="card"><a href="https://images.unsplash.com/photo-1660558858884-1ef9afc3f682?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1660558858884-1ef9afc3f682?q=80&w=500" loading="lazy" alt="gaol C"></a><div class="meta"><span class="lab">C</span>Unsplash<br><span class="prov">Nir Himi</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/7438901/pexels-photo-7438901.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/7438901/pexels-photo-7438901.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="gaol D"></a><div class="meta"><span class="lab">D</span>Pexels<br><span class="prov">Estella</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/35171079/pexels-photo-35171079.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/35171079/pexels-photo-35171079.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="gaol E"></a><div class="meta"><span class="lab">E</span>Pexels<br><span class="prov">atelierbyvineeth</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/428613/dublin-tourism-building-flags-428613.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/428613/dublin-tourism-building-flags-428613.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="gaol F"></a><div class="meta"><span class="lab">F</span>Pexels<br><span class="prov">ClickerHappy</span><span class="hint">filename: tourism/flags — maybe not the cells</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Slot 4 — Day 3 figure (Howth cliff / coast)</h2>
+    <p class="slotnote">Section-break image inside the Day 3 section.</p>
+    <div class="grid">
+      <div class="card"><a href="https://images.unsplash.com/photo-1557843961-b589ce207737?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1557843961-b589ce207737?q=80&w=500" loading="lazy" alt="howth A"></a><div class="meta"><span class="lab">A</span>Unsplash<br><span class="prov">Sylvia Szekely</span></div></div>
+      <div class="card"><a href="https://images.unsplash.com/photo-1709586660449-310a0b49d712?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1709586660449-310a0b49d712?q=80&w=500" loading="lazy" alt="howth B"></a><div class="meta"><span class="lab">B</span>Unsplash<br><span class="prov">Kat Kelley</span></div></div>
+      <div class="card"><a href="https://images.unsplash.com/photo-1621976066620-b42d6c56cf24?q=80&w=1080" target="_blank"><img src="https://images.unsplash.com/photo-1621976066620-b42d6c56cf24?q=80&w=500" loading="lazy" alt="howth C"></a><div class="meta"><span class="lab">C</span>Unsplash<br><span class="prov">Davide Boscolo</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/15885605/pexels-photo-15885605.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/15885605/pexels-photo-15885605.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="howth D"></a><div class="meta"><span class="lab">D</span>Pexels<br><span class="prov">Joaquin Carfagna</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/15885492/pexels-photo-15885492.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/15885492/pexels-photo-15885492.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="howth E"></a><div class="meta"><span class="lab">E</span>Pexels<br><span class="prov">Joaquin Carfagna</span></div></div>
+      <div class="card"><a href="https://images.pexels.com/photos/15885494/pexels-photo-15885494.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" target="_blank"><img src="https://images.pexels.com/photos/15885494/pexels-photo-15885494.jpeg?auto=compress&cs=tinysrgb&h=400" loading="lazy" alt="howth F"></a><div class="meta"><span class="lab">F</span>Pexels<br><span class="prov">Joaquin Carfagna</span></div></div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,96 @@
+name: kiwi-enricher
+
+# Deterministic, zero-token refresh of treverra-DEV's search_cache.
+# Daily self-gated cron: every run refreshes only corridors whose newest
+# north_america cache row is >= cadence_days (10) stale, so the effective
+# per-corridor cadence is exactly 10 days. A failed run self-heals tomorrow.
+#
+# HARD GUARD: writes target treverra-dev (cxqcdjbuxetwecztmkxe) only. Never prod.
+
+on:
+  schedule:
+    # 09:17 UTC ≈ 06:17 America/Argentina. Off the hour to avoid contention.
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+    inputs:
+      corridor:
+        description: "Single corridor IATA to run (blank = full self-gated sweep)"
+        required: false
+        default: ""
+
+# contents: write is best-effort, only to append the runs.log ledger back.
+permissions:
+  contents: write
+
+concurrency:
+  group: kiwi-enricher
+  cancel-in-progress: false
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: tools/kiwi-enricher
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Run enricher
+        env:
+          SUPABASE_DEV_DB_URL: ${{ secrets.SUPABASE_DEV_DB_URL }}
+          SUPABASE_DEV_URL: ${{ secrets.SUPABASE_DEV_URL }}
+          SUPABASE_DEV_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_DEV_SERVICE_ROLE_KEY }}
+        run: |
+          CORRIDOR="${{ github.event.inputs.corridor }}"
+          if [ -n "$CORRIDOR" ]; then
+            echo "::notice::Manual single-corridor run: $CORRIDOR"
+            python -m kiwi_enricher.orchestrate --corridor "$CORRIDOR" --execute
+          else
+            echo "::notice::Self-gated sweep"
+            python -m kiwi_enricher.orchestrate --execute
+          fi
+
+      - name: Show + summarize runs.log
+        if: always()
+        run: |
+          echo "### kiwi-enricher run" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f runs.log ]; then
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            tail -n 5 runs.log >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            echo "--- runs.log (tail) ---"; tail -n 5 runs.log
+          else
+            echo "(no runs.log produced)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload run artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kiwi-enricher-runlog
+          path: tools/kiwi-enricher/runs.log
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Persist runs.log ledger (best-effort)
+        if: always()
+        continue-on-error: true
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          if git diff --quiet -- tools/kiwi-enricher/runs.log; then
+            echo "runs.log unchanged — nothing to commit"
+            exit 0
+          fi
+          git config user.name  "kiwi-enricher-bot"
+          git config user.email "kiwi-enricher-bot@users.noreply.github.com"
+          git add tools/kiwi-enricher/runs.log
+          git commit -m "chore(kiwi-enricher): append run ledger [skip ci]"
+          git push

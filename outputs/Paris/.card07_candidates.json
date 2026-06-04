@@ -1,0 +1,77 @@
+{
+  "draft": "/sessions/beautiful-bold-franklin/mnt/Treverra/outputs/Paris/orly-vs-cdg-value-trip_draft_polished.md",
+  "city": "Paris",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/beautiful-bold-franklin/mnt/Treverra/outputs/Paris/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "A Metro Line 14 train at the Aéroport d'Orly station platform",
+      "caption": "Metro Line 14 at Aéroport d'Orly — a direct ride to Châtelet in about 25 minutes.",
+      "query": "Paris metro line train roport",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1581262208435-41726149a759?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1581262208435-41726149a759?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Louis Paulin",
+          "photographer_url": "https://unsplash.com/@louispaulin",
+          "credit": "Photo by Louis Paulin on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/9g5ZkMQdqMg/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1731780015331-ec3fcc86c851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1731780015331-ec3fcc86c851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "The Now Time",
+          "photographer_url": "https://unsplash.com/@thenowtime",
+          "credit": "Photo by The Now Time on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/61l848DGxLY/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1547212234-09f28c095d50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1547212234-09f28c095d50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Anastasia Zhenina",
+          "photographer_url": "https://unsplash.com/@disguise_truth",
+          "credit": "Photo by Anastasia Zhenina on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/fgu-ybwWnIk/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/29731398/pexels-photo-29731398.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/29731398/pexels-photo-29731398.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Artūras Kokorevas",
+          "photographer_url": "https://www.pexels.com/@kokorevas",
+          "credit": "Photo by Artūras Kokorevas on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/28100932/pexels-photo-28100932.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/28100932/pexels-photo-28100932.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Christine Blanchet",
+          "photographer_url": "https://www.pexels.com/@christine-blanchet-817371637",
+          "credit": "Photo by Christine Blanchet on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37758971/pexels-photo-37758971.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37758971/pexels-photo-37758971.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Lewis Bedar",
+          "photographer_url": "https://www.pexels.com/@lewis-bedar-2161633421",
+          "credit": "Photo by Lewis Bedar on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

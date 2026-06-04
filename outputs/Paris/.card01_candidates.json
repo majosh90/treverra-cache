@@ -1,0 +1,257 @@
+{
+  "draft": "/sessions/beautiful-bold-franklin/mnt/Treverra/outputs/Paris/3-days-in-paris-via-orly_draft_polished.md",
+  "city": "Paris",
+  "slot_count": 4,
+  "contact_sheet": "/sessions/beautiful-bold-franklin/mnt/Treverra/outputs/Paris/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "A Metro Line 14 train at the Aéroport d'Orly station platform",
+      "caption": "Metro Line 14 at Aéroport d'Orly — direct to Châtelet in about 25 minutes.",
+      "query": "Paris metro line train roport",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1581262208435-41726149a759?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1581262208435-41726149a759?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Louis Paulin",
+          "photographer_url": "https://unsplash.com/@louispaulin",
+          "credit": "Photo by Louis Paulin on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/9g5ZkMQdqMg/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1731780015331-ec3fcc86c851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1731780015331-ec3fcc86c851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "The Now Time",
+          "photographer_url": "https://unsplash.com/@thenowtime",
+          "credit": "Photo by The Now Time on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/61l848DGxLY/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1547212234-09f28c095d50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1547212234-09f28c095d50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Anastasia Zhenina",
+          "photographer_url": "https://unsplash.com/@disguise_truth",
+          "credit": "Photo by Anastasia Zhenina on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/fgu-ybwWnIk/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMG1ldHJvJTIwbGluZSUyMHRyYWluJTIwcm9wb3J0fGVufDB8MHx8fDE3ODA0ODU0MDl8MA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/29731398/pexels-photo-29731398.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/29731398/pexels-photo-29731398.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Artūras Kokorevas",
+          "photographer_url": "https://www.pexels.com/@kokorevas",
+          "credit": "Photo by Artūras Kokorevas on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/28100932/pexels-photo-28100932.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/28100932/pexels-photo-28100932.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Christine Blanchet",
+          "photographer_url": "https://www.pexels.com/@christine-blanchet-817371637",
+          "credit": "Photo by Christine Blanchet on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37758971/pexels-photo-37758971.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37758971/pexels-photo-37758971.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Lewis Bedar",
+          "photographer_url": "https://www.pexels.com/@lewis-bedar-2161633421",
+          "credit": "Photo by Lewis Bedar on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-0",
+      "type": "figure",
+      "figureIndex": 0,
+      "alt": "The Seine quais and Île de la Cité with Notre-Dame's towers, Paris",
+      "caption": "The Seine quais by the Île de la Cité, best walked before the morning crowds arrive.",
+      "query": "Paris seine quais cit notre-dame's",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMHNlaW5lJTIwcXVhaXMlMjBjaXQlMjBub3RyZS1kYW1lJTI3c3xlbnwwfDB8fHwxNzgwNDg1NDEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMHNlaW5lJTIwcXVhaXMlMjBjaXQlMjBub3RyZS1kYW1lJTI3c3xlbnwwfDB8fHwxNzgwNDg1NDEwfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Léonard Cotte",
+          "photographer_url": "https://unsplash.com/@ettocl",
+          "credit": "Photo by Léonard Cotte on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/R5scocnOOdM/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMHNlaW5lJTIwcXVhaXMlMjBjaXQlMjBub3RyZS1kYW1lJTI3c3xlbnwwfDB8fHwxNzgwNDg1NDEwfDA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMHNlaW5lJTIwcXVhaXMlMjBjaXQlMjBub3RyZS1kYW1lJTI3c3xlbnwwfDB8fHwxNzgwNDg1NDEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMHNlaW5lJTIwcXVhaXMlMjBjaXQlMjBub3RyZS1kYW1lJTI3c3xlbnwwfDB8fHwxNzgwNDg1NDEwfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Chris Karidis",
+          "photographer_url": "https://unsplash.com/@chriskaridis",
+          "credit": "Photo by Chris Karidis on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/nnzkZNYWHaU/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMHNlaW5lJTIwcXVhaXMlMjBjaXQlMjBub3RyZS1kYW1lJTI3c3xlbnwwfDB8fHwxNzgwNDg1NDEwfDA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1550340499-a6c60fc8287c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMHNlaW5lJTIwcXVhaXMlMjBjaXQlMjBub3RyZS1kYW1lJTI3c3xlbnwwfDB8fHwxNzgwNDg1NDEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1550340499-a6c60fc8287c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMHNlaW5lJTIwcXVhaXMlMjBjaXQlMjBub3RyZS1kYW1lJTI3c3xlbnwwfDB8fHwxNzgwNDg1NDEwfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Alexander Kagan",
+          "photographer_url": "https://unsplash.com/@allewollenalex",
+          "credit": "Photo by Alexander Kagan on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/t9Td0zfDTwI/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMHNlaW5lJTIwcXVhaXMlMjBjaXQlMjBub3RyZS1kYW1lJTI3c3xlbnwwfDB8fHwxNzgwNDg1NDEwfDA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/32757426/pexels-photo-32757426.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/32757426/pexels-photo-32757426.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Céline  |",
+          "photographer_url": "https://www.pexels.com/@celine-3776818",
+          "credit": "Photo by Céline  | on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33935421/pexels-photo-33935421.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33935421/pexels-photo-33935421.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Marija Piliskic",
+          "photographer_url": "https://www.pexels.com/@marija-piliskic-2155438514",
+          "credit": "Photo by Marija Piliskic on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34032978/pexels-photo-34032978.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34032978/pexels-photo-34032978.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Gheorghe Lupan",
+          "photographer_url": "https://www.pexels.com/@gheorghe-lupan-2152308652",
+          "credit": "Photo by Gheorghe Lupan on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-1",
+      "type": "figure",
+      "figureIndex": 1,
+      "alt": "People sitting along the banks of the Canal Saint-Martin, Paris",
+      "caption": "Canal Saint-Martin at apéro hour, where Parisians gather along the water instead of the Seine.",
+      "query": "Paris people sitting along banks",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/2239471/pexels-photo-2239471.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/2239471/pexels-photo-2239471.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Matt Hardy",
+          "photographer_url": "https://www.pexels.com/@matthardy",
+          "credit": "Photo by Matt Hardy on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/20413534/pexels-photo-20413534.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/20413534/pexels-photo-20413534.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Alejandro Aznar",
+          "photographer_url": "https://www.pexels.com/@alejandro-aznar-155337093",
+          "credit": "Photo by Alejandro Aznar on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/623833/pexels-photo-623833.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/623833/pexels-photo-623833.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "carlos",
+          "photographer_url": "https://www.pexels.com/@carlos-78082",
+          "credit": "Photo by carlos on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "The gardens and palace facade of Versailles in morning light",
+      "caption": "The gardens of Versailles early, before the day-trip crowds — an easy RER C ride from central Paris.",
+      "query": "Paris gardens palace facade versailles",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1706192878987-f893eb8cd632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMGdhcmRlbnMlMjBwYWxhY2UlMjBmYWNhZGUlMjB2ZXJzYWlsbGVzfGVufDB8MHx8fDE3ODA0ODU0MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1706192878987-f893eb8cd632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMGdhcmRlbnMlMjBwYWxhY2UlMjBmYWNhZGUlMjB2ZXJzYWlsbGVzfGVufDB8MHx8fDE3ODA0ODU0MTB8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Tharun Thejus",
+          "photographer_url": "https://unsplash.com/@tharunthejusjp",
+          "credit": "Photo by Tharun Thejus on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/RRfQNEGNYa8/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYXJpcyUyMGdhcmRlbnMlMjBwYWxhY2UlMjBmYWNhZGUlMjB2ZXJzYWlsbGVzfGVufDB8MHx8fDE3ODA0ODU0MTB8MA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1556716740-b10efdb832f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMGdhcmRlbnMlMjBwYWxhY2UlMjBmYWNhZGUlMjB2ZXJzYWlsbGVzfGVufDB8MHx8fDE3ODA0ODU0MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1556716740-b10efdb832f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMGdhcmRlbnMlMjBwYWxhY2UlMjBmYWNhZGUlMjB2ZXJzYWlsbGVzfGVufDB8MHx8fDE3ODA0ODU0MTB8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Anthony Choren",
+          "photographer_url": "https://unsplash.com/@tony_cm__",
+          "credit": "Photo by Anthony Choren on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/WU1RbgzDoAs/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYXJpcyUyMGdhcmRlbnMlMjBwYWxhY2UlMjBmYWNhZGUlMjB2ZXJzYWlsbGVzfGVufDB8MHx8fDE3ODA0ODU0MTB8MA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1629720638187-3312d579d7f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMGdhcmRlbnMlMjBwYWxhY2UlMjBmYWNhZGUlMjB2ZXJzYWlsbGVzfGVufDB8MHx8fDE3ODA0ODU0MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1629720638187-3312d579d7f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMGdhcmRlbnMlMjBwYWxhY2UlMjBmYWNhZGUlMjB2ZXJzYWlsbGVzfGVufDB8MHx8fDE3ODA0ODU0MTB8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "XAVIER PHOTOGRAPHY",
+          "photographer_url": "https://unsplash.com/@xavierqu",
+          "credit": "Photo by XAVIER PHOTOGRAPHY on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/2VHL_5PilCg/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYXJpcyUyMGdhcmRlbnMlMjBwYWxhY2UlMjBmYWNhZGUlMjB2ZXJzYWlsbGVzfGVufDB8MHx8fDE3ODA0ODU0MTB8MA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/32649622/pexels-photo-32649622.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/32649622/pexels-photo-32649622.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Patricia Bozan",
+          "photographer_url": "https://www.pexels.com/@patricia-bozan-2151752743",
+          "credit": "Photo by Patricia Bozan on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17283209/pexels-photo-17283209.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17283209/pexels-photo-17283209.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Kirandeep Singh Walia",
+          "photographer_url": "https://www.pexels.com/@kirandeepsingh",
+          "credit": "Photo by Kirandeep Singh Walia on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/32649645/pexels-photo-32649645.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/32649645/pexels-photo-32649645.jpeg?auto=compress&cs=tinysrgb&dpr=1&fit=crop&h=200&w=280",
+          "photographer": "Patricia Bozan",
+          "photographer_url": "https://www.pexels.com/@patricia-bozan-2151752743",
+          "credit": "Photo by Patricia Bozan on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

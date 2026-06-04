@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import httpx; print\\('httpx', httpx.__version__\\)\")",
+      "Bash(python3 -c \"import psycopg2; print\\('psycopg2 ok'\\)\")",
+      "Bash(python3 -c \"import yaml; print\\('yaml ok'\\)\")",
+      "Bash(python3 -c \"import psycopg; print\\('psycopg3 ok'\\)\")",
+      "Bash(python3 -m kiwi_enricher.mcp_client --selftest)",
+      "Bash(python3 -m kiwi_enricher.mcp_client --selftest --skip-live)",
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\('kiwi_enricher/mcp_client.py'\\).read\\(\\)\\); print\\('mcp_client.py compiles OK'\\)\")",
+      "Bash(pip3 install *)",
+      "Bash(python3 -c \"import yaml; print\\('yaml', yaml.__version__\\)\")"
+    ]
+  }
+}
