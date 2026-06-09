@@ -8,11 +8,14 @@
  * before trusting it for real writes.
  *
  * Usage:
- *   node import-post.js <path-to-polished-draft.md> [--dry-run] [--yes] [--env dev|prod]
+ *   node import-post.js <path-to-polished-draft.md> [--dry-run] [--yes] [--env dev|prod] [--publish-at <ISO>]
  *
- *   --dry-run   Validate + slug-check only. No DB writes. (skills always run this first)
- *   --yes       Auto-accept an existing-slug overwrite (no interactive prompt).
- *   --env       Target environment. Defaults to dev. prod requires retyping the project name.
+ *   --dry-run      Validate + slug-check only. No DB writes. (skills always run this first)
+ *   --yes          Auto-accept an existing-slug overwrite (no interactive prompt).
+ *   --env          Target environment. Defaults to dev. prod requires retyping the project name.
+ *   --publish-at   Optional future time to schedule publishing (also reads frontmatter
+ *                  `published_at`). Bare datetimes are Argentina time, e.g. 2026-06-15T09:00.
+ *                  Omit to import as a draft. Must be in the future.
  *
  * Env (.env in this directory — see .env.example):
  *   SUPABASE_DEV_URL, SUPABASE_DEV_SERVICE_ROLE_KEY
@@ -61,16 +64,41 @@ const fail = (s) => { process.stderr.write(redact(s) + '\n'); };
 
 // ---- Arg parsing -----------------------------------------------------------
 function parseArgs(argv) {
-  const args = { file: null, dryRun: false, yes: false, env: 'dev' };
+  const args = { file: null, dryRun: false, yes: false, env: 'dev', publishAt: null };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--dry-run') args.dryRun = true;
     else if (a === '--yes') args.yes = true;
     else if (a === '--env') args.env = (argv[++i] || '').toLowerCase();
     else if (a.startsWith('--env=')) args.env = a.slice('--env='.length).toLowerCase();
+    else if (a === '--publish-at') args.publishAt = argv[++i] || '';
+    else if (a.startsWith('--publish-at=')) args.publishAt = a.slice('--publish-at='.length);
     else if (!a.startsWith('--') && !args.file) args.file = a;
   }
   return args;
+}
+
+// Resolve an optional scheduled-publish time. Precedence: --publish-at flag,
+// then frontmatter `published_at`. A bare datetime with no timezone (e.g.
+// "2026-06-15T09:00") is interpreted as Argentina time (UTC-3, the scheduling
+// timezone); an explicit offset or Z is honored as-is. Must be in the future —
+// omit it to import as a draft, or use the admin Publish button to go live now.
+function resolvePublishAt(cliVal, fmVal) {
+  const raw = (cliVal ?? fmVal ?? '').toString().trim();
+  if (!raw) return { iso: null };
+  const bareLocal = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?$/.test(raw);
+  const d = new Date(bareLocal ? `${raw}-03:00` : raw);
+  if (Number.isNaN(d.getTime())) {
+    return {
+      error: `Invalid --publish-at value "${raw}". Use ISO 8601 — e.g. 2026-06-15T09:00 (Argentina) or 2026-06-15T12:00:00Z.`,
+    };
+  }
+  if (d.getTime() <= Date.now()) {
+    return {
+      error: `--publish-at must be in the future (got ${d.toISOString()}). Omit it to import as a draft, or use the admin Publish button to go live now.`,
+    };
+  }
+  return { iso: d.toISOString() };
 }
 
 // ---- Frontmatter parsing ---------------------------------------------------
@@ -93,6 +121,18 @@ function splitFrontmatter(raw) {
 
 function wordCount(s) {
   return (s.trim().match(/\S+/g) || []).length;
+}
+
+// Strip pipeline-report HTML comments (e.g. the POLISHER REPORT block) from the body.
+// These are working notes for the admin reviewer; they must not land in body_markdown
+// or count toward the length floor. Non-report HTML comments are left untouched.
+function stripPipelineReports(body) {
+  let stripped = 0;
+  const result = body.replace(/<!--[\s\S]*?-->[ \t]*\r?\n?/g, (m) => {
+    if (/POLISHER REPORT/i.test(m)) { stripped++; return ''; }
+    return m;
+  });
+  return { body: stripped ? result.replace(/^\s+/, '') : body, stripped };
 }
 
 // ---- Async prompt ----------------------------------------------------------
@@ -125,7 +165,8 @@ async function main() {
   }
 
   // ---- Validation step 2: Frontmatter present & parseable ----
-  const { fm, body, fmError } = splitFrontmatter(raw);
+  const { fm, body: rawBody, fmError } = splitFrontmatter(raw);
+  const { body, stripped: reportsStripped } = stripPipelineReports(rawBody);
   if (fm === null) {
     fail('✗ Frontmatter missing: draft must begin with a YAML frontmatter block delimited by ---.');
     process.exit(1);
@@ -218,6 +259,9 @@ async function main() {
     process.exit(1);
   }
 
+  if (reportsStripped) {
+    out(`Note: stripped ${reportsStripped} pipeline-report comment(s) (POLISHER REPORT) from the body before import.`);
+  }
   out('Validation: ✓ all 7 steps passed.');
 
   // ---- Slug check ----
@@ -236,6 +280,15 @@ async function main() {
   } else {
     out(`Slug check: no existing post for slug "${fm.slug}".`);
   }
+
+  // ---- Resolve optional scheduled publish time ----
+  const pub = resolvePublishAt(args.publishAt, fm.published_at);
+  if (pub.error) {
+    fail(`✗ ${pub.error}`);
+    process.exit(1);
+  }
+  const publishAt = pub.iso; // ISO string (future) or null
+  if (publishAt) out(`Publish-at: ${publishAt} (will publish automatically; hidden until then)`);
 
   // ---- Dry run stops here ----
   if (args.dryRun) {
@@ -270,8 +323,10 @@ async function main() {
   let action;
   try {
     if (existing) {
-      // Preserve id, created_at, created_by, published_at on update.
-      const { error } = await supabase.from('posts').update(postRow).eq('id', existing.id);
+      // Preserve id, created_at, created_by, and (unless --publish-at is given)
+      // the existing published_at on update.
+      const updateRow = publishAt ? { ...postRow, published_at: publishAt } : postRow;
+      const { error } = await supabase.from('posts').update(updateRow).eq('id', existing.id);
       if (error) throw new Error(`UPDATE posts failed: ${error.message}`);
       postId = existing.id;
       action = 'updated existing post';
@@ -280,7 +335,9 @@ async function main() {
         ...postRow,
         created_at: now,
         created_by: process.env.IMPORT_CREATED_BY || null,
-        published_at: null, // lands as a draft; admin clicks Publish
+        // No --publish-at → lands as a draft; admin clicks Publish or Schedule.
+        // With --publish-at → scheduled; goes live automatically at that time.
+        published_at: publishAt,
       };
       const { data, error } = await supabase.from('posts').insert(insertRow).select('id').single();
       if (error) throw new Error(`INSERT posts failed: ${error.message}`);
@@ -304,7 +361,16 @@ async function main() {
       out('Recovery: re-run this script (it is safe to repeat — posts UPDATE is idempotent and destinations are reconciled).');
       process.exit(1);
     }
-    const rows = destinations.map((iata) => ({ post_id: postId, iata_code: iata }));
+    // Stagger created_at by 1s in frontmatter order: the site derives the PRIMARY
+    // destination as the first row ordered by created_at ASC (derivePrimaryDestination.ts).
+    // A single batch insert would give every row the same timestamp and break the tie
+    // arbitrarily (the Naples-tagged-as-Rome bug, 2026-06-07).
+    const destBase = Date.now();
+    const rows = destinations.map((iata, i) => ({
+      post_id: postId,
+      iata_code: iata,
+      created_at: new Date(destBase + i * 1000).toISOString(),
+    }));
     const { error: insErr } = await supabase.from('post_destinations').insert(rows);
     if (insErr) {
       out(`✗ INSERT post_destinations failed (iatas=${destinations.join(',')}): ${insErr.message}`);
@@ -329,9 +395,13 @@ async function main() {
   out('✓ Import complete.');
   out(`Post ID: ${postId}`);
   out(`Slug: ${fm.slug}`);
-  out(`Status: draft`);
+  out(`Status: ${publishAt ? `scheduled for ${publishAt}` : 'draft'}`);
   out(`Action: ${action}`);
-  out(`Next: review and click Publish at /admin/posts/${postId}`);
+  out(
+    publishAt
+      ? `Next: review at /admin/posts/${postId} — it will publish automatically at the scheduled time.`
+      : `Next: review and click Publish (or Schedule) at /admin/posts/${postId}`,
+  );
   process.exit(0);
 }
 
