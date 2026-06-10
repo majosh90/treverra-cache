@@ -1,0 +1,327 @@
+{
+  "draft": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/weekend-in-vic-from-barcelona_draft_polished.md",
+  "city": "Vic",
+  "slot_count": 5,
+  "contact_sheet": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "Plaça Major in Vic on a Saturday market morning, embotit stalls under the vaulted arcade columns with the neo-Gothic clock tower in the background",
+      "caption": "Plaça Major on a Saturday market morning — the stalls have run on this square without interruption since the ninth century.",
+      "query": "Vic pla major saturday",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/11301884/pexels-photo-11301884.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/11301884/pexels-photo-11301884.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Break Media",
+          "photographer_url": "https://www.pexels.com/@break-media-186685971",
+          "credit": "Photo by Break Media on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17046285/pexels-photo-17046285.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17046285/pexels-photo-17046285.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Oscar Rockr",
+          "photographer_url": "https://www.pexels.com/@oscar-rockr-255750792",
+          "credit": "Photo by Oscar Rockr on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37139036/pexels-photo-37139036.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37139036/pexels-photo-37139036.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Chris J Heath",
+          "photographer_url": "https://www.pexels.com/@chris-j-heath-2160817019",
+          "credit": "Photo by Chris J Heath on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-0",
+      "type": "figure",
+      "figureIndex": 0,
+      "alt": "MEV Romanesque galleries interior viewed from the mezzanine, Vic — polychrome altarpieces and sculpture at scale",
+      "caption": "The MEV's Romanesque galleries from the mezzanine level — one of the densest concentrations of Catalan medieval religious art in Europe.",
+      "query": "Vic mev romanesque galleries interior",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1567944184511-27805d5aa8b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjBtZXYlMjByb21hbmVzcXVlJTIwZ2FsbGVyaWVzJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1567944184511-27805d5aa8b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjBtZXYlMjByb21hbmVzcXVlJTIwZ2FsbGVyaWVzJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxNnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Giancarlo Corti",
+          "photographer_url": "https://unsplash.com/@_g",
+          "credit": "Photo by Giancarlo Corti on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/wojw_dYYPYU/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjBtZXYlMjByb21hbmVzcXVlJTIwZ2FsbGVyaWVzJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxNnww"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1722499375536-c357dc4e3d90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjBtZXYlMjByb21hbmVzcXVlJTIwZ2FsbGVyaWVzJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1722499375536-c357dc4e3d90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjBtZXYlMjByb21hbmVzcXVlJTIwZ2FsbGVyaWVzJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxNnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Lothar Boris Piltz",
+          "photographer_url": "https://unsplash.com/@lotharborispiltz",
+          "credit": "Photo by Lothar Boris Piltz on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/-ZILlmoiT9o/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjBtZXYlMjByb21hbmVzcXVlJTIwZ2FsbGVyaWVzJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxNnww"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1736180613571-f7ae4e3723fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjBtZXYlMjByb21hbmVzcXVlJTIwZ2FsbGVyaWVzJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1736180613571-f7ae4e3723fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjBtZXYlMjByb21hbmVzcXVlJTIwZ2FsbGVyaWVzJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxNnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Art Institute of Chicago",
+          "photographer_url": "https://unsplash.com/@artchicago",
+          "credit": "Photo by Art Institute of Chicago on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/pE6TU9k_3eU/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjBtZXYlMjByb21hbmVzcXVlJTIwZ2FsbGVyaWVzJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxNnww"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37710696/pexels-photo-37710696.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37710696/pexels-photo-37710696.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Susanne Jutzeler, suju-foto",
+          "photographer_url": "https://www.pexels.com/@suju",
+          "credit": "Photo by Susanne Jutzeler, suju-foto on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/11279859/pexels-photo-11279859.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/11279859/pexels-photo-11279859.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Carlos Machado",
+          "photographer_url": "https://www.pexels.com/@cgoulao",
+          "credit": "Photo by Carlos Machado on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/5523181/pexels-photo-5523181.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/5523181/pexels-photo-5523181.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Michel Meuleman",
+          "photographer_url": "https://www.pexels.com/@mime",
+          "credit": "Photo by Michel Meuleman on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-1",
+      "type": "figure",
+      "figureIndex": 1,
+      "alt": "Temple Romà d'Ausa exterior, Vic — six Corinthian columns on a podium with medieval stone buildings on either side",
+      "caption": "The Temple Romà d'Ausa: a second-century Roman structure enclosed by medieval buildings until its rediscovery in 1882.",
+      "query": "Vic temple rom d'ausa exterior",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1534298540083-3e165f93e105?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjB0ZW1wbGUlMjByb20lMjBkJTI3YXVzYSUyMGV4dGVyaW9yfGVufDB8MHx8fDE3ODA5NzIyMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1534298540083-3e165f93e105?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjB0ZW1wbGUlMjByb20lMjBkJTI3YXVzYSUyMGV4dGVyaW9yfGVufDB8MHx8fDE3ODA5NzIyMTd8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Joe Cook",
+          "photographer_url": "https://unsplash.com/@joecook",
+          "credit": "Photo by Joe Cook on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/bntv2OJLpLk/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjB0ZW1wbGUlMjByb20lMjBkJTI3YXVzYSUyMGV4dGVyaW9yfGVufDB8MHx8fDE3ODA5NzIyMTd8MA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1701705994260-80d9ecd09acd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjB0ZW1wbGUlMjByb20lMjBkJTI3YXVzYSUyMGV4dGVyaW9yfGVufDB8MHx8fDE3ODA5NzIyMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1701705994260-80d9ecd09acd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjB0ZW1wbGUlMjByb20lMjBkJTI3YXVzYSUyMGV4dGVyaW9yfGVufDB8MHx8fDE3ODA5NzIyMTd8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jaye Hernandez",
+          "photographer_url": "https://unsplash.com/@jaye",
+          "credit": "Photo by Jaye Hernandez on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/MPvOy9G7pvk/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjB0ZW1wbGUlMjByb20lMjBkJTI3YXVzYSUyMGV4dGVyaW9yfGVufDB8MHx8fDE3ODA5NzIyMTd8MA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1660705630675-d66d60fdca46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjB0ZW1wbGUlMjByb20lMjBkJTI3YXVzYSUyMGV4dGVyaW9yfGVufDB8MHx8fDE3ODA5NzIyMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1660705630675-d66d60fdca46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjB0ZW1wbGUlMjByb20lMjBkJTI3YXVzYSUyMGV4dGVyaW9yfGVufDB8MHx8fDE3ODA5NzIyMTd8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "mana5280",
+          "photographer_url": "https://unsplash.com/@mana5280",
+          "credit": "Photo by mana5280 on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/-UJmJgZQwqM/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjB0ZW1wbGUlMjByb20lMjBkJTI3YXVzYSUyMGV4dGVyaW9yfGVufDB8MHx8fDE3ODA5NzIyMTd8MA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/36885011/pexels-photo-36885011.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/36885011/pexels-photo-36885011.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Roy Serafin",
+          "photographer_url": "https://www.pexels.com/@roythephotographer",
+          "credit": "Photo by Roy Serafin on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/36885012/pexels-photo-36885012.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/36885012/pexels-photo-36885012.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Roy Serafin",
+          "photographer_url": "https://www.pexels.com/@roythephotographer",
+          "credit": "Photo by Roy Serafin on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/28274470/pexels-photo-28274470.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/28274470/pexels-photo-28274470.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Diogo Digital Art",
+          "photographer_url": "https://www.pexels.com/@diogo-digital-art-52024063",
+          "credit": "Photo by Diogo Digital Art on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Catedral de Sant Pere interior, Vic — wide-angle view toward the apse showing the gold-and-bronze Sert mural cycle covering the nave walls",
+      "caption": "The Sert mural cycle in Vic's Cathedral: twenty-two compositions repainted in gold-and-bronze after the originals were destroyed in 1936.",
+      "query": "Vic catedral sant pere interior",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1647709570152-30159e2ea7ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjBjYXRlZHJhbCUyMHNhbnQlMjBwZXJlJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1647709570152-30159e2ea7ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjBjYXRlZHJhbCUyMHNhbnQlMjBwZXJlJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxN3ww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Pete F",
+          "photographer_url": "https://unsplash.com/@pete_2112",
+          "credit": "Photo by Pete F on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/kONpalK5YPI/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjBjYXRlZHJhbCUyMHNhbnQlMjBwZXJlJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxN3ww"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1676200259384-b2900d8478a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjBjYXRlZHJhbCUyMHNhbnQlMjBwZXJlJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1676200259384-b2900d8478a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjBjYXRlZHJhbCUyMHNhbnQlMjBwZXJlJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxN3ww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Leonhard Niederwimmer",
+          "photographer_url": "https://unsplash.com/@lnlnln",
+          "credit": "Photo by Leonhard Niederwimmer on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/4kB471fxQnA/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjBjYXRlZHJhbCUyMHNhbnQlMjBwZXJlJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxN3ww"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1619899783815-56c2df48c0b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjBjYXRlZHJhbCUyMHNhbnQlMjBwZXJlJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1619899783815-56c2df48c0b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjBjYXRlZHJhbCUyMHNhbnQlMjBwZXJlJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxN3ww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Mario La Pergola",
+          "photographer_url": "https://unsplash.com/@mlapergolaphoto",
+          "credit": "Photo by Mario La Pergola on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/I1vI47ouAok/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjBjYXRlZHJhbCUyMHNhbnQlMjBwZXJlJTIwaW50ZXJpb3J8ZW58MHwwfHx8MTc4MDk3MjIxN3ww"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17662023/pexels-photo-17662023.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17662023/pexels-photo-17662023.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Manuel Torres Garcia",
+          "photographer_url": "https://www.pexels.com/@matoga",
+          "credit": "Photo by Manuel Torres Garcia on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/5567952/pexels-photo-5567952.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/5567952/pexels-photo-5567952.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jo Kassis",
+          "photographer_url": "https://www.pexels.com/@jokassis",
+          "credit": "Photo by Jo Kassis on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34545803/pexels-photo-34545803.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34545803/pexels-photo-34545803.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "José Maldonado Díaz",
+          "photographer_url": "https://www.pexels.com/@jose-maldonado-diaz-789194194",
+          "credit": "Photo by José Maldonado Díaz on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-3",
+      "type": "figure",
+      "figureIndex": 3,
+      "alt": "Fuet and llonganissa de Vic at a Plaça Major xarcuteria counter, with bread and wine and arcade columns visible in the background",
+      "caption": "Fuet and llonganissa de Vic at a Plaça Major xarcuteria — the PGI-protected llonganissa is made here, cured in the microclimate of the Vic plain.",
+      "query": "Vic fuet llonganissa pla",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1654939297494-07ff43bcacee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjBmdWV0JTIwbGxvbmdhbmlzc2ElMjBwbGF8ZW58MHwwfHx8MTc4MDk3MjIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1654939297494-07ff43bcacee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjBmdWV0JTIwbGxvbmdhbmlzc2ElMjBwbGF8ZW58MHwwfHx8MTc4MDk3MjIxOHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "David Trinks",
+          "photographer_url": "https://unsplash.com/@dtrinksrph",
+          "credit": "Photo by David Trinks on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/6nuLzlc06EI/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxWaWMlMjBmdWV0JTIwbGxvbmdhbmlzc2ElMjBwbGF8ZW58MHwwfHx8MTc4MDk3MjIxOHww"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1777791323809-dbad04e55994?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjBmdWV0JTIwbGxvbmdhbmlzc2ElMjBwbGF8ZW58MHwwfHx8MTc4MDk3MjIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1777791323809-dbad04e55994?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjBmdWV0JTIwbGxvbmdhbmlzc2ElMjBwbGF8ZW58MHwwfHx8MTc4MDk3MjIxOHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Marija Zaric",
+          "photographer_url": "https://unsplash.com/@simplicity",
+          "credit": "Photo by Marija Zaric on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/cjBQPLJV-KQ/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxWaWMlMjBmdWV0JTIwbGxvbmdhbmlzc2ElMjBwbGF8ZW58MHwwfHx8MTc4MDk3MjIxOHww"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1645902718452-9c3f876978a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjBmdWV0JTIwbGxvbmdhbmlzc2ElMjBwbGF8ZW58MHwwfHx8MTc4MDk3MjIxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1645902718452-9c3f876978a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjBmdWV0JTIwbGxvbmdhbmlzc2ElMjBwbGF8ZW58MHwwfHx8MTc4MDk3MjIxOHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Markus Spiske",
+          "photographer_url": "https://unsplash.com/@markusspiske",
+          "credit": "Photo by Markus Spiske on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/VI4gODMDqEs/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxWaWMlMjBmdWV0JTIwbGxvbmdhbmlzc2ElMjBwbGF8ZW58MHwwfHx8MTc4MDk3MjIxOHww"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/8250426/pexels-photo-8250426.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/8250426/pexels-photo-8250426.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Julia Filirovska",
+          "photographer_url": "https://www.pexels.com/@filirovska",
+          "credit": "Photo by Julia Filirovska on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/8250432/pexels-photo-8250432.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/8250432/pexels-photo-8250432.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Julia Filirovska",
+          "photographer_url": "https://www.pexels.com/@filirovska",
+          "credit": "Photo by Julia Filirovska on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37044083/pexels-photo-37044083.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37044083/pexels-photo-37044083.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Ilo Frey",
+          "photographer_url": "https://www.pexels.com/@couleur",
+          "credit": "Photo by Ilo Frey on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

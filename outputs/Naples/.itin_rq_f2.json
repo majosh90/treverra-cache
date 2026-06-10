@@ -1,0 +1,78 @@
+{
+  "draft": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/5-days-naples-campania-arc_draft_polished.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Amalfi Coast towns seen from an approaching ferry",
+      "caption": "Approaching Amalfi by ferry from Salerno — the coast as it was built to be seen.",
+      "query": "Amalfi coast ferry sea view",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1632851853275-7882469dfe99?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxBbWFsZmklMjBjb2FzdCUyMGZlcnJ5JTIwc2VhJTIwdmlld3xlbnwwfDB8fHwxNzgwODY1MzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1632851853275-7882469dfe99?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxBbWFsZmklMjBjb2FzdCUyMGZlcnJ5JTIwc2VhJTIwdmlld3xlbnwwfDB8fHwxNzgwODY1MzI1fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Thomas Bormans",
+          "photographer_url": "https://unsplash.com/@thomasbormans",
+          "credit": "Photo by Thomas Bormans on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/NTLB-2WhkYw/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxBbWFsZmklMjBjb2FzdCUyMGZlcnJ5JTIwc2VhJTIwdmlld3xlbnwwfDB8fHwxNzgwODY1MzI1fDA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1598972981358-8facd0e9e256?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxBbWFsZmklMjBjb2FzdCUyMGZlcnJ5JTIwc2VhJTIwdmlld3xlbnwwfDB8fHwxNzgwODY1MzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1598972981358-8facd0e9e256?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxBbWFsZmklMjBjb2FzdCUyMGZlcnJ5JTIwc2VhJTIwdmlld3xlbnwwfDB8fHwxNzgwODY1MzI1fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Ryan Ancill",
+          "photographer_url": "https://unsplash.com/@ryanancill",
+          "credit": "Photo by Ryan Ancill on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/3Q6voKJb8vA/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxBbWFsZmklMjBjb2FzdCUyMGZlcnJ5JTIwc2VhJTIwdmlld3xlbnwwfDB8fHwxNzgwODY1MzI1fDA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1768889555534-832e393e34b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxBbWFsZmklMjBjb2FzdCUyMGZlcnJ5JTIwc2VhJTIwdmlld3xlbnwwfDB8fHwxNzgwODY1MzI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1768889555534-832e393e34b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxBbWFsZmklMjBjb2FzdCUyMGZlcnJ5JTIwc2VhJTIwdmlld3xlbnwwfDB8fHwxNzgwODY1MzI1fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Carnet de Voyage d'Alex",
+          "photographer_url": "https://unsplash.com/@alexisribeyrecarnetdevoyage",
+          "credit": "Photo by Carnet de Voyage d'Alex on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/701g-RgYL4w/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxBbWFsZmklMjBjb2FzdCUyMGZlcnJ5JTIwc2VhJTIwdmlld3xlbnwwfDB8fHwxNzgwODY1MzI1fDA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/36086986/pexels-photo-36086986.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/36086986/pexels-photo-36086986.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Magda Ehlers",
+          "photographer_url": "https://www.pexels.com/@magda-ehlers-pexels",
+          "credit": "Photo by Magda Ehlers on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/27064830/pexels-photo-27064830.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/27064830/pexels-photo-27064830.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Isaac Garcia",
+          "photographer_url": "https://www.pexels.com/@basiciggy",
+          "credit": "Photo by Isaac Garcia on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/4147763/pexels-photo-4147763.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/4147763/pexels-photo-4147763.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Tyler Shores",
+          "photographer_url": "https://www.pexels.com/@tyler-shores-1454344",
+          "credit": "Photo by Tyler Shores on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "draft": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Naples/.10things_134.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Classical sculpture gallery at the Naples National Archaeological Museum",
+      "caption": "The Farnese collection at MANN — see the museum before the ruins and Pompeii becomes legible.",
+      "query": "Museo Archeologico Nazionale Napoli galleria",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1631713215053-cc2df30dc6e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxNdXNlbyUyMEFyY2hlb2xvZ2ljbyUyME5hemlvbmFsZSUyME5hcG9saSUyMGdhbGxlcmlhfGVufDB8MHx8fDE3ODEwMzAzMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1631713215053-cc2df30dc6e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxNdXNlbyUyMEFyY2hlb2xvZ2ljbyUyME5hemlvbmFsZSUyME5hcG9saSUyMGdhbGxlcmlhfGVufDB8MHx8fDE3ODEwMzAzMzV8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Abdullah Elhariry",
+          "photographer_url": "https://unsplash.com/@hariryy12",
+          "credit": "Photo by Abdullah Elhariry on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/Cm30TyiLs_0/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxNdXNlbyUyMEFyY2hlb2xvZ2ljbyUyME5hemlvbmFsZSUyME5hcG9saSUyMGdhbGxlcmlhfGVufDB8MHx8fDE3ODEwMzAzMzV8MA",
+          "depicts": "a large room with many statues in it"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1544213456-bc37cb97df74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxNdXNlbyUyMEFyY2hlb2xvZ2ljbyUyME5hemlvbmFsZSUyME5hcG9saSUyMGdhbGxlcmlhfGVufDB8MHx8fDE3ODEwMzAzMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1544213456-bc37cb97df74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxNdXNlbyUyMEFyY2hlb2xvZ2ljbyUyME5hemlvbmFsZSUyME5hcG9saSUyMGdhbGxlcmlhfGVufDB8MHx8fDE3ODEwMzAzMzV8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Elizabeth George",
+          "photographer_url": "https://unsplash.com/@lziize",
+          "credit": "Photo by Elizabeth George on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/E_evIcvACS8/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxNdXNlbyUyMEFyY2hlb2xvZ2ljbyUyME5hemlvbmFsZSUyME5hcG9saSUyMGdhbGxlcmlhfGVufDB8MHx8fDE3ODEwMzAzMzV8MA",
+          "depicts": "people watching statue in gallery room"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1566722295977-45efd252d476?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxNdXNlbyUyMEFyY2hlb2xvZ2ljbyUyME5hemlvbmFsZSUyME5hcG9saSUyMGdhbGxlcmlhfGVufDB8MHx8fDE3ODEwMzAzMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1566722295977-45efd252d476?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxNdXNlbyUyMEFyY2hlb2xvZ2ljbyUyME5hemlvbmFsZSUyME5hcG9saSUyMGdhbGxlcmlhfGVufDB8MHx8fDE3ODEwMzAzMzV8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Martin Péchy",
+          "photographer_url": "https://unsplash.com/@martinpechy",
+          "credit": "Photo by Martin Péchy on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/rYWKrB7uSjU/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxNdXNlbyUyMEFyY2hlb2xvZ2ljbyUyME5hemlvbmFsZSUyME5hcG9saSUyMGdhbGxlcmlhfGVufDB8MHx8fDE3ODEwMzAzMzV8MA",
+          "depicts": "interior of a white and brown museum room"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/15827180/pexels-photo-15827180.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/15827180/pexels-photo-15827180.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Efrem  Efre",
+          "photographer_url": "https://www.pexels.com/@efrem-efre-2786187",
+          "credit": "Photo by Efrem  Efre on Pexels",
+          "download_location": null,
+          "depicts": "Captivating black and white photograph highlighting the architectural beauty of Galleria Umberto I in Naples, Italy."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30221937/pexels-photo-30221937.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30221937/pexels-photo-30221937.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jiří Dočkal",
+          "photographer_url": "https://www.pexels.com/@jiri-dockal-193602865",
+          "credit": "Photo by Jiří Dočkal on Pexels",
+          "download_location": null,
+          "depicts": "Architectural marvel of Galleria Umberto I in Naples with intricate ceiling and grand design."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/35492989/pexels-photo-35492989.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/35492989/pexels-photo-35492989.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Brooke Lindsay",
+          "photographer_url": "https://www.pexels.com/@brooke-lindsay-2157950691",
+          "credit": "Photo by Brooke Lindsay on Pexels",
+          "download_location": null,
+          "depicts": "Exquisite ancient Roman sculptures and decor inside Borghese Gallery, Rome, showcasing historic art."
+        },
+        {
+          "idx": 6,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Fish_Catalogue_mosaic_%2C_Naples_National_Archaeological_Museum.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Fish_Catalogue_mosaic_%2C_Naples_National_Archaeological_Museum.jpg/960px-Fish_Catalogue_mosaic_%2C_Naples_National_Archaeological_Museum.jpg",
+          "photographer": "Carole Raddato",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Fish_Catalogue_mosaic_,_Naples_National_Archaeological_Museum.jpg",
+          "credit": "Carole Raddato / Wikimedia Commons (Public domain)",
+          "license": "Public domain",
+          "download_location": null,
+          "depicts": "Fish Catalogue mosaic , Naples National Archaeological Museum — Fish Catalogue mosaic , Naples National Archaeological Museum — Fish Catalogue mosaic"
+        },
+        {
+          "idx": 7,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Octavia_minor_or_Sybil_Farnese_inv_6125_%E2%80%93_Naples_National_Archaeological_Museum_%2814820502775%29.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Octavia_minor_or_Sybil_Farnese_inv_6125_%E2%80%93_Naples_National_Archaeological_Museum_%2814820502775%29.jpg/960px-Octavia_minor_or_Sybil_Farnese_inv_6125_%E2%80%93_Naples_National_Archaeological_Museum_%2814820502775%29.jpg",
+          "photographer": "Carole Raddato from FRANKFURT, Germany",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Octavia_minor_or_Sybil_Farnese_inv_6125_%E2%80%93_Naples_National_Archaeological_Museum_(14820502775).jpg",
+          "credit": "Carole Raddato from FRANKFURT, Germany / Wikimedia Commons (CC BY-SA 2.0)",
+          "license": "CC BY-SA 2.0",
+          "download_location": null,
+          "depicts": "Octavia minor or Sybil Farnese inv 6125 – Naples National Archaeological Museum (14820502775) — Octavia minor or Sybil Farnese inv 6125 – Naples National Archaeological Museum (14820502775) — Naples National Archaeological Museum"
+        },
+        {
+          "idx": 8,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Naples_National_Archaeological_Museum_%2826730212335%29.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Naples_National_Archaeological_Museum_%2826730212335%29.jpg/960px-Naples_National_Archaeological_Museum_%2826730212335%29.jpg",
+          "photographer": "Carole Raddato from FRANKFURT, Germany",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Naples_National_Archaeological_Museum_(26730212335).jpg",
+          "credit": "Carole Raddato from FRANKFURT, Germany / Wikimedia Commons (CC BY-SA 2.0)",
+          "license": "CC BY-SA 2.0",
+          "download_location": null,
+          "depicts": "Naples National Archaeological Museum (26730212335) — Naples National Archaeological Museum (26730212335) — Naples National Archaeological Museum"
+        }
+      ]
+    }
+  ]
+}

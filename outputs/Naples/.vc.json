@@ -1,0 +1,120 @@
+{
+  "draft": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Naples/.10things_134.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-0",
+      "type": "figure",
+      "figureIndex": 0,
+      "alt": "The Veiled Christ marble sculpture in Cappella Sansevero, Naples",
+      "caption": "Sanmartino's Veiled Christ in the Cappella Sansevero — the veil is carved marble, not cloth.",
+      "query": "Cristo Velato",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1693497159317-4c2107c5aeee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxDcmlzdG8lMjBWZWxhdG98ZW58MHwwfHx8MTc4MTAzMDM3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1693497159317-4c2107c5aeee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxDcmlzdG8lMjBWZWxhdG98ZW58MHwwfHx8MTc4MTAzMDM3Nnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Simone Dinoia",
+          "photographer_url": "https://unsplash.com/@simonedna",
+          "credit": "Photo by Simone Dinoia on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/AmuS-aJtbVQ/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxDcmlzdG8lMjBWZWxhdG98ZW58MHwwfHx8MTc4MTAzMDM3Nnww",
+          "depicts": "a statue of jesus with his arms outstretched"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1693236890928-3cda7e0b3521?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxDcmlzdG8lMjBWZWxhdG98ZW58MHwwfHx8MTc4MTAzMDM3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1693236890928-3cda7e0b3521?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxDcmlzdG8lMjBWZWxhdG98ZW58MHwwfHx8MTc4MTAzMDM3Nnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Aldward Castillo",
+          "photographer_url": "https://unsplash.com/@aldwardcv31",
+          "credit": "Photo by Aldward Castillo on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/-EwtjMz8nbw/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxDcmlzdG8lMjBWZWxhdG98ZW58MHwwfHx8MTc4MTAzMDM3Nnww",
+          "depicts": "a statue of jesus holding his hands together"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1707299092148-0f38cff7f60f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxDcmlzdG8lMjBWZWxhdG98ZW58MHwwfHx8MTc4MTAzMDM3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1707299092148-0f38cff7f60f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxDcmlzdG8lMjBWZWxhdG98ZW58MHwwfHx8MTc4MTAzMDM3Nnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Lesya Tyutrina Andrey Biyanov",
+          "photographer_url": "https://unsplash.com/@lesya_t",
+          "credit": "Photo by Lesya Tyutrina Andrey Biyanov on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/5ILo89GhtpM/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxDcmlzdG8lMjBWZWxhdG98ZW58MHwwfHx8MTc4MTAzMDM3Nnww",
+          "depicts": "a man in a white robe holding a cross — Easter, Church, Priest image"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/6027579/pexels-photo-6027579.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/6027579/pexels-photo-6027579.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Howard Herdi",
+          "photographer_url": "https://www.pexels.com/@howard-herdi-3779885",
+          "credit": "Photo by Howard Herdi on Pexels",
+          "download_location": null,
+          "depicts": "Silhouette of the Christ the King monument in Lisbon, Portugal, during twilight."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/16079637/pexels-photo-16079637.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/16079637/pexels-photo-16079637.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Carlo Jünemann",
+          "photographer_url": "https://www.pexels.com/@carlo-junemann-156928830",
+          "credit": "Photo by Carlo Jünemann on Pexels",
+          "download_location": null,
+          "depicts": "View of the Cristo Rei statue in Lisbon, highlighting its iconic religious significance."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33569094/pexels-photo-33569094.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33569094/pexels-photo-33569094.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Marcelo Mora",
+          "photographer_url": "https://www.pexels.com/@marcelo-mora-203572590",
+          "credit": "Photo by Marcelo Mora on Pexels",
+          "download_location": null,
+          "depicts": "Scenic view of a statue in Cuzco, Peru with mountains and forest backdrop."
+        },
+        {
+          "idx": 6,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Cappella_Sansevero_%2815041603867%29.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Cappella_Sansevero_%2815041603867%29.jpg/960px-Cappella_Sansevero_%2815041603867%29.jpg",
+          "photographer": "David Sivyer from United Kingdom",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Cappella_Sansevero_(15041603867).jpg",
+          "credit": "David Sivyer from United Kingdom / Wikimedia Commons (CC BY-SA 2.0)",
+          "license": "CC BY-SA 2.0",
+          "download_location": null,
+          "depicts": "Cappella Sansevero (15041603867) — Cappella Sansevero (15041603867) — The Veiled Christ by Giuseppe Sanmartino"
+        },
+        {
+          "idx": 7,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Veiled_Christ_by_Antonio_Corradini_at_Bode_Museum.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Veiled_Christ_by_Antonio_Corradini_at_Bode_Museum.jpg/960px-The_Veiled_Christ_by_Antonio_Corradini_at_Bode_Museum.jpg",
+          "photographer": "Yair Haklai",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:The_Veiled_Christ_by_Antonio_Corradini_at_Bode_Museum.jpg",
+          "credit": "Yair Haklai / Wikimedia Commons (CC BY-SA 4.0)",
+          "license": "CC BY-SA 4.0",
+          "download_location": null,
+          "depicts": "The Veiled Christ by Antonio Corradini at Bode Museum — The Veiled Christ by Antonio Corradini at Bode Museum — The Veiled Christ by Antonio Corradini, fired clay at Bode Museum"
+        },
+        {
+          "idx": 8,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/BozzettoCristoVelatoSanMartino_%28cropped%29.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BozzettoCristoVelatoSanMartino_%28cropped%29.jpg/960px-BozzettoCristoVelatoSanMartino_%28cropped%29.jpg",
+          "photographer": "E. della Morte",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:BozzettoCristoVelatoSanMartino_(cropped).jpg",
+          "credit": "E. della Morte / Wikimedia Commons (CC BY-SA 3.0)",
+          "license": "CC BY-SA 3.0",
+          "download_location": null,
+          "depicts": "BozzettoCristoVelatoSanMartino (cropped) — BozzettoCristoVelatoSanMartino (cropped) — Bozzetto del Cristo Velato di Antonio Corradini - Museo nazionale di San Martino (Napoli)"
+        }
+      ]
+    }
+  ]
+}

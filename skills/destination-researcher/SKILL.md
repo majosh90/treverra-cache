@@ -5,6 +5,8 @@ description: Produce a structured destination research dossier for a Treverra bl
 
 # Destination Researcher
 
+> **Execution / model (M1, 2026-06-06).** Run this skill on **Sonnet** (in Cowork: invoke it inside a single Sonnet subagent). A trial on Valencia confirmed Sonnet runs the full workflow — including the high-judgment §7 counter-framing — at quality parity with larger models, for ~80% lower cost. No per-section model escalation is needed on current evidence; if a future run shows §7 quality slipping, escalate only §7 to a larger model. Note: Sonnet tends to over-research / over-write — accepted for now (the extra material can fuel downstream editorial directions), but watch dossier length during the next full pipeline run.
+
 ## What this skill does
 
 This skill produces a destination research dossier — the structured input contract that `editorial-planner` and `post-brief-builder` consume. A dossier is a markdown file with 11 numbered sections (10 content + 1 flagged_issues) covering everything downstream skills need to plan, scope, and draft Treverra blog posts about a destination.
@@ -16,6 +18,8 @@ The skill consumes:
 - **`destination_research_dossier_template.md`** — the output structure contract
 - **`treverra_content_templates_v2.1.md`** — the rules document (cliché filter, honest-pricing language, voice constraints)
 - **`references/research-patterns.md`** — the skill's own operational reference (per-section canonical queries, four-tier source taxonomy, IATA inference rule)
+- **`reference/evergreen-facts.md`** (M3) — cached cross-destination facts (USD→EUR/GBP, ETIAS status/fee, Schengen roster + 90/180 rule); §4 reads these instead of searching. Refreshed monthly; honor its >40-day staleness guard.
+- **`search_cache`** (Supabase `treverra-dev`, M2) — normalized flight fares the `kiwi-cache-enricher` maintains; §1 reads pricing context from here instead of scraping aggregator pages.
 - **(Optional) a `research_seed`** — freeform markdown with starter URLs, known-good sources, or competitor posts the skill should read first
 
 The skill produces:
@@ -111,11 +115,16 @@ Apply the canonical query starter set from `research-patterns.md` §3, Section 1
 - Why this destination, not the obvious alternative (specific pricing, airport accessibility, or onward-connection arguments — concrete, not generic).
 - The trip shape this gateway enables (typical flexible-traveler trip: fly into X, days in X, onward leg).
 - Who this is for (audience boundary — flexible travelers, booking 3+ weeks out, willing to take a train, etc.).
-- Pricing context (recent low / typical / peak ranges from Tier-1/Tier-2 aggregator sources, with explicit dating per `research-patterns.md` §9).
+- Pricing context (recent low / typical / peak ranges, with explicit dating per `research-patterns.md` §9).
 
-Apply the honest-pricing compliance from `research-patterns.md` §5: never write "available now," "live price," "current price." Always frame as "from $X (recent low)," "around $X based on recent searches," or "{aggregator} was showing fares from $X (date)."
+**Pricing source — read the flight cache first (M2, 2026-06-06).** Pull §1 fare context from the normalized `search_cache` in Supabase `treverra-dev` (a compact SQL summary of the `results` price field — min / median / high), NOT from scraping aggregator pages. Read the destination's cached fares AND the gateway-vs-alternative's cached fares (the alternative is almost always already cached). Cached numbers also match what the live Treverra site shows.
+- **If the destination is not yet cached** (common for fresh destinations — VLC/BRU were absent in the M2 spike): warm the cache by enriching its corridor first, or fall back to WebSearch result *summaries*.
+- **Never `web_fetch` a raw aggregator page** (KAYAK / Skyscanner / Momondo / etc.). The raw payload is ~17–32K tokens and the fare figures are already in the search summaries / cache. Hard rule.
+- **trip_type note:** the cache currently stores one-way fares — cite honestly as "from $X one-way (recent low)" unless a round-trip variant is available.
 
-**Stop rule:** pricing context with at least 2 source-tier-anchored data points AND a specific gateway-vs-alternative comparison.
+Apply the honest-pricing compliance from `research-patterns.md` §5: never write "available now," "live price," "current price." Always frame as "from $X (recent low)," "around $X based on recent searches," or "the cache showed fares from $X (date)."
+
+**Stop rule:** pricing context with at least 2 source-anchored data points (cache rows or search summaries) AND a specific gateway-vs-alternative comparison.
 
 ### Step 4: Research Section 2 (Onward connections)
 
@@ -160,7 +169,9 @@ Apply the canonical query set from `research-patterns.md` §3, Section 3, includ
 
 Required section. Aim for 200–400 words.
 
-Apply the canonical query set from `research-patterns.md` §3, Section 4. Cover at minimum:
+**Read `reference/evergreen-facts.md` first (M3, 2026-06-06).** For US→EUR/GBP FX conversion, ETIAS status/fee, and Schengen membership + the 90/180 rule, pull from that cached file instead of searching — it's refreshed monthly and keeps these consistent across dossiers (it settles the recurring ETIAS €7-vs-€20 flag: it's €20). Honor the file's >40-day staleness guard: if stale or missing, re-verify via search and flag in §11. Everything else below still needs live research.
+
+Apply the canonical query set from `research-patterns.md` §3, Section 4 (skip the FX / ETIAS / Schengen queries — those come from `evergreen-facts.md`). Cover at minimum:
 - Population (year, source).
 - Currency + rough conversion to USD (year, source).
 - Primary language(s).

@@ -1,0 +1,120 @@
+{
+  "draft": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/7-reasons-build-mexico-trip-around-oaxaca_draft_polished.md",
+  "city": "Oaxaca",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-4",
+      "type": "figure",
+      "figureIndex": 4,
+      "alt": "The carved limestone facade of Templo de Santo Domingo at golden hour, Oaxaca",
+      "caption": "The Templo de Santo Domingo facade at dusk, seen up the pedestrian Andador Macedonio Alcalá.",
+      "query": "Templo de Santo Domingo de Guzmán Oaxaca",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1660670173026-ec491dd3dd1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUZW1wbG8lMjBkZSUyMFNhbnRvJTIwRG9taW5nbyUyMGRlJTIwR3V6bSVDMyVBMW4lMjBPYXhhY2F8ZW58MHwwfHx8MTc4MTA4ODYwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1660670173026-ec491dd3dd1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUZW1wbG8lMjBkZSUyMFNhbnRvJTIwRG9taW5nbyUyMGRlJTIwR3V6bSVDMyVBMW4lMjBPYXhhY2F8ZW58MHwwfHx8MTc4MTA4ODYwMnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "ryan doyle",
+          "photographer_url": "https://unsplash.com/@rdoyle99",
+          "credit": "Photo by ryan doyle on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/kO-USq1pmR4/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUZW1wbG8lMjBkZSUyMFNhbnRvJTIwRG9taW5nbyUyMGRlJTIwR3V6bSVDMyVBMW4lMjBPYXhhY2F8ZW58MHwwfHx8MTc4MTA4ODYwMnww",
+          "depicts": "a large building with a dome and a courtyard with people walking around — The main square and cathedral in Ciudad de Oaxaca, Mexico. Made by Ryan from MagicSalesBot.com"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1675523212590-cf205ac8ad71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUZW1wbG8lMjBkZSUyMFNhbnRvJTIwRG9taW5nbyUyMGRlJTIwR3V6bSVDMyVBMW4lMjBPYXhhY2F8ZW58MHwwfHx8MTc4MTA4ODYwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1675523212590-cf205ac8ad71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUZW1wbG8lMjBkZSUyMFNhbnRvJTIwRG9taW5nbyUyMGRlJTIwR3V6bSVDMyVBMW4lMjBPYXhhY2F8ZW58MHwwfHx8MTc4MTA4ODYwMnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jorge Fernández Salas",
+          "photographer_url": "https://unsplash.com/@jorgefdezsalas",
+          "credit": "Photo by Jorge Fernández Salas on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/M0lGZK64TuQ/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUZW1wbG8lMjBkZSUyMFNhbnRvJTIwRG9taW5nbyUyMGRlJTIwR3V6bSVDMyVBMW4lMjBPYXhhY2F8ZW58MHwwfHx8MTc4MTA4ODYwMnww",
+          "depicts": "a group of people standing in front of a large building"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1641511256207-3e3ced99393e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUZW1wbG8lMjBkZSUyMFNhbnRvJTIwRG9taW5nbyUyMGRlJTIwR3V6bSVDMyVBMW4lMjBPYXhhY2F8ZW58MHwwfHx8MTc4MTA4ODYwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1641511256207-3e3ced99393e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUZW1wbG8lMjBkZSUyMFNhbnRvJTIwRG9taW5nbyUyMGRlJTIwR3V6bSVDMyVBMW4lMjBPYXhhY2F8ZW58MHwwfHx8MTc4MTA4ODYwMnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Alice Kotlyarenko",
+          "photographer_url": "https://unsplash.com/@onegrandtrip",
+          "credit": "Photo by Alice Kotlyarenko on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/rzdQcSNTCyU/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUZW1wbG8lMjBkZSUyMFNhbnRvJTIwRG9taW5nbyUyMGRlJTIwR3V6bSVDMyVBMW4lMjBPYXhhY2F8ZW58MHwwfHx8MTc4MTA4ODYwMnww",
+          "depicts": "a large building with a clock tower on top of it"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30931581/pexels-photo-30931581.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30931581/pexels-photo-30931581.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Miguel González",
+          "photographer_url": "https://www.pexels.com/@mikegles",
+          "credit": "Photo by Miguel González on Pexels",
+          "download_location": null,
+          "depicts": "The Santo Domingo de Guzmán church captured with agave plants in the foreground, Oaxaca, Mexico."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17246836/pexels-photo-17246836.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17246836/pexels-photo-17246836.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Omar Luis",
+          "photographer_url": "https://www.pexels.com/@omar-luis-577196937",
+          "credit": "Photo by Omar Luis on Pexels",
+          "download_location": null,
+          "depicts": "Stunning aerial view of Oaxaca city featuring historic architecture and vibrant streets."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/11999257/pexels-photo-11999257.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/11999257/pexels-photo-11999257.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Davis Arenas",
+          "photographer_url": "https://www.pexels.com/@carlosdetrip",
+          "credit": "Photo by Davis Arenas on Pexels",
+          "download_location": null,
+          "depicts": "Sunlit view of Santo Domingo Church in Oaxaca, Mexico with foreground agave plants."
+        },
+        {
+          "idx": 6,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Church_of_Santo_Domingo_in_Oaxaca.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Church_of_Santo_Domingo_in_Oaxaca.jpg/960px-Church_of_Santo_Domingo_in_Oaxaca.jpg",
+          "photographer": "This photo was taken by Roman Bonnefoy ( Romanceor [parlons-en]). Feel free to use my pictures, but please credit me as the author (as required by the license). An email or a message would be welcome. More free-licensed pictures on my french Wikipedia account. My website : www.romanceor.net.",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Church_of_Santo_Domingo_in_Oaxaca.jpg",
+          "credit": "This photo was taken by Roman Bonnefoy ( Romanceor [parlons-en]). Feel free to use my pictures, but please credit me as the author (as required by the license). An email or a message would be welcome. More free-licensed pictures on my french Wikipedia account. My website : www.romanceor.net. / Wikimedia Commons (CC BY-SA 4.0)",
+          "license": "CC BY-SA 4.0",
+          "download_location": null,
+          "depicts": "Church of Santo Domingo in Oaxaca — Church of Santo Domingo in Oaxaca — Church of Santo Domingo in Oaxaca"
+        },
+        {
+          "idx": 7,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Templo_de_Santo_Domingo_de_Guzm%C3%A1n-_2023.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Templo_de_Santo_Domingo_de_Guzm%C3%A1n-_2023.jpg/960px-Templo_de_Santo_Domingo_de_Guzm%C3%A1n-_2023.jpg",
+          "photographer": "nan palmero",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Templo_de_Santo_Domingo_de_Guzm%C3%A1n-_2023.jpg",
+          "credit": "nan palmero / Wikimedia Commons (CC BY 2.0)",
+          "license": "CC BY 2.0",
+          "download_location": null,
+          "depicts": "Templo de Santo Domingo de Guzmán- 2023 — Templo de Santo Domingo de Guzmán- 2023 — Oaxaca de Juárez"
+        },
+        {
+          "idx": 8,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Templo_de_Santo_Domingo_de_Guzm%C3%A1n%2C_Oaxaca-2.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Templo_de_Santo_Domingo_de_Guzm%C3%A1n%2C_Oaxaca-2.jpg/960px-Templo_de_Santo_Domingo_de_Guzm%C3%A1n%2C_Oaxaca-2.jpg",
+          "photographer": "Nanahuatl",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Templo_de_Santo_Domingo_de_Guzm%C3%A1n,_Oaxaca-2.jpg",
+          "credit": "Nanahuatl / Wikimedia Commons (CC BY-SA 4.0)",
+          "license": "CC BY-SA 4.0",
+          "download_location": null,
+          "depicts": "Templo de Santo Domingo de Guzmán, Oaxaca-2 — Templo de Santo Domingo de Guzmán, Oaxaca-2 — Church of Santo Domingo de Guzmán in Oaxaca City, Mexico."
+        }
+      ]
+    }
+  ]
+}

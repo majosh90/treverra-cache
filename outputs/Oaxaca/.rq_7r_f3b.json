@@ -1,0 +1,51 @@
+{
+  "draft": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/7-reasons-build-mexico-trip-around-oaxaca_draft_polished.md",
+  "city": "Oaxaca",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-3",
+      "type": "figure",
+      "figureIndex": 3,
+      "alt": "A weaver at a treadle loom with a wool rug in progress, Teotitlán del Valle",
+      "caption": "A treadle loom in Teotitlán del Valle, where rugs are colored with cochineal, indigo, and marigold dyes.",
+      "query": "Teotitlán del Valle Zapotec weaving",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/16864594/pexels-photo-16864594.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/16864594/pexels-photo-16864594.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Walter Alejandro",
+          "photographer_url": "https://www.pexels.com/@walter-alejandro-228509595",
+          "credit": "Photo by Walter Alejandro on Pexels",
+          "download_location": null,
+          "depicts": "Elderly woman crafting handmade rugs in Teotitlan del Valle, showcasing traditional textile art."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/13685625/pexels-photo-13685625.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/13685625/pexels-photo-13685625.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Walter Alejandro",
+          "photographer_url": "https://www.pexels.com/@walter-alejandro-228509595",
+          "credit": "Photo by Walter Alejandro on Pexels",
+          "download_location": null,
+          "depicts": "An elder artisan weaving carpets in a traditional workshop, Teotitlan del Valle, Mexico."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33702467/pexels-photo-33702467.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33702467/pexels-photo-33702467.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Anya  Juárez Tenorio",
+          "photographer_url": "https://www.pexels.com/@anya-juarez-tenorio-227888521",
+          "credit": "Photo by Anya  Juárez Tenorio on Pexels",
+          "download_location": null,
+          "depicts": "A traditional weaver showcases handmade textile techniques with authentic tools and cultural attire."
+        }
+      ]
+    }
+  ]
+}

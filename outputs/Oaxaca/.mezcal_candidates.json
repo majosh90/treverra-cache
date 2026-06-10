@@ -1,0 +1,83 @@
+{
+  "draft": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/what-is-mezcal-travelers-guide_draft_polished.md",
+  "city": "Oaxaca",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "A clay copita of mezcal poured from an unlabeled bottle, with lime and worm salt, Oaxaca",
+      "caption": "A copita of espadín mezcal in a small Oaxaca cantina — the anonymous, small-producer pour.",
+      "query": "Oaxaca clay copita mezcal poured",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1780283210284-524e0015f15e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwcG91cmVkfGVufDB8MHx8fDE3ODEwODg1MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1780283210284-524e0015f15e?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwcG91cmVkfGVufDB8MHx8fDE3ODEwODg1MzN8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Roger Ce",
+          "photographer_url": "https://unsplash.com/@roger_ce77",
+          "credit": "Photo by Roger Ce on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/MG1ac1y6Og0/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwcG91cmVkfGVufDB8MHx8fDE3ODEwODg1MzN8MA",
+          "depicts": "Rusty sign for mezcal factory valle oaxaca."
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1659145621717-762108bca1c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwcG91cmVkfGVufDB8MHx8fDE3ODEwODg1MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1659145621717-762108bca1c9?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwcG91cmVkfGVufDB8MHx8fDE3ODEwODg1MzN8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Alonso Reyes",
+          "photographer_url": "https://unsplash.com/@alonsoreyes",
+          "credit": "Photo by Alonso Reyes on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/N37XMGe1mHk/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwcG91cmVkfGVufDB8MHx8fDE3ODEwODg1MzN8MA",
+          "depicts": "a bottle and a glass of liquid on a table — Mezcal Unión from Oaxaca Mexico "
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1648528538533-269fde2f9d07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwcG91cmVkfGVufDB8MHx8fDE3ODEwODg1MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1648528538533-269fde2f9d07?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwcG91cmVkfGVufDB8MHx8fDE3ODEwODg1MzN8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Zyanya BMO",
+          "photographer_url": "https://unsplash.com/@zyan_bmo",
+          "credit": "Photo by Zyanya BMO on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/Y9TVTqiwnOs/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwcG91cmVkfGVufDB8MHx8fDE3ODEwODg1MzN8MA",
+          "depicts": "a field of green plants with mountains in the background — Sunset in the mezcalería"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33703946/pexels-photo-33703946.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33703946/pexels-photo-33703946.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Miguel González",
+          "photographer_url": "https://www.pexels.com/@mikegles",
+          "credit": "Photo by Miguel González on Pexels",
+          "download_location": null,
+          "depicts": "Rustic clay bowls stacked in a traditional Oaxaca workshop, showcasing Mexican craftsmanship."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33703944/pexels-photo-33703944.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33703944/pexels-photo-33703944.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Miguel González",
+          "photographer_url": "https://www.pexels.com/@mikegles",
+          "credit": "Photo by Miguel González on Pexels",
+          "download_location": null,
+          "depicts": "A collection of natural pigments displayed on a wooden surface in Oaxaca, México."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34222954/pexels-photo-34222954.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34222954/pexels-photo-34222954.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Angel Rkaoz",
+          "photographer_url": "https://www.pexels.com/@angel-rkaoz-505465009",
+          "credit": "Photo by Angel Rkaoz on Pexels",
+          "download_location": null,
+          "depicts": "Top-down view of a spicy mezcal cocktail garnished with lime and chili powder in a rustic Mexican setting."
+        }
+      ]
+    }
+  ]
+}

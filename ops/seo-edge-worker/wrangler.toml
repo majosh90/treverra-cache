@@ -1,0 +1,17 @@
+name = "treverra-seo-edge"
+main = "src/worker.js"
+compatibility_date = "2026-06-01"
+
+# Runs only on the blog routes. The homepage already indexes (it's the one page whose raw
+# HTML carries real content), so we leave it on the origin and keep this footprint minimal.
+routes = [
+  { pattern = "treverra.com/blog", zone_name = "treverra.com" },
+  { pattern = "treverra.com/blog/*", zone_name = "treverra.com" },
+]
+
+[vars]
+# Same dev project the live site reads (site/src/integrations/supabase/client.ts).
+SUPABASE_URL = "https://cxqcdjbuxetwecztmkxe.supabase.co"
+# PUBLIC anon/publishable key — already shipped in the SPA bundle, safe to embed here.
+SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImN4cWNkamJ1eGV0d2VjenRta3hlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYyODQzOTAsImV4cCI6MjA5MTg2MDM5MH0.pPW_ceWTgcDS5CxvAMMexGBGjMfZGME4ujOfTkJDgJs"
+SITE_ORIGIN = "https://treverra.com"

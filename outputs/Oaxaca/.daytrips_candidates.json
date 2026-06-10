@@ -1,0 +1,288 @@
+{
+  "draft": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/4-best-day-trips-from-oaxaca-city_draft_polished.md",
+  "city": "Oaxaca",
+  "slot_count": 5,
+  "contact_sheet": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "The petrified 'frozen waterfall' cliff formations at Hierve el Agua above the Oaxaca valley",
+      "caption": "Hierve el Agua's mineral cliff formations, with the spring-fed pools and the valley beyond.",
+      "query": "Oaxaca petrified 'frozen waterfall' cliff",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1562869929-0f968961b15e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBwZXRyaWZpZWQlMjAlMjdmcm96ZW4lMjB3YXRlcmZhbGwlMjclMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1562869929-0f968961b15e?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBwZXRyaWZpZWQlMjAlMjdmcm96ZW4lMjB3YXRlcmZhbGwlMjclMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMxfDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "analuisa gamboa",
+          "photographer_url": "https://unsplash.com/@anigmb",
+          "credit": "Photo by analuisa gamboa on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/owYXaC5voOk/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBwZXRyaWZpZWQlMjAlMjdmcm96ZW4lMjB3YXRlcmZhbGwlMjclMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMxfDA",
+          "depicts": "landscape photography of mountains under clear blue sky"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1562869929-3435690bb969?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBwZXRyaWZpZWQlMjAlMjdmcm96ZW4lMjB3YXRlcmZhbGwlMjclMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1562869929-3435690bb969?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBwZXRyaWZpZWQlMjAlMjdmcm96ZW4lMjB3YXRlcmZhbGwlMjclMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMxfDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "analuisa gamboa",
+          "photographer_url": "https://unsplash.com/@anigmb",
+          "credit": "Photo by analuisa gamboa on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/dROOE9P96jE/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBwZXRyaWZpZWQlMjAlMjdmcm96ZW4lMjB3YXRlcmZhbGwlMjclMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMxfDA",
+          "depicts": "green trees"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1571678067041-1ad8be8c8dfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBwZXRyaWZpZWQlMjAlMjdmcm96ZW4lMjB3YXRlcmZhbGwlMjclMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1571678067041-1ad8be8c8dfc?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBwZXRyaWZpZWQlMjAlMjdmcm96ZW4lMjB3YXRlcmZhbGwlMjclMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMxfDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "normi",
+          "photographer_url": "https://unsplash.com/@foreveraein",
+          "credit": "Photo by normi on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/UkeY2wcQUoY/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBwZXRyaWZpZWQlMjAlMjdmcm96ZW4lMjB3YXRlcmZhbGwlMjclMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMxfDA",
+          "depicts": "lake in forest — Hierve el agua"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37904583/pexels-photo-37904583.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37904583/pexels-photo-37904583.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Francisco Ibarra",
+          "photographer_url": "https://www.pexels.com/@francisco-ibarra-424993633",
+          "credit": "Photo by Francisco Ibarra on Pexels",
+          "download_location": null,
+          "depicts": "Breathtaking scenic view of Hierve el Agua's mineral formations and surrounding green hills in Oaxaca, Mexico."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/6943277/pexels-photo-6943277.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/6943277/pexels-photo-6943277.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Mikhail Nilov",
+          "photographer_url": "https://www.pexels.com/@mikhail-nilov",
+          "credit": "Photo by Mikhail Nilov on Pexels",
+          "download_location": null,
+          "depicts": "Aerial view of the natural rock formations and water pools at Hierve el Agua, Oaxaca."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/1618552/pexels-photo-1618552.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/1618552/pexels-photo-1618552.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Alan Cabello",
+          "photographer_url": "https://www.pexels.com/@alancabello",
+          "credit": "Photo by Alan Cabello on Pexels",
+          "download_location": null,
+          "depicts": "Scenic view of the unique Hierve el Agua waterfall rock formations in Mexico under a clear blue sky."
+        }
+      ]
+    },
+    {
+      "id": "figure-0",
+      "type": "figure",
+      "figureIndex": 0,
+      "alt": "Temple platforms across the main plaza at Monte Albán, Oaxaca",
+      "caption": "Monte Albán's ceremonial plaza, leveled across a mountaintop nine kilometers west of the city.",
+      "query": "Oaxaca temple platforms main plaza",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/35784848/pexels-photo-35784848.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/35784848/pexels-photo-35784848.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Daniel Arenas",
+          "photographer_url": "https://www.pexels.com/@daniel-arenas-1618870607",
+          "credit": "Photo by Daniel Arenas on Pexels",
+          "download_location": null,
+          "depicts": "Explore the ancient Zapotec ruins of Monte Albán in Oaxaca, Mexico, with scattered tourists."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/23268061/pexels-photo-23268061.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/23268061/pexels-photo-23268061.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Emilio González",
+          "photographer_url": "https://www.pexels.com/@emilio-gonzalez-663433162",
+          "credit": "Photo by Emilio González on Pexels",
+          "download_location": null,
+          "depicts": "Stunning view of Oaxaca's historic church with tourists exploring the landmark under a bright blue sky."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/23430681/pexels-photo-23430681.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/23430681/pexels-photo-23430681.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Dayana zatarain salcido",
+          "photographer_url": "https://www.pexels.com/@dayana-zatarain-salcido-1248967193",
+          "credit": "Photo by Dayana zatarain salcido on Pexels",
+          "download_location": null,
+          "depicts": "Explore the historic Zapotec site of Monte Albán with its ancient stone structures and vast open spaces."
+        }
+      ]
+    },
+    {
+      "id": "figure-1",
+      "type": "figure",
+      "figureIndex": 1,
+      "alt": "A weaver at a treadle loom with a wool rug in progress, Teotitlán del Valle",
+      "caption": "A Teotitlán del Valle workshop, where wool is dyed with cochineal and woven on treadle looms.",
+      "query": "Oaxaca weaver treadle loom wool",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/13685625/pexels-photo-13685625.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/13685625/pexels-photo-13685625.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Walter Alejandro",
+          "photographer_url": "https://www.pexels.com/@walter-alejandro-228509595",
+          "credit": "Photo by Walter Alejandro on Pexels",
+          "download_location": null,
+          "depicts": "An elder artisan weaving carpets in a traditional workshop, Teotitlan del Valle, Mexico."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/32655889/pexels-photo-32655889.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/32655889/pexels-photo-32655889.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Magda Ehlers",
+          "photographer_url": "https://www.pexels.com/@magda-ehlers-pexels",
+          "credit": "Photo by Magda Ehlers on Pexels",
+          "download_location": null,
+          "depicts": "Detailed view of a weaving loom with alpaca wool threads in an artisanal setting."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/36406667/pexels-photo-36406667.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/36406667/pexels-photo-36406667.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Amjad ali",
+          "photographer_url": "https://www.pexels.com/@amjad-ali-2159823888",
+          "credit": "Photo by Amjad ali on Pexels",
+          "download_location": null,
+          "depicts": "Close-up of hands weaving a khaddi chadar on a loom in Islampur, Pakistan."
+        }
+      ]
+    },
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Produce and prepared-food stalls at the Tlacolula Sunday market, Oaxaca",
+      "caption": "The Sunday tianguis at Tlacolula, where valley families shop for produce, mezcal, and barbacoa.",
+      "query": "Oaxaca produce prepared-food stalls tlacolula",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37683110/pexels-photo-37683110.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37683110/pexels-photo-37683110.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Diana Reyes",
+          "photographer_url": "https://www.pexels.com/@diana-reyes-227887231",
+          "credit": "Photo by Diana Reyes on Pexels",
+          "download_location": null,
+          "depicts": "A street vendor preparing and selling food at a vibrant market in Oaxaca de Juárez, Mexico."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33703904/pexels-photo-33703904.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33703904/pexels-photo-33703904.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Miguel González",
+          "photographer_url": "https://www.pexels.com/@mikegles",
+          "credit": "Photo by Miguel González on Pexels",
+          "download_location": null,
+          "depicts": "Colorful juice stand with fresh fruits and beverages in Oaxaca market."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37347201/pexels-photo-37347201.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37347201/pexels-photo-37347201.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Renata Moraes",
+          "photographer_url": "https://www.pexels.com/@moraesrenata",
+          "credit": "Photo by Renata Moraes on Pexels",
+          "download_location": null,
+          "depicts": "Street food stall with vendors preparing corn dishes in Campinas, Brazil."
+        }
+      ]
+    },
+    {
+      "id": "figure-3",
+      "type": "figure",
+      "figureIndex": 3,
+      "alt": "The spring-fed pool at the edge of the cliff at Hierve el Agua, Oaxaca",
+      "caption": "The spring-fed pool on the cliff lip at Hierve el Agua, open for a swim above the valley.",
+      "query": "Oaxaca spring-fed pool edge cliff",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1571678067041-1ad8be8c8dfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBzcHJpbmctZmVkJTIwcG9vbCUyMGVkZ2UlMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1571678067041-1ad8be8c8dfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBzcHJpbmctZmVkJTIwcG9vbCUyMGVkZ2UlMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMyfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "normi",
+          "photographer_url": "https://unsplash.com/@foreveraein",
+          "credit": "Photo by normi on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/UkeY2wcQUoY/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBzcHJpbmctZmVkJTIwcG9vbCUyMGVkZ2UlMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMyfDA",
+          "depicts": "lake in forest — Hierve el agua"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1744154894656-e093ffe95f00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBzcHJpbmctZmVkJTIwcG9vbCUyMGVkZ2UlMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1744154894656-e093ffe95f00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBzcHJpbmctZmVkJTIwcG9vbCUyMGVkZ2UlMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMyfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jorge Alberto Vega Barrera",
+          "photographer_url": "https://unsplash.com/@shot_by_pancake",
+          "credit": "Photo by Jorge Alberto Vega Barrera on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/MDif05Kb0ys/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBzcHJpbmctZmVkJTIwcG9vbCUyMGVkZ2UlMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMyfDA",
+          "depicts": "Hierve el agua rock formations with pools of water. — Hieve el agua / oaxaca"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1707738610342-accbdd20fbcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBzcHJpbmctZmVkJTIwcG9vbCUyMGVkZ2UlMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1707738610342-accbdd20fbcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBzcHJpbmctZmVkJTIwcG9vbCUyMGVkZ2UlMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMyfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Paweł Kozak",
+          "photographer_url": "https://unsplash.com/@kozi",
+          "credit": "Photo by Paweł Kozak on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/6aAh4oc3TbE/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBzcHJpbmctZmVkJTIwcG9vbCUyMGVkZ2UlMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMyfDA",
+          "depicts": "an aerial view of a beach and a body of water"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/15076133/pexels-photo-15076133.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/15076133/pexels-photo-15076133.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "García Jesus",
+          "photographer_url": "https://www.pexels.com/@garcia-jesus-417946790",
+          "credit": "Photo by García Jesus on Pexels",
+          "download_location": null,
+          "depicts": "Group of adventurers at a mountain lake with stunning views."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/6943277/pexels-photo-6943277.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/6943277/pexels-photo-6943277.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Mikhail Nilov",
+          "photographer_url": "https://www.pexels.com/@mikhail-nilov",
+          "credit": "Photo by Mikhail Nilov on Pexels",
+          "download_location": null,
+          "depicts": "Aerial view of the natural rock formations and water pools at Hierve el Agua, Oaxaca."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17061960/pexels-photo-17061960.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17061960/pexels-photo-17061960.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jorge Acre",
+          "photographer_url": "https://www.pexels.com/@jorge-acre-239933086",
+          "credit": "Photo by Jorge Acre on Pexels",
+          "download_location": null,
+          "depicts": "A breathtaking aerial view of the renowned Hierve el Agua mineral falls in Mexico."
+        }
+      ]
+    }
+  ]
+}

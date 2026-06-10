@@ -1,0 +1,237 @@
+{
+  "draft": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/sant-sadurni-danoia-day-trip-barcelona_draft_polished.md",
+  "city": "Sant Sadurni d'Anoia",
+  "slot_count": 5,
+  "contact_sheet": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "Codorníu's Puig i Cadafalch Modernista entrance pavilion, Sant Sadurní d'Anoia",
+      "caption": "Codorníu's Modernista estate entrance, designed by Puig i Cadafalch between 1902 and 1915 — architectural spectacle attached to a working cava producer.",
+      "query": "Sant Sadurni d'Anoia codorn u's puig cadafalch",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1727782379559-e322d33bde7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxTYW50JTIwU2FkdXJuaSUyMGQlMjdBbm9pYSUyMGNvZG9ybiUyMHUlMjdzJTIwcHVpZyUyMGNhZGFmYWxjaHxlbnwwfDB8fHwxNzgwOTczMDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1727782379559-e322d33bde7f?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxTYW50JTIwU2FkdXJuaSUyMGQlMjdBbm9pYSUyMGNvZG9ybiUyMHUlMjdzJTIwcHVpZyUyMGNhZGFmYWxjaHxlbnwwfDB8fHwxNzgwOTczMDM3fDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Jose Manuel Esp",
+          "photographer_url": "https://unsplash.com/@jmespiga",
+          "credit": "Photo by Jose Manuel Esp on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/fV3chl_qWY8/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxTYW50JTIwU2FkdXJuaSUyMGQlMjdBbm9pYSUyMGNvZG9ybiUyMHUlMjdzJTIwcHVpZyUyMGNhZGFmYWxjaHxlbnwwfDB8fHwxNzgwOTczMDM3fDA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1763637675793-da207ba1fe18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxTYW50JTIwU2FkdXJuaSUyMGQlMjdBbm9pYSUyMGNvZG9ybiUyMHUlMjdzJTIwcHVpZyUyMGNhZGFmYWxjaHxlbnwwfDB8fHwxNzgwOTczMDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1763637675793-da207ba1fe18?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxTYW50JTIwU2FkdXJuaSUyMGQlMjdBbm9pYSUyMGNvZG9ybiUyMHUlMjdzJTIwcHVpZyUyMGNhZGFmYWxjaHxlbnwwfDB8fHwxNzgwOTczMDM3fDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Lens Fables",
+          "photographer_url": "https://unsplash.com/@lensfables",
+          "credit": "Photo by Lens Fables on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/w-u3E9_-6s0/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxTYW50JTIwU2FkdXJuaSUyMGQlMjdBbm9pYSUyMGNvZG9ybiUyMHUlMjdzJTIwcHVpZyUyMGNhZGFmYWxjaHxlbnwwfDB8fHwxNzgwOTczMDM3fDA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1745073086480-d2be7db1ec8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxTYW50JTIwU2FkdXJuaSUyMGQlMjdBbm9pYSUyMGNvZG9ybiUyMHUlMjdzJTIwcHVpZyUyMGNhZGFmYWxjaHxlbnwwfDB8fHwxNzgwOTczMDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1745073086480-d2be7db1ec8c?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxTYW50JTIwU2FkdXJuaSUyMGQlMjdBbm9pYSUyMGNvZG9ybiUyMHUlMjdzJTIwcHVpZyUyMGNhZGFmYWxjaHxlbnwwfDB8fHwxNzgwOTczMDM3fDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Gunnar Ridderström",
+          "photographer_url": "https://unsplash.com/@gunnarridder",
+          "credit": "Photo by Gunnar Ridderström on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/OxU40d-XIos/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxTYW50JTIwU2FkdXJuaSUyMGQlMjdBbm9pYSUyMGNvZG9ybiUyMHUlMjdzJTIwcHVpZyUyMGNhZGFmYWxjaHxlbnwwfDB8fHwxNzgwOTczMDM3fDA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34580232/pexels-photo-34580232.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34580232/pexels-photo-34580232.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Miguel Rivera",
+          "photographer_url": "https://www.pexels.com/@miguel-rivera-2150485053",
+          "credit": "Photo by Miguel Rivera on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/19467393/pexels-photo-19467393.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/19467393/pexels-photo-19467393.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Oscar Ruiz",
+          "photographer_url": "https://www.pexels.com/@oscar-ruiz-326723704",
+          "credit": "Photo by Oscar Ruiz on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/14131161/pexels-photo-14131161.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/14131161/pexels-photo-14131161.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Manuel Torres Garcia",
+          "photographer_url": "https://www.pexels.com/@matoga",
+          "credit": "Photo by Manuel Torres Garcia on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-0",
+      "type": "figure",
+      "figureIndex": 0,
+      "alt": "Freixenet winery complex facade from Sant Sadurní d'Anoia station exit, station sign in foreground",
+      "caption": "Freixenet's industrial-scale complex is visible the moment you leave the station — a 2-minute walk, no taxi required.",
+      "query": "Sant Sadurni d'Anoia freixenet winery complex facade",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/11095356/pexels-photo-11095356.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/11095356/pexels-photo-11095356.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Manuel Torres Garcia",
+          "photographer_url": "https://www.pexels.com/@matoga",
+          "credit": "Photo by Manuel Torres Garcia on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34186552/pexels-photo-34186552.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34186552/pexels-photo-34186552.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Fotografías de El Puerto  de Santa María",
+          "photographer_url": "https://www.pexels.com/@fotografias-de-el-puerto-de-santa-maria-2148829485",
+          "credit": "Photo by Fotografías de El Puerto  de Santa María on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30823606/pexels-photo-30823606.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30823606/pexels-photo-30823606.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "TBD Traveller",
+          "photographer_url": "https://www.pexels.com/@tbd-traveller-2149583744",
+          "credit": "Photo by TBD Traveller on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-1",
+      "type": "figure",
+      "figureIndex": 1,
+      "alt": "Freixenet cellar tunnel with tourist train mid-tunnel, bottles stacked in brick-arched niches along both walls",
+      "caption": "Freixenet's early-20th-century cellar tunnels — the tourist train moves through working infrastructure at a scale that no tasting room replicates.",
+      "query": "Sant Sadurni d'Anoia freixenet cellar tunnel tourist",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/19367992/pexels-photo-19367992.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/19367992/pexels-photo-19367992.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Kristina Kutleša",
+          "photographer_url": "https://www.pexels.com/@kristina001",
+          "credit": "Photo by Kristina Kutleša on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/19772196/pexels-photo-19772196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/19772196/pexels-photo-19772196.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Ramon Perucho",
+          "photographer_url": "https://www.pexels.com/@rperucho",
+          "credit": "Photo by Ramon Perucho on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/16723161/pexels-photo-16723161.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/16723161/pexels-photo-16723161.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Masi",
+          "photographer_url": "https://www.pexels.com/@masi-461420600",
+          "credit": "Photo by Masi on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Codorníu underground cellar corridor, cava bottles stacked floor-to-ceiling on both walls extending to a vanishing point",
+      "caption": "Codorníu's underground tunnels extend 30 km across three storeys beneath the Puig i Cadafalch estate — the production scale that no Barcelona wine bar can communicate.",
+      "query": "Sant Sadurni d'Anoia codorn underground cellar corridor",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/19367992/pexels-photo-19367992.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/19367992/pexels-photo-19367992.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Kristina Kutleša",
+          "photographer_url": "https://www.pexels.com/@kristina001",
+          "credit": "Photo by Kristina Kutleša on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/16723161/pexels-photo-16723161.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/16723161/pexels-photo-16723161.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Masi",
+          "photographer_url": "https://www.pexels.com/@masi-461420600",
+          "credit": "Photo by Masi on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/60611/vaulted-cellar-tunnel-arches-keller-60611.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/60611/vaulted-cellar-tunnel-arches-keller-60611.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Pixabay",
+          "photographer_url": "https://www.pexels.com/@pixabay",
+          "credit": "Photo by Pixabay on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-3",
+      "type": "figure",
+      "figureIndex": 3,
+      "alt": "Chalk-limestone Penedès vineyard rows at ground level, Sant Sadurní d'Anoia roofline and Modernista tower at the horizon",
+      "caption": "The Alt Penedès chalk-limestone soils that define cava's character — the town's roofline and a Modernista tower mark the horizon in harvest-season light.",
+      "query": "Sant Sadurni d'Anoia chalk-limestone pened vineyard rows",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/9566125/pexels-photo-9566125.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/9566125/pexels-photo-9566125.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Francesco Ungaro",
+          "photographer_url": "https://www.pexels.com/@francesco-ungaro",
+          "credit": "Photo by Francesco Ungaro on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/27797396/pexels-photo-27797396.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/27797396/pexels-photo-27797396.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Julien Goettelmann",
+          "photographer_url": "https://www.pexels.com/@julien-goettelmann-44396125",
+          "credit": "Photo by Julien Goettelmann on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12049149/pexels-photo-12049149.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12049149/pexels-photo-12049149.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "joao Guerreiro",
+          "photographer_url": "https://www.pexels.com/@gunas4life",
+          "credit": "Photo by joao Guerreiro on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

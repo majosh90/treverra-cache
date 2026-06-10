@@ -1,0 +1,87 @@
+{
+  "draft": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Naples/.10things_134.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-3",
+      "type": "figure",
+      "figureIndex": 3,
+      "alt": "Preserved Roman room with mosaic floor and intact roof at Herculaneum",
+      "caption": "A Herculaneum interior — the intact roofs and beams are the case for choosing it over Pompeii.",
+      "query": "Herculaneum house",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30204964/pexels-photo-30204964.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30204964/pexels-photo-30204964.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jiří Dočkal",
+          "photographer_url": "https://www.pexels.com/@jiri-dockal-193602865",
+          "credit": "Photo by Jiří Dočkal on Pexels",
+          "download_location": null,
+          "depicts": "Vivid frescoes adorn the walls of ancient ruins in Ercolano, Italy."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30204925/pexels-photo-30204925.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30204925/pexels-photo-30204925.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jiří Dočkal",
+          "photographer_url": "https://www.pexels.com/@jiri-dockal-193602865",
+          "credit": "Photo by Jiří Dočkal on Pexels",
+          "download_location": null,
+          "depicts": "Close-up of ancient Roman columns in Pompeii, showcasing architectural grandeur."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33289741/pexels-photo-33289741.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33289741/pexels-photo-33289741.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Benni Fish",
+          "photographer_url": "https://www.pexels.com/@benni-fish-40038242",
+          "credit": "Photo by Benni Fish on Pexels",
+          "download_location": null,
+          "depicts": "View of ancient ruins in Pompeii with Mount Vesuvius in the background, Italy."
+        },
+        {
+          "idx": 3,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Casa_dei_Cervi_%28Herculaneum%29_02.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Casa_dei_Cervi_%28Herculaneum%29_02.jpg/960px-Casa_dei_Cervi_%28Herculaneum%29_02.jpg",
+          "photographer": "Bernard Gagnon",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Casa_dei_Cervi_(Herculaneum)_02.jpg",
+          "credit": "Bernard Gagnon / Wikimedia Commons (CC BY 4.0)",
+          "license": "CC BY 4.0",
+          "download_location": null,
+          "depicts": "Casa dei Cervi (Herculaneum) 02 — Casa dei Cervi (Herculaneum) 02 — House of the Deer, Herculanum, Italy"
+        },
+        {
+          "idx": 4,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Casa_dei_Cervi_%28Herculaneum%29_01.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Casa_dei_Cervi_%28Herculaneum%29_01.jpg/960px-Casa_dei_Cervi_%28Herculaneum%29_01.jpg",
+          "photographer": "Bernard Gagnon",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Casa_dei_Cervi_(Herculaneum)_01.jpg",
+          "credit": "Bernard Gagnon / Wikimedia Commons (CC BY 4.0)",
+          "license": "CC BY 4.0",
+          "download_location": null,
+          "depicts": "Casa dei Cervi (Herculaneum) 01 — Casa dei Cervi (Herculaneum) 01 — House of the Deer, Herculanum, Italy"
+        },
+        {
+          "idx": 5,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/House_of_the_Stags_Herculaneum_Cupds_racing_and_hunting_sculpted_by_Peter_Spendelowe_Lamborn.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/House_of_the_Stags_Herculaneum_Cupds_racing_and_hunting_sculpted_by_Peter_Spendelowe_Lamborn.jpg/960px-House_of_the_Stags_Herculaneum_Cupds_racing_and_hunting_sculpted_by_Peter_Spendelowe_Lamborn.jpg",
+          "photographer": "Baiardi, Ottavio Antonio, 1694-1764; Bannerman, Alexander, fl. 1730-1780; Lamborn, Peter Spendelowe, 1722-1774, and T. J. Taylor",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:House_of_the_Stags_Herculaneum_Cupds_racing_and_hunting_sculpted_by_Peter_Spendelowe_Lamborn.jpg",
+          "credit": "Baiardi, Ottavio Antonio, 1694-1764; Bannerman, Alexander, fl. 1730-1780; Lamborn, Peter Spendelowe, 1722-1774, and T. J. Taylor / Wikimedia Commons (Public domain)",
+          "license": "Public domain",
+          "download_location": null,
+          "depicts": "House of the Stags Herculaneum Cupds racing and hunting sculpted by Peter Spendelowe Lamborn — House of the Stags Herculaneum Cupds racing and hunting sculpted by Peter Spendelowe Lamborn — House of the Stags cryptoporticus Herculaneum Cupds racing and hunting sculpted by Peter Spendelowe Lamborn"
+        }
+      ]
+    }
+  ]
+}

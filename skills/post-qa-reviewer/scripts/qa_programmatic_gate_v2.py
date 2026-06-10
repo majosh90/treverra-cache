@@ -31,6 +31,16 @@ Phase F changes (preserved):
   block emitted by post-polisher.
 - strip_figure_tags / strip_images helpers.
 
+v1.2.1 (2026-06-09) — satellite false-positive fixes (first satellite batch surfaced these):
+- 4.12: `sub_shape: null` is valid for satellite-* post types (templates contract). Only
+  non-satellite types require a non-empty sub_shape.
+- 4.7: now audits body prose + frontmatter faqs[].answer only — NOT the title/meta_description
+  (a legit title epithet like the Ripoll portal's "Bible in stone" no longer false-fails).
+- _extract_notes_forbidden_phrases: proximity rule — a quoted phrase is forbidden only when an
+  avoid-cue is adjacent; phrases after a replacement cue ("use X instead") and quoted prices are
+  excluded. Stops the Rule-A translation table's sanctioned replacement ("is worth two days") and
+  approved-but-co-located terms from being swept into the forbidden set.
+
 Back-compat: check_4_10_image_markers, get_h1_title aliases preserved.
 """
 
@@ -1247,10 +1257,19 @@ def check_4_12_frontmatter_readiness(frontmatter, pipeline_stage="publish-ready"
         }
 
     # Required keys
-    required = ["slug", "title", "meta_description", "post_type", "sub_shape", "length_floor", "destinations", "tags", "faqs"]
+    required = ["slug", "title", "meta_description", "post_type", "length_floor", "destinations", "tags", "faqs"]
     for key in required:
         if key not in frontmatter or frontmatter[key] in (None, "", [], {}):
             findings.append({"issue": f"missing or empty required frontmatter key: '{key}'", "verdict": "fail"})
+    # sub_shape: the key must be present, but its value may be null ONLY for satellite post
+    # types (satellite-day-card / satellite-weekend-card carry sub_shape: null per the
+    # templates frontmatter contract). For all other types it must be a non-empty string.
+    _pt = str(frontmatter.get("post_type") or "")
+    _is_sat = _pt.startswith("satellite-")
+    if "sub_shape" not in frontmatter:
+        findings.append({"issue": "missing required frontmatter key: 'sub_shape'", "verdict": "fail"})
+    elif frontmatter.get("sub_shape") in (None, "", [], {}) and not _is_sat:
+        findings.append({"issue": "missing or empty required frontmatter key: 'sub_shape' (non-satellite types require a value)", "verdict": "fail"})
 
     # Slug format
     slug_value = frontmatter.get("slug")
@@ -1841,7 +1860,13 @@ def run_programmatic_gate(draft_path, brief_meta):
     # 4.5 now takes post_type for satellite-only stricter cliché filter.
     results.append(check_4_5_cliche_filter(draft_text, post_type=post_type))
     results.append(check_4_6_honest_pricing(draft_text))
-    results.append(check_4_7_brief_forbidden_phrases(draft_text, brief_meta["forbidden_phrases"]))
+    # 4.7 audits body prose + FAQ answers only — NOT the frontmatter title/meta_description.
+    # Scanning the title produced false-positives on legitimate title epithets (e.g. the Ripoll
+    # portal's "Bible in stone", which lives only in the frontmatter title).
+    _fm_faqs = (frontmatter.get("faqs") or []) if frontmatter else []
+    _fm_faq_answers = "\n".join(str(f.get("answer", "")) for f in _fm_faqs if isinstance(f, dict))
+    results.append(check_4_7_brief_forbidden_phrases(
+        body_no_faq + "\n\n" + _fm_faq_answers, brief_meta["forbidden_phrases"]))
     results.append(check_4_8_source_attribution(body_no_faq))
     # 4.9 now takes post_type + hub_anchor for satellite hub-IATA check
     results.append(check_4_9_flight_cta(
@@ -1912,11 +1937,30 @@ def _extract_notes_forbidden_phrases(raw):
     Single-word captures must be contentful (not a generic stopword), since 4.7
     word-boundary-matches each phrase against the draft."""
     phrases = []
+    # A quoted phrase is treated as forbidden ONLY when an avoid-cue sits immediately next to it
+    # (just before the opening quote — "avoid 'X'", "do not use 'X'" — or just after the closing
+    # quote — "'X' framing (banned)"). This proximity rule is what keeps an APPROVED term that
+    # merely shares a sentence with a ban from being swept up. Example (Ripoll brief): in
+    # "...draw-naming (the 'Bible in stone' portal), not ... 'off the beaten path' framing (banned)"
+    # only "off the beaten path" (adjacent to "banned") is forbidden — "Bible in stone" is not.
+    # Phrases after a replacement cue ("use X instead") are the sanctioned alternatives — excluded.
+    replacement_cue = re.compile(r"\b(use|instead|rather than|replace with|prefer)\b", re.IGNORECASE)
+    quote_re = re.compile(r"[\"“”']([^\"“”']{2,40})[\"“”']")
     for sent in re.split(r"(?<=[.;\n])", raw):
         if not _AVOID_CUES.search(sent):
             continue
-        for q in re.findall(r"[\"“”']([^\"“”']{2,40})[\"“”']", sent):
-            q = q.strip()
+        rc = replacement_cue.search(sent)
+        cutoff = rc.start() if rc else len(sent)
+        for m in quote_re.finditer(sent):
+            if m.start() >= cutoff:
+                continue  # sanctioned replacement, not a forbidden term
+            before = sent[max(0, m.start() - 28):m.start()]
+            after = sent[m.end():m.end() + 24]
+            if not (_AVOID_CUES.search(before) or _AVOID_CUES.search(after)):
+                continue  # no ban adjacent — an approved/quoted term, not a forbidden one
+            q = m.group(1).strip()
+            if re.search(r"[\d€$£]", q):
+                continue  # prices/numbers are not forbidden vocabulary — skip quoted figures
             words = q.split()
             if not (1 <= len(words) <= 5):
                 continue

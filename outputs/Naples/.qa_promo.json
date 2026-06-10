@@ -1,0 +1,178 @@
+[
+  {
+    "check": "4.1 Length floor",
+    "result": "pass",
+    "evidence": "1858 words (floor: 1800, delta: +58)",
+    "wc": 1858
+  },
+  {
+    "check": "4.2 Treverra gateway hook in first 150 words",
+    "result": "pass",
+    "evidence": "matched tokens: ['gateway', 'stopover', 'opening leg']",
+    "matches": [
+      "gateway",
+      "stopover",
+      "opening leg"
+    ]
+  },
+  {
+    "check": "4.2-sat Satellite voice anchor in first 150 words",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "hub_name_match": false,
+    "framing_matches": []
+  },
+  {
+    "check": "4.3 Treverra gateway hook reinforcement in body",
+    "result": "pass",
+    "evidence": "1 matches outside first 150 words: {'gateway': 1}",
+    "match_count": 1
+  },
+  {
+    "check": "4.3-sat Satellite voice anchor reinforcement in body",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "closing_section_found": false,
+    "hub_name_in_closing": false
+  },
+  {
+    "check": "4.4 Per-H2 answer blocks",
+    "result": "pass",
+    "evidence": "6 H2 sections checked",
+    "per_h2": [
+      {
+        "h2": "The two airports",
+        "wc": 41,
+        "verdict": "pass",
+        "opener": "Rome Fiumicino (FCO) is Italy's primary intercontinental hub; Naples Capodichino (NAP) is Southern Italy's busiest airpo..."
+      },
+      {
+        "h2": "The case for Rome (FCO)",
+        "wc": 40,
+        "verdict": "pass",
+        "opener": "Rome wins on price, schedule depth, and booking resilience: lower fares on most dates, far more seats when plans change,..."
+      },
+      {
+        "h2": "The case for Naples (NAP)",
+        "wc": 41,
+        "verdict": "pass",
+        "opener": "Naples wins on position: for a trip built around Pompeii, the Amalfi Coast, or the deeper south, you land at the center ..."
+      },
+      {
+        "h2": "The direct comparison",
+        "wc": 39,
+        "verdict": "pass",
+        "opener": "Run your own trip through four questions \u2014 where the trip is anchored, how many nights you have, how far out you're book..."
+      },
+      {
+        "h2": "What we recommend",
+        "wc": 39,
+        "verdict": "pass",
+        "opener": "For a Southern-Italy-anchored trip of a week or more, our recommendation is the open-jaw: fly into Naples, fly home from..."
+      },
+      {
+        "h2": "Practical notes",
+        "wc": 30,
+        "verdict": "pass",
+        "opener": "A few logistics apply whichever airport wins your booking \u2014 the train between the two cities, the airport transfers on e..."
+      }
+    ]
+  },
+  {
+    "check": "4.5 Clich\u00e9 filter",
+    "result": "pass",
+    "evidence": "no forbidden phrases found",
+    "findings": []
+  },
+  {
+    "check": "4.6 Honest pricing language",
+    "result": "pass",
+    "evidence": "no forbidden pricing phrases",
+    "findings": []
+  },
+  {
+    "check": "4.7 Brief notes-for-drafter forbidden phrases",
+    "result": "pass",
+    "evidence": "all brief-forbidden phrases absent",
+    "findings": []
+  },
+  {
+    "check": "4.8 Source attribution format",
+    "result": "info",
+    "evidence": "6 sentences flagged as candidates for reviewer to consider (heuristic, info-only)",
+    "candidates": [
+      "The numbers, from Treverra's flight search data (June 2026, one-way fares from US hubs): Rome from $194 (recent low) with a median of $339; Naples from $528 (recent low) with a median of $613.",
+      "The Naples-first argument is strongest when the south is the trip, not a side quest from Rome.\n\n## The case for Naples (NAP)\n\nNaples wins on position: for a trip built around Pompeii, the Amalfi Coast",
+      "Pompeii is 35\u201340 minutes away on the Circumvesuviana commuter line (\u20ac3.20 \u2014 EAV, 2026).",
+      "Sorrento is 55 minutes on the same line.",
+      "What it claims is narrower: when your itinerary is southern, the premium buys back your first afternoon and removes a transfer with luggage \u2014 and on the dates when Naples prices within about $150 of R",
+      "ETIAS, the EU's \u20ac20 travel authorization, is expected in late 2026 \u2014 check the official site (travel-europe.europa.eu/etias) before either airport sees you."
+    ],
+    "note": "Heuristic produces too many false positives for higher severity. Judgment gate 5.5 makes the call."
+  },
+  {
+    "check": "4.9 FlightCTA placement",
+    "result": "pass",
+    "evidence": "found: 1 paired + 0 self-closing (expected: 1); to= values: ['NAP']",
+    "paired_count": 1,
+    "self_closing_count": 0,
+    "expected": 1,
+    "to_values": [
+      "NAP"
+    ],
+    "findings": []
+  },
+  {
+    "check": "4.10 Image handling",
+    "result": "pass",
+    "evidence": "mode: polished (fm: polished, body: empty); body markers: 0; body figures: 0 open / 0 close",
+    "detected_mode": "polished",
+    "frontmatter_mode": "polished",
+    "body_mode": "empty",
+    "pipeline_stage_hint": "publish-ready",
+    "marker_count": 0,
+    "figure_count": 0,
+    "findings": []
+  },
+  {
+    "check": "4.11 Multi-destination listicle constraints",
+    "result": "n/a",
+    "evidence": "post is not a multi-destination listicle"
+  },
+  {
+    "check": "4.12 Frontmatter readiness",
+    "result": "pass",
+    "evidence": "0 finding(s)",
+    "findings": []
+  },
+  {
+    "check": "4.13 Satellite anchor count",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "h3_count": 0
+  },
+  {
+    "check": "4.14 Satellite Day-N structural cap",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "day_h2_count": 0
+  },
+  {
+    "check": "4.15 Sibling deeplink",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "link_present": false
+  },
+  {
+    "check": "4.16 Pipeline vocabulary forbidden (Rule A)",
+    "result": "pass",
+    "evidence": "no pipeline vocabulary detected in body or FAQ answers",
+    "findings": []
+  },
+  {
+    "check": "6.12 Destinations primary-first",
+    "result": "pass",
+    "evidence": "brief primary: 'NAP'; frontmatter destinations: ['NAP', 'FCO']",
+    "findings": []
+  }
+]

@@ -141,9 +141,11 @@ Substitute `{destination}` with the destination name (e.g., "Porto"). For multi-
 - `{destination} as gateway to {country}`
 - `{destination} airport size and connectivity`
 
-**Freeform follow-ups:** Once the canonical set surfaces aggregator data (KAYAK, Skyscanner, Momondo, Google Flights), targeted searches against those aggregators by route. Once the gateway-vs-alternative comparison surfaces a specific savings figure, search for that figure across booking tools to triangulate.
+**Pricing source (M2, 2026-06-06):** §1 fare context comes from the normalized `search_cache` (Supabase `treverra-dev`) FIRST — read the destination's and the gateway-vs-alternative's cached price summaries (min/median/high of the `results` price field). Only if the destination is uncached, fall back to the WebSearch *summaries* the canonical queries return (or warm the cache first). **Never `web_fetch` a raw aggregator page** (KAYAK/Skyscanner/Momondo/Google Flights) — the payload is ~17–32K tokens and the figures are already in the summaries/cache. See SKILL.md Step 3.
 
-**Stop rule:** pricing context with at least 2 source-tier-anchored data points (e.g., KAYAK + Skyscanner) AND a specific gateway-vs-alternative comparison.
+**Freeform follow-ups:** Once the cache (or canonical search summaries) surface fare figures, triangulate the gateway-vs-alternative spread across cached rows / summaries — without fetching raw aggregator HTML.
+
+**Stop rule:** pricing context with at least 2 source-anchored data points (cache rows or search summaries) AND a specific gateway-vs-alternative comparison.
 
 ### Section 2 — Onward connections
 
@@ -184,7 +186,8 @@ Substitute `{destination}` with the destination name (e.g., "Porto"). For multi-
 - `{destination} best time to visit`
 - `{destination} airport to city center transit`
 - `{country} visa requirements US passport`
-- `{country} ETIAS schedule`  (when applicable for European destinations)
+
+**From `reference/evergreen-facts.md` (M3, 2026-06-06) — do NOT search these:** USD→EUR/GBP FX, ETIAS status/fee (€20, Q4-2026), and Schengen membership + the 90/180 rule. Read the cached file and honor its >40-day staleness guard; only search if it's stale or missing. The remaining canonical queries (population, time zone, best time, airport transit) still run live.
 
 **Freeform follow-ups:** Per factual claim, verify against at least one Tier-1/Tier-2 source. Statistical claims about the destination (UNESCO listings, "Xth largest," industry rankings) require named sourcing.
 

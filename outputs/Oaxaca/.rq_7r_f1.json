@@ -1,0 +1,51 @@
+{
+  "draft": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/7-reasons-build-mexico-trip-around-oaxaca_draft_polished.md",
+  "city": "Oaxaca",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-1",
+      "type": "figure",
+      "figureIndex": 1,
+      "alt": "A clay copita of mezcal with lime and worm salt on a cantina table, Oaxaca",
+      "caption": "A copita of espadín mezcal in a local cantina — sipped slowly and neat, not as a shot.",
+      "query": "mezcal copita clay cup tasting Oaxaca",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34222954/pexels-photo-34222954.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34222954/pexels-photo-34222954.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Angel Rkaoz",
+          "photographer_url": "https://www.pexels.com/@angel-rkaoz-505465009",
+          "credit": "Photo by Angel Rkaoz on Pexels",
+          "download_location": null,
+          "depicts": "Top-down view of a spicy mezcal cocktail garnished with lime and chili powder in a rustic Mexican setting."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33703946/pexels-photo-33703946.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33703946/pexels-photo-33703946.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Miguel González",
+          "photographer_url": "https://www.pexels.com/@mikegles",
+          "credit": "Photo by Miguel González on Pexels",
+          "download_location": null,
+          "depicts": "Rustic clay bowls stacked in a traditional Oaxaca workshop, showcasing Mexican craftsmanship."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17045657/pexels-photo-17045657.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17045657/pexels-photo-17045657.png?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Gustavo  Romero Monterroza",
+          "photographer_url": "https://www.pexels.com/@gustavo-romero-monterroza-296480298",
+          "credit": "Photo by Gustavo  Romero Monterroza on Pexels",
+          "download_location": null,
+          "depicts": "Beautiful scenic view of agave fields against the backdrop of Sierra Madre mountains in Oaxaca, Mexico."
+        }
+      ]
+    }
+  ]
+}

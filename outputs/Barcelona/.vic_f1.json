@@ -1,0 +1,48 @@
+{
+  "draft": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/weekend-in-vic-from-barcelona_draft_polished.md",
+  "city": "Vic",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-1",
+      "type": "figure",
+      "figureIndex": 1,
+      "alt": "Temple Romà d'Ausa exterior, Vic — six Corinthian columns on a podium with medieval stone buildings on either side",
+      "caption": "The Temple Romà d'Ausa: a second-century Roman structure enclosed by medieval buildings until its rediscovery in 1882.",
+      "query": "Roman temple Vic Catalonia columns Ausa",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/32774794/pexels-photo-32774794.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/32774794/pexels-photo-32774794.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Mustafa Akın",
+          "photographer_url": "https://www.pexels.com/@msaimakin",
+          "credit": "Photo by Mustafa Akın on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/16664193/pexels-photo-16664193.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/16664193/pexels-photo-16664193.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Mehmet Turgut  Kirkgoz",
+          "photographer_url": "https://www.pexels.com/@tkirkgoz",
+          "credit": "Photo by Mehmet Turgut  Kirkgoz on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/11166471/pexels-photo-11166471.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/11166471/pexels-photo-11166471.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "hasan kurt",
+          "photographer_url": "https://www.pexels.com/@hasan-kurt-154798938",
+          "credit": "Photo by hasan kurt on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

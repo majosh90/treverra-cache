@@ -1,0 +1,47 @@
+{
+  "draft": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/weekend-in-vic-from-barcelona_draft_polished.md",
+  "city": "Vic",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "Plaça Major in Vic on a Saturday market morning, embotit stalls under the vaulted arcade columns with the neo-Gothic clock tower in the background",
+      "caption": "Plaça Major on a Saturday market morning — the stalls have run on this square without interruption since the ninth century.",
+      "query": "Placa Major de Vic arcade square Catalonia",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/31046587/pexels-photo-31046587.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/31046587/pexels-photo-31046587.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Nadin Romanova",
+          "photographer_url": "https://www.pexels.com/@nanamusic",
+          "credit": "Photo by Nadin Romanova on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/15882046/pexels-photo-15882046.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/15882046/pexels-photo-15882046.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Masi",
+          "photographer_url": "https://www.pexels.com/@masi-461420600",
+          "credit": "Photo by Masi on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/27397553/pexels-photo-27397553.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/27397553/pexels-photo-27397553.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "AXP Photography",
+          "photographer_url": "https://www.pexels.com/@axp-photography-500641970",
+          "credit": "Photo by AXP Photography on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

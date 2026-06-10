@@ -1,0 +1,63 @@
+{
+  "draft": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/4-best-day-trips-from-oaxaca-city_draft_polished.md",
+  "city": "Oaxaca",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Produce and prepared-food stalls at the Tlacolula Sunday market, Oaxaca",
+      "caption": "The Sunday tianguis at Tlacolula, where valley families shop for produce, mezcal, and barbacoa.",
+      "query": "Tlacolula market Oaxaca tianguis",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37778106/pexels-photo-37778106.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37778106/pexels-photo-37778106.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Eddie Cerón",
+          "photographer_url": "https://www.pexels.com/@eddie-ceron-528847014",
+          "credit": "Photo by Eddie Cerón on Pexels",
+          "download_location": null,
+          "depicts": "Busy scene at a Mexican market with vendors and fresh produce, capturing local culture."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37676664/pexels-photo-37676664.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37676664/pexels-photo-37676664.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Noemí Jiménez",
+          "photographer_url": "https://www.pexels.com/@noemiji",
+          "credit": "Photo by Noemí Jiménez on Pexels",
+          "download_location": null,
+          "depicts": "Vibrant street market in Mexico City displaying fresh corn and bananas."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33703911/pexels-photo-33703911.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33703911/pexels-photo-33703911.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Miguel González",
+          "photographer_url": "https://www.pexels.com/@mikegles",
+          "credit": "Photo by Miguel González on Pexels",
+          "download_location": null,
+          "depicts": "Elderly woman working in a vibrant bakery stall in Oaxaca, Mexico market."
+        },
+        {
+          "idx": 3,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Mangos_criollos_en_mercado.JPG",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Mangos_criollos_en_mercado.JPG/960px-Mangos_criollos_en_mercado.JPG",
+          "photographer": "Slevinr",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Mangos_criollos_en_mercado.JPG",
+          "credit": "Slevinr / Wikimedia Commons (CC BY 3.0)",
+          "license": "CC BY 3.0",
+          "download_location": null,
+          "depicts": "Mangos criollos en mercado — Mangos criollos en mercado — Creole Mangos, Tlacolula, Oaxaca, Mexico"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "hero",
+    "url": "https://images.pexels.com/photos/37904583/pexels-photo-37904583.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "credit": "Photo by Francisco Ibarra on Pexels",
+    "download_location": null,
+    "depicts": "Breathtaking scenic view of Hierve el Agua's mineral formations and surrounding green hills in Oaxaca, Mexico."
+  },
+  {
+    "id": "figure-0",
+    "url": "https://images.pexels.com/photos/23430681/pexels-photo-23430681.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "credit": "Photo by Dayana zatarain salcido on Pexels",
+    "download_location": null,
+    "depicts": "Explore the historic Zapotec site of Monte Albán with its ancient stone structures and vast open spaces."
+  },
+  {
+    "id": "figure-1",
+    "url": "https://images.pexels.com/photos/13685625/pexels-photo-13685625.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "credit": "Photo by Walter Alejandro on Pexels",
+    "download_location": null,
+    "depicts": "An elder artisan weaving carpets in a traditional workshop, Teotitlan del Valle, Mexico."
+  },
+  {
+    "id": "figure-2",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Mangos_criollos_en_mercado.JPG",
+    "credit": "Slevinr / Wikimedia Commons (CC BY 3.0)",
+    "download_location": null,
+    "depicts": "Mangos criollos en mercado — Mangos criollos en mercado — Creole Mangos, Tlacolula, Oaxaca, Mexico"
+  },
+  {
+    "id": "figure-3",
+    "url": "https://images.unsplash.com/photo-1744154894656-e093ffe95f00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBzcHJpbmctZmVkJTIwcG9vbCUyMGVkZ2UlMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "credit": "Photo by Jorge Alberto Vega Barrera on Unsplash",
+    "download_location": "https://api.unsplash.com/photos/MDif05Kb0ys/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBzcHJpbmctZmVkJTIwcG9vbCUyMGVkZ2UlMjBjbGlmZnxlbnwwfDB8fHwxNzgxMDg4NTMyfDA",
+    "depicts": "Hierve el agua rock formations with pools of water. — Hieve el agua / oaxaca"
+  }
+]

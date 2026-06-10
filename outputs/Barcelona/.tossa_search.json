@@ -1,0 +1,287 @@
+{
+  "draft": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/weekend-tossa-de-mar-from-barcelona_draft_polished.md",
+  "city": "Tossa de Mar",
+  "slot_count": 5,
+  "contact_sheet": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "13th-century stone walls of the Vila Vella rising above a turquoise bay on the Costa Brava at Tossa de Mar",
+      "caption": "The 13th-century Vila Vella battlements rising above Tossa de Mar's turquoise horseshoe bay — the defining view of the town from the water.",
+      "query": "Tossa de Mar 13th-century stone walls vila",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1756571108559-eb3952d1e034?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwc3RvbmUlMjB3YWxscyUyMHZpbGF8ZW58MHwwfHx8MTc4MDk3MTM3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1756571108559-eb3952d1e034?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwc3RvbmUlMjB3YWxscyUyMHZpbGF8ZW58MHwwfHx8MTc4MDk3MTM3N3ww&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Pau Gomez",
+          "photographer_url": "https://unsplash.com/@pauggg",
+          "credit": "Photo by Pau Gomez on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/q8kC_OmW_E8/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwc3RvbmUlMjB3YWxscyUyMHZpbGF8ZW58MHwwfHx8MTc4MDk3MTM3N3ww"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1612088099701-21ed5b5529f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwc3RvbmUlMjB3YWxscyUyMHZpbGF8ZW58MHwwfHx8MTc4MDk3MTM3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1612088099701-21ed5b5529f3?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwc3RvbmUlMjB3YWxscyUyMHZpbGF8ZW58MHwwfHx8MTc4MDk3MTM3N3ww&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Kristina L.",
+          "photographer_url": "https://unsplash.com/@krisphotography",
+          "credit": "Photo by Kristina L. on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/-GCCcwAHA94/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwc3RvbmUlMjB3YWxscyUyMHZpbGF8ZW58MHwwfHx8MTc4MDk3MTM3N3ww"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1597227234454-8d906131b998?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwc3RvbmUlMjB3YWxscyUyMHZpbGF8ZW58MHwwfHx8MTc4MDk3MTM3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1597227234454-8d906131b998?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwc3RvbmUlMjB3YWxscyUyMHZpbGF8ZW58MHwwfHx8MTc4MDk3MTM3N3ww&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Paula De la Pava Nieto",
+          "photographer_url": "https://unsplash.com/@paulacrespos14",
+          "credit": "Photo by Paula De la Pava Nieto on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/T1QcmABmIko/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwc3RvbmUlMjB3YWxscyUyMHZpbGF8ZW58MHwwfHx8MTc4MDk3MTM3N3ww"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34569743/pexels-photo-34569743.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34569743/pexels-photo-34569743.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Andreas Figurski",
+          "photographer_url": "https://www.pexels.com/@andreas-figurski-860721538",
+          "credit": "Photo by Andreas Figurski on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12008674/pexels-photo-12008674.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12008674/pexels-photo-12008674.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Manuel Torres Garcia",
+          "photographer_url": "https://www.pexels.com/@matoga",
+          "credit": "Photo by Manuel Torres Garcia on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/14620645/pexels-photo-14620645.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/14620645/pexels-photo-14620645.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Antonio Lorenzana Bermejo",
+          "photographer_url": "https://www.pexels.com/@antonio-lorenzana-bermejo-353570724",
+          "credit": "Photo by Antonio Lorenzana Bermejo on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-0",
+      "type": "figure",
+      "figureIndex": 0,
+      "alt": "Cobbled lane inside the Vila Vella leading toward the Governor's House, with the sea visible through a gap between buildings",
+      "caption": "Inside the Vila Vella, a cobbled lane leads up toward the Governor's House — one of the few inhabited medieval walled settlements left on the Catalan coast.",
+      "query": "Tossa de Mar cobbled lane inside vila",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/14620645/pexels-photo-14620645.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/14620645/pexels-photo-14620645.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Antonio Lorenzana Bermejo",
+          "photographer_url": "https://www.pexels.com/@antonio-lorenzana-bermejo-353570724",
+          "credit": "Photo by Antonio Lorenzana Bermejo on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12662393/pexels-photo-12662393.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12662393/pexels-photo-12662393.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Mario Tabarra",
+          "photographer_url": "https://www.pexels.com/@mario-tabarra-243124549",
+          "credit": "Photo by Mario Tabarra on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/9989524/pexels-photo-9989524.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/9989524/pexels-photo-9989524.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Enric Cruz López",
+          "photographer_url": "https://www.pexels.com/@enric-cruz-lopez",
+          "credit": "Photo by Enric Cruz López on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-1",
+      "type": "figure",
+      "figureIndex": 1,
+      "alt": "13th-century battlemented walls and cylindrical towers of the Vila Vella rising from the headland above Tossa de Mar's bay",
+      "caption": "The Vila Vella's 13th-century battlemented perimeter rises from the headland above the bay — the fortification that earned Tossa its National Historic-Artistic Monument designation in 1931.",
+      "query": "Tossa de Mar 13th-century battlemented walls cylindrical",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1709483076573-62bf0f80ea1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwYmF0dGxlbWVudGVkJTIwd2FsbHMlMjBjeWxpbmRyaWNhbHxlbnwwfDB8fHwxNzgwOTcxMzc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1709483076573-62bf0f80ea1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwYmF0dGxlbWVudGVkJTIwd2FsbHMlMjBjeWxpbmRyaWNhbHxlbnwwfDB8fHwxNzgwOTcxMzc4fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Mateo Krossler",
+          "photographer_url": "https://unsplash.com/@mateokross",
+          "credit": "Photo by Mateo Krossler on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/Ah97GBQQT8k/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwYmF0dGxlbWVudGVkJTIwd2FsbHMlMjBjeWxpbmRyaWNhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1756571108559-eb3952d1e034?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwYmF0dGxlbWVudGVkJTIwd2FsbHMlMjBjeWxpbmRyaWNhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1756571108559-eb3952d1e034?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwYmF0dGxlbWVudGVkJTIwd2FsbHMlMjBjeWxpbmRyaWNhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Pau Gomez",
+          "photographer_url": "https://unsplash.com/@pauggg",
+          "credit": "Photo by Pau Gomez on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/q8kC_OmW_E8/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUb3NzYSUyMGRlJTIwTWFyJTIwMTN0aC1jZW50dXJ5JTIwYmF0dGxlbWVudGVkJTIwd2FsbHMlMjBjeWxpbmRyaWNhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA"
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/9989524/pexels-photo-9989524.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/9989524/pexels-photo-9989524.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Enric Cruz López",
+          "photographer_url": "https://www.pexels.com/@enric-cruz-lopez",
+          "credit": "Photo by Enric Cruz López on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/28910833/pexels-photo-28910833.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/28910833/pexels-photo-28910833.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Serhii Kuznietsov",
+          "photographer_url": "https://www.pexels.com/@serhii-kuznietsov-1963448957",
+          "credit": "Photo by Serhii Kuznietsov on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34569743/pexels-photo-34569743.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34569743/pexels-photo-34569743.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Andreas Figurski",
+          "photographer_url": "https://www.pexels.com/@andreas-figurski-860721538",
+          "credit": "Photo by Andreas Figurski on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Pale horseshoe beach of Platja Gran, Tossa de Mar, with the medieval Vila Vella walls and towers rising on the headland above",
+      "caption": "Platja Gran curves around the bay below the Vila Vella walls — a beach setting made distinctive by the 13th-century fortification rising directly above it.",
+      "query": "Tossa de Mar pale horseshoe beach platja",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/29111217/pexels-photo-29111217.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/29111217/pexels-photo-29111217.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Rolf Gremberghoven",
+          "photographer_url": "https://www.pexels.com/@rolf-gremberghoven-956040480",
+          "credit": "Photo by Rolf Gremberghoven on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/28910833/pexels-photo-28910833.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/28910833/pexels-photo-28910833.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Serhii Kuznietsov",
+          "photographer_url": "https://www.pexels.com/@serhii-kuznietsov-1963448957",
+          "credit": "Photo by Serhii Kuznietsov on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/29111220/pexels-photo-29111220.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/29111220/pexels-photo-29111220.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Rolf Gremberghoven",
+          "photographer_url": "https://www.pexels.com/@rolf-gremberghoven-956040480",
+          "credit": "Photo by Rolf Gremberghoven on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-3",
+      "type": "figure",
+      "figureIndex": 3,
+      "alt": "Early-morning Camí de Ronda coastal path north of Tossa de Mar, pine forest on clifftop with the Vila Vella and bay visible in the distance",
+      "caption": "The Camí de Ronda north of Tossa in the early morning — the view back toward the Vila Vella and bay that the overnight makes practical.",
+      "query": "Tossa de Mar early-morning cam ronda coastal",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1612088099701-21ed5b5529f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUb3NzYSUyMGRlJTIwTWFyJTIwZWFybHktbW9ybmluZyUyMGNhbSUyMHJvbmRhJTIwY29hc3RhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1612088099701-21ed5b5529f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUb3NzYSUyMGRlJTIwTWFyJTIwZWFybHktbW9ybmluZyUyMGNhbSUyMHJvbmRhJTIwY29hc3RhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Kristina L.",
+          "photographer_url": "https://unsplash.com/@krisphotography",
+          "credit": "Photo by Kristina L. on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/-GCCcwAHA94/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUb3NzYSUyMGRlJTIwTWFyJTIwZWFybHktbW9ybmluZyUyMGNhbSUyMHJvbmRhJTIwY29hc3RhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1597227234454-8d906131b998?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUb3NzYSUyMGRlJTIwTWFyJTIwZWFybHktbW9ybmluZyUyMGNhbSUyMHJvbmRhJTIwY29hc3RhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1597227234454-8d906131b998?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUb3NzYSUyMGRlJTIwTWFyJTIwZWFybHktbW9ybmluZyUyMGNhbSUyMHJvbmRhJTIwY29hc3RhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Paula De la Pava Nieto",
+          "photographer_url": "https://unsplash.com/@paulacrespos14",
+          "credit": "Photo by Paula De la Pava Nieto on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/T1QcmABmIko/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUb3NzYSUyMGRlJTIwTWFyJTIwZWFybHktbW9ybmluZyUyMGNhbSUyMHJvbmRhJTIwY29hc3RhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1720811103535-d414dda0914a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUb3NzYSUyMGRlJTIwTWFyJTIwZWFybHktbW9ybmluZyUyMGNhbSUyMHJvbmRhJTIwY29hc3RhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1720811103535-d414dda0914a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUb3NzYSUyMGRlJTIwTWFyJTIwZWFybHktbW9ybmluZyUyMGNhbSUyMHJvbmRhJTIwY29hc3RhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Films Ramé",
+          "photographer_url": "https://unsplash.com/@filmsrame",
+          "credit": "Photo by Films Ramé on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/xzdOnNGh1X0/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUb3NzYSUyMGRlJTIwTWFyJTIwZWFybHktbW9ybmluZyUyMGNhbSUyMHJvbmRhJTIwY29hc3RhbHxlbnwwfDB8fHwxNzgwOTcxMzc5fDA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12662398/pexels-photo-12662398.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12662398/pexels-photo-12662398.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Mario Tabarra",
+          "photographer_url": "https://www.pexels.com/@mario-tabarra-243124549",
+          "credit": "Photo by Mario Tabarra on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/29111220/pexels-photo-29111220.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/29111220/pexels-photo-29111220.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Rolf Gremberghoven",
+          "photographer_url": "https://www.pexels.com/@rolf-gremberghoven-956040480",
+          "credit": "Photo by Rolf Gremberghoven on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/28910833/pexels-photo-28910833.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/28910833/pexels-photo-28910833.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Serhii Kuznietsov",
+          "photographer_url": "https://www.pexels.com/@serhii-kuznietsov-1963448957",
+          "credit": "Photo by Serhii Kuznietsov on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

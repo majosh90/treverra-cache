@@ -1,0 +1,16 @@
+{
+  "name": "treverra-seo-edge",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker: server-renders Treverra /blog routes from Supabase for crawlers (Build #10, Phase B).",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "marked": "^12.0.2"
+  },
+  "devDependencies": {
+    "wrangler": "^3.78.0"
+  }
+}

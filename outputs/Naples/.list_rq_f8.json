@@ -1,0 +1,68 @@
+{
+  "draft": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/10-things-naples-3-day-stopover_draft_polished.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-8",
+      "type": "figure",
+      "figureIndex": 8,
+      "alt": "View over Naples rooftops and the bay from Castel Sant'Elmo",
+      "caption": "The sweep from Castel Sant'Elmo's ramparts on Vomero hill — arrive by funicular, late afternoon.",
+      "query": "Naples panorama from Castel Sant'Elmo",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1689982924720-8c7474b1e8db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBwYW5vcmFtYSUyMGZyb20lMjBDYXN0ZWwlMjBTYW50JTI3RWxtb3xlbnwwfDB8fHwxNzgwODY5NDQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1689982924720-8c7474b1e8db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBwYW5vcmFtYSUyMGZyb20lMjBDYXN0ZWwlMjBTYW50JTI3RWxtb3xlbnwwfDB8fHwxNzgwODY5NDQ1fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jovan Vasiljević",
+          "photographer_url": "https://unsplash.com/@jovanvasiljevic",
+          "credit": "Photo by Jovan Vasiljević on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/usBxbL_xezc/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBwYW5vcmFtYSUyMGZyb20lMjBDYXN0ZWwlMjBTYW50JTI3RWxtb3xlbnwwfDB8fHwxNzgwODY5NDQ1fDA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1679350341644-4686572c2446?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBwYW5vcmFtYSUyMGZyb20lMjBDYXN0ZWwlMjBTYW50JTI3RWxtb3xlbnwwfDB8fHwxNzgwODY5NDQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1679350341644-4686572c2446?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBwYW5vcmFtYSUyMGZyb20lMjBDYXN0ZWwlMjBTYW50JTI3RWxtb3xlbnwwfDB8fHwxNzgwODY5NDQ1fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Andrei Poenalte",
+          "photographer_url": "https://unsplash.com/@aa_poe",
+          "credit": "Photo by Andrei Poenalte on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/SZS3H14W18o/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBwYW5vcmFtYSUyMGZyb20lMjBDYXN0ZWwlMjBTYW50JTI3RWxtb3xlbnwwfDB8fHwxNzgwODY5NDQ1fDA"
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17311063/pexels-photo-17311063.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17311063/pexels-photo-17311063.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "K",
+          "photographer_url": "https://www.pexels.com/@kelly",
+          "credit": "Photo by K on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12530471/pexels-photo-12530471.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12530471/pexels-photo-12530471.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "K",
+          "photographer_url": "https://www.pexels.com/@kelly",
+          "credit": "Photo by K on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12464309/pexels-photo-12464309.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12464309/pexels-photo-12464309.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "K",
+          "photographer_url": "https://www.pexels.com/@kelly",
+          "credit": "Photo by K on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

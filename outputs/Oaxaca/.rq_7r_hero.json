@@ -1,0 +1,50 @@
+{
+  "draft": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/7-reasons-build-mexico-trip-around-oaxaca_draft_polished.md",
+  "city": "Oaxaca",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "Charcoal grills and hanging smoke in the Pasillo de Humo at Mercado 20 de Noviembre, Oaxaca",
+      "caption": "The Pasillo de Humo at Mercado 20 de Noviembre, where cooks grill tasajo to order over charcoal.",
+      "query": "Mercado 20 de Noviembre Oaxaca smoke grill",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37049886/pexels-photo-37049886.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37049886/pexels-photo-37049886.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Gera Cejas",
+          "photographer_url": "https://www.pexels.com/@gera-cejas-3616330",
+          "credit": "Photo by Gera Cejas on Pexels",
+          "download_location": null,
+          "depicts": "Sizzling Argentine meats being grilled to perfection over an open flame, capturing the essence of asado culture."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33703902/pexels-photo-33703902.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33703902/pexels-photo-33703902.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Miguel González",
+          "photographer_url": "https://www.pexels.com/@mikegles",
+          "credit": "Photo by Miguel González on Pexels",
+          "download_location": null,
+          "depicts": "Explore the bustling bread market in Oaxaca de Juárez, filled with diverse baked goods and local culture."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37049904/pexels-photo-37049904.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37049904/pexels-photo-37049904.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Gera Cejas",
+          "photographer_url": "https://www.pexels.com/@gera-cejas-3616330",
+          "credit": "Photo by Gera Cejas on Pexels",
+          "download_location": null,
+          "depicts": "Man preparing traditional Argentine asado with grilled meat on open fire outdoors."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "check": "4.1 Length floor",
+    "result": "pass",
+    "evidence": "1577 words (floor: 1400, delta: +177)",
+    "wc": 1577
+  },
+  {
+    "check": "4.2 Treverra gateway hook in first 150 words",
+    "result": "pass",
+    "evidence": "matched tokens: ['stopover', 'opening leg']",
+    "matches": [
+      "stopover",
+      "opening leg"
+    ]
+  },
+  {
+    "check": "4.2-sat Satellite voice anchor in first 150 words",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "hub_name_match": false,
+    "framing_matches": []
+  },
+  {
+    "check": "4.3 Treverra gateway hook reinforcement in body",
+    "result": "pass",
+    "evidence": "2 matches outside first 150 words: {'stopover': 1, 'entry': 1}",
+    "match_count": 2
+  },
+  {
+    "check": "4.3-sat Satellite voice anchor reinforcement in body",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "closing_section_found": false,
+    "hub_name_in_closing": false
+  },
+  {
+    "check": "4.4 Per-H2 answer blocks",
+    "result": "pass",
+    "evidence": "1 H2 sections checked",
+    "per_h2": [
+      {
+        "h2": "Practical notes",
+        "wc": 41,
+        "verdict": "pass",
+        "opener": "Three days in Naples runs on a handful of practical facts \u2014 one transit card, one cover-charge custom, one honest safety..."
+      }
+    ]
+  },
+  {
+    "check": "4.5 Clich\u00e9 filter",
+    "result": "pass",
+    "evidence": "no forbidden phrases found",
+    "findings": []
+  },
+  {
+    "check": "4.6 Honest pricing language",
+    "result": "pass",
+    "evidence": "no forbidden pricing phrases",
+    "findings": []
+  },
+  {
+    "check": "4.7 Brief notes-for-drafter forbidden phrases",
+    "result": "pass",
+    "evidence": "all brief-forbidden phrases absent",
+    "findings": []
+  },
+  {
+    "check": "4.8 Source attribution format",
+    "result": "info",
+    "evidence": "11 sentences flagged as candidates for reviewer to consider (heuristic, info-only)",
+    "candidates": [
+      "Book online ahead: the room is tiny and sells out (\u20ac8, closed Tuesdays \u2014 museocappellasansevero.it, 2026).\n\n### 2.",
+      "See MANN before you see the ruins\n\n\n\nThe Naples National Archaeological Museum (MANN) holds the originals from Pompeii and Herculaneum \u2014 the mosaics, frescoes, and bronzes were moved here for preserva",
+      "It's shadier, takes 1.5\u20133 hours, and draws a fraction of the crowds (\u20ac15; Circumvesuviana to Ercolano Scavi, \u20ac2.10, ~15 minutes).",
+      "Pompeii answers with sheer scale \u2014 66 hectares, the Forum, the Amphitheater, the casts (\u20ac18\u201322 \u2014 pompeiisites.org, 2026; Circumvesuviana \u20ac3.20, ~35\u201340 minutes, or the calmer \u20ac6 Campania Express, mid-M",
+      "The Diego Maradona mural on Via Emanuele de Deo became a pilgrimage site after the footballer's death in 2020; the cult around him here has no equivalent anywhere else in European sport.",
+      "Take the catacombs tour in Rione Sanit\u00e0\n\n\n\nThe Catacombe di San Gennaro are two underground levels of 2nd-century burial galleries lined with early Christian and Byzantine art \u2014 toured with guides fro",
+      "Eat pizza three different ways\n\n\n\nNeapolitan pizza at the source \u2014 900\u00b0F wood-fired ovens, San Marzano tomatoes, puffed cornicione (the blistered rim) \u2014 is materially different from Neapolitan-style p",
+      "Eat standing up: sfogliatella, pizza fritta, cuoppo\n\n\n\nNaples street food is its own canon, eaten on your feet for \u20ac2\u20138: the sfogliatella (a shell-shaped flaky pastry filled with sweet ricotta and can",
+      "Ride the funicular to Castel Sant'Elmo and the Certosa\n\n\n\nA \u20ac1.10 funicular ride lifts you through Naples' residential layers to Vomero hill, where Castel Sant'Elmo's ramparts hold the best 360\u00b0 view ",
+      "The 14th-century fortress is the viewpoint (\u20ac5); the Carthusian monastery beside it is the surprise \u2014 Cosimo Fanzago's sculpted Baroque cloister and the most important presepe collection anywhere (\u20ac6 ",
+      "At restaurants, the coperto \u2014 a \u20ac1\u20133 per-person cover charge for bread and the table \u2014 is legal and standard; it's printed on the menu, not a tourist trap (enjoyitaly.travel, 2026)."
+    ],
+    "note": "Heuristic produces too many false positives for higher severity. Judgment gate 5.5 makes the call."
+  },
+  {
+    "check": "4.9 FlightCTA placement",
+    "result": "pass",
+    "evidence": "found: 1 paired + 0 self-closing (expected: 1); to= values: ['NAP']",
+    "paired_count": 1,
+    "self_closing_count": 0,
+    "expected": 1,
+    "to_values": [
+      "NAP"
+    ],
+    "findings": []
+  },
+  {
+    "check": "4.10 Image handling",
+    "result": "pass",
+    "evidence": "mode: polished (fm: polished, body: polished); body markers: 0; body figures: 10 open / 10 close",
+    "detected_mode": "polished",
+    "frontmatter_mode": "polished",
+    "body_mode": "polished",
+    "pipeline_stage_hint": "publish-ready",
+    "marker_count": 0,
+    "figure_count": 10,
+    "findings": []
+  },
+  {
+    "check": "4.11 Multi-destination listicle constraints",
+    "result": "n/a",
+    "evidence": "post is not a multi-destination listicle"
+  },
+  {
+    "check": "4.12 Frontmatter readiness",
+    "result": "pass",
+    "evidence": "0 finding(s)",
+    "findings": []
+  },
+  {
+    "check": "4.13 Satellite anchor count",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "h3_count": 0
+  },
+  {
+    "check": "4.14 Satellite Day-N structural cap",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "day_h2_count": 0
+  },
+  {
+    "check": "4.15 Sibling deeplink",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "link_present": false
+  },
+  {
+    "check": "4.16 Pipeline vocabulary forbidden (Rule A)",
+    "result": "pass",
+    "evidence": "no pipeline vocabulary detected in body or FAQ answers",
+    "findings": []
+  },
+  {
+    "check": "6.12 Destinations primary-first",
+    "result": "pass",
+    "evidence": "brief primary: 'NAP'; frontmatter destinations: ['NAP', 'FCO']",
+    "findings": []
+  }
+]

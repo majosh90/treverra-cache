@@ -1,0 +1,58 @@
+{
+  "draft": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/5-days-naples-campania-arc_draft_polished.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-0",
+      "type": "figure",
+      "figureIndex": 0,
+      "alt": "Spaccanapoli street cutting straight through Naples' historic center",
+      "caption": "Spaccanapoli, the straight Greek-era street that splits the historic center — quietest on weekday mornings.",
+      "query": "Spaccanapoli Naples narrow street",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1665406902101-1044757c7e2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxTcGFjY2FuYXBvbGklMjBOYXBsZXMlMjBuYXJyb3clMjBzdHJlZXR8ZW58MHwwfHx8MTc4MDg2NTMyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1665406902101-1044757c7e2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxTcGFjY2FuYXBvbGklMjBOYXBsZXMlMjBuYXJyb3clMjBzdHJlZXR8ZW58MHwwfHx8MTc4MDg2NTMyNnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Gherardo Sava",
+          "photographer_url": "https://unsplash.com/@gherardo_sava",
+          "credit": "Photo by Gherardo Sava on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/zImDpJDRT3I/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxTcGFjY2FuYXBvbGklMjBOYXBsZXMlMjBuYXJyb3clMjBzdHJlZXR8ZW58MHwwfHx8MTc4MDg2NTMyNnww"
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37724023/pexels-photo-37724023.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37724023/pexels-photo-37724023.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "George Piskov",
+          "photographer_url": "https://www.pexels.com/@george-piskov-289673052",
+          "credit": "Photo by George Piskov on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17631778/pexels-photo-17631778.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17631778/pexels-photo-17631778.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Daniele Del Gaudio",
+          "photographer_url": "https://www.pexels.com/@westaysocial",
+          "credit": "Photo by Daniele Del Gaudio on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37663260/pexels-photo-37663260.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37663260/pexels-photo-37663260.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "HAMZA YAICH",
+          "photographer_url": "https://www.pexels.com/@hamza-yaich-1076080225",
+          "credit": "Photo by HAMZA YAICH on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

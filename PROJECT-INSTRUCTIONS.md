@@ -15,6 +15,7 @@ Key rules:
 - Per-destination working files go in `outputs/<City>/` (dossier, brief, polished draft, QA report together).
 - Imports target **dev only** (`treverra-dev`, `cxqcdjbuxetwecztmkxe`). Posts land as drafts; the admin publishes. Prod imports are manual from Terminal — never automate them.
 - The importer is `tools/import-post/import-post.js` (Node; needs `npm install` + a `.env` with the dev service-role key). Always `--dry-run` first.
+- **Skill edits — version first, always.** Before editing any skill in `skills/`, copy the existing folder into a versioned archive (`skills/_archive/<skill>-<YYYY-MM-DD>-v<N>-<tag>/`), then edit the canonical `skills/<skill>/`. Never overwrite the only copy — every prior version stays recoverable. Source edits must be repackaged + reinstalled to go live.
 
 Connectors: Supabase (treverra-dev), Google Drive, Kiwi.com.
 

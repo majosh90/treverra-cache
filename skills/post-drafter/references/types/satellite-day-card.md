@@ -15,7 +15,7 @@ A single-day frame for a satellite town/city orbiting a hub airport. The body op
 
 **Frontmatter additions** (beyond the standard contract): `hub_anchor` (passed through from brief), `card_frame: day` (passed through), `sibling_slug` (= `brief.sibling_brief_slug`, may be null).
 
-**Image markers:** one `hero_image_marker:` in frontmatter (no body hero figure per Phase G); section-break body markers are optional (the smaller anchor count and single-day flow means most day cards run hero-only or hero + 1–2 anchors). No `[IMAGE: section-break Day N — ...]` markers since there are no Day N sections.
+**Image markers (v1.2.1 — raised density; satellite posts sell an excursion, so visuals carry the inspiration):** one `hero_image_marker:` in frontmatter (no body hero figure per Phase G). Target **3–5 images total per post including the hero** → **2–4 body `[IMAGE: item N — ...]` markers** (minimum 2) placed under the strongest day-plan anchor H3s. No `[IMAGE: section-break Day N — ...]` markers since there are no Day N sections — use `item N` descriptors. Choose landmark/activity anchors with abundant license-clear stock on Unsplash/Pexels (monuments, old-town streetscapes, markets, signature dishes, castles); skip niche interiors, small museums, and specific named venues where stock is thin. Pull depictions from dossier §9 (required + recommended images) and honor the §9 avoid-list.
 
 FAQ count: 3–7 (frontmatter). v2.1.2: expanded from 3–5 per Rule B.
 

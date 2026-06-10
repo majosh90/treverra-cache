@@ -1,0 +1,695 @@
+{
+  "draft": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/7-reasons-build-mexico-trip-around-oaxaca_draft_polished.md",
+  "city": "Oaxaca",
+  "slot_count": 8,
+  "contact_sheet": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "Charcoal grills and hanging smoke in the Pasillo de Humo at Mercado 20 de Noviembre, Oaxaca",
+      "caption": "The Pasillo de Humo at Mercado 20 de Noviembre, where cooks grill tasajo to order over charcoal.",
+      "query": "Oaxaca charcoal grills hanging smoke",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1780283210284-524e0015f15e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjaGFyY29hbCUyMGdyaWxscyUyMGhhbmdpbmclMjBzbW9rZXxlbnwwfDB8fHwxNzgxMDg4NDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1780283210284-524e0015f15e?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjaGFyY29hbCUyMGdyaWxscyUyMGhhbmdpbmclMjBzbW9rZXxlbnwwfDB8fHwxNzgxMDg4NDczfDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Roger Ce",
+          "photographer_url": "https://unsplash.com/@roger_ce77",
+          "credit": "Photo by Roger Ce on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/MG1ac1y6Og0/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjaGFyY29hbCUyMGdyaWxscyUyMGhhbmdpbmclMjBzbW9rZXxlbnwwfDB8fHwxNzgxMDg4NDczfDA",
+          "depicts": "Rusty sign for mezcal factory valle oaxaca."
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1562869929-77410df034d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjaGFyY29hbCUyMGdyaWxscyUyMGhhbmdpbmclMjBzbW9rZXxlbnwwfDB8fHwxNzgxMDg4NDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1562869929-77410df034d2?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjaGFyY29hbCUyMGdyaWxscyUyMGhhbmdpbmclMjBzbW9rZXxlbnwwfDB8fHwxNzgxMDg4NDczfDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "analuisa gamboa",
+          "photographer_url": "https://unsplash.com/@anigmb",
+          "credit": "Photo by analuisa gamboa on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/gxP_96CoEi0/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjaGFyY29hbCUyMGdyaWxscyUyMGhhbmdpbmclMjBzbW9rZXxlbnwwfDB8fHwxNzgxMDg4NDczfDA",
+          "depicts": "man wearing blue denim jeans — Mezcalería El Rey de Matatlán"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1671225603584-8412a795a2d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjaGFyY29hbCUyMGdyaWxscyUyMGhhbmdpbmclMjBzbW9rZXxlbnwwfDB8fHwxNzgxMDg4NDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1671225603584-8412a795a2d2?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjaGFyY29hbCUyMGdyaWxscyUyMGhhbmdpbmclMjBzbW9rZXxlbnwwfDB8fHwxNzgxMDg4NDczfDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Sergi Ferrete",
+          "photographer_url": "https://unsplash.com/@sergiferrete",
+          "credit": "Photo by Sergi Ferrete on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/ho-zdmck4cc/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjaGFyY29hbCUyMGdyaWxscyUyMGhhbmdpbmclMjBzbW9rZXxlbnwwfDB8fHwxNzgxMDg4NDczfDA",
+          "depicts": "a wooden table topped with a bowl of food"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37839583/pexels-photo-37839583.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37839583/pexels-photo-37839583.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Concep Arroyo",
+          "photographer_url": "https://www.pexels.com/@concep-arroyo-1196184080",
+          "credit": "Photo by Concep Arroyo on Pexels",
+          "download_location": null,
+          "depicts": "Outdoor BBQ scene in Panama featuring person grilling and smoking sausages, showcasing local cuisine."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12688927/pexels-photo-12688927.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12688927/pexels-photo-12688927.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Vidal Balielo Jr.",
+          "photographer_url": "https://www.pexels.com/@vidalbalielojrfotografia",
+          "credit": "Photo by Vidal Balielo Jr. on Pexels",
+          "download_location": null,
+          "depicts": "Close-up of pineapples and meat grilling on a barbecue under a sunny sky."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12688938/pexels-photo-12688938.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12688938/pexels-photo-12688938.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Vidal Balielo Jr.",
+          "photographer_url": "https://www.pexels.com/@vidalbalielojrfotografia",
+          "credit": "Photo by Vidal Balielo Jr. on Pexels",
+          "download_location": null,
+          "depicts": "Close-up of meat grilling over an open fire with glowing coals."
+        },
+        {
+          "idx": 6,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/DFC_2569_A_street_vendor_grills_whole_fish_over_hot_coals_at_a_bustling_night_market_the_air_filled_with_smoke_and_the_glow_of_hanging_lamps.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DFC_2569_A_street_vendor_grills_whole_fish_over_hot_coals_at_a_bustling_night_market_the_air_filled_with_smoke_and_the_glow_of_hanging_lamps.jpg/960px-DFC_2569_A_street_vendor_grills_whole_fish_over_hot_coals_at_a_bustling_night_market_the_air_filled_with_smoke_and_the_glow_of_hanging_lamps.jpg",
+          "photographer": "PattayaPatrol",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:DFC_2569_A_street_vendor_grills_whole_fish_over_hot_coals_at_a_bustling_night_market_the_air_filled_with_smoke_and_the_glow_of_hanging_lamps.jpg",
+          "credit": "PattayaPatrol / Wikimedia Commons (CC BY-SA 4.0)",
+          "license": "CC BY-SA 4.0",
+          "download_location": null,
+          "depicts": "DFC 2569 A street vendor grills whole fish over hot coals at a bustling night market the air filled with smoke and the glow of hanging lamps — DFC 2569 A street vendor grills whole fish over hot coals at a bustling night market the air filled with smoke and the glow of hanging lamps — This photo shows a street food stall or small market food vendor grilling fish over a smoky charcoal grill. The cook is wearing a blue apron over a red shirt and appears to be wearing a face mask. Several fish are laid out on the large grill, being cooked to perfection. The setting has a very atmospheric night market feel with hanging light bulbs illuminating the cooking area. In the background, you can see other vendor stalls, and there's a green standing fan visible to help with the heat and smoke. The environment looks like a typical Southeast Asian food market, with the smoky, bustling atmosphere that these markets are known for. This kind of fresh grilled seafood is a popular offering at night markets and street food scenes across many Asian countries, where food is prepared fresh in front of customers."
+        },
+        {
+          "idx": 7,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Chicken_Wings_TgAru.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Chicken_Wings_TgAru.jpg/960px-Chicken_Wings_TgAru.jpg",
+          "photographer": "Dcubillas",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Chicken_Wings_TgAru.jpg",
+          "credit": "Dcubillas / Wikimedia Commons (CC BY-SA 3.0)",
+          "license": "CC BY-SA 3.0",
+          "download_location": null,
+          "depicts": "Chicken Wings TgAru — Chicken Wings TgAru — Food stall selling BBQ chicken wings in the Tanjung Aru beach hawker centre. The cook in this photo can be seen fanning the charcoal in the grill. The chicken wings hanging are the ones ready. A sauce similar (if not the same) to satay is used. Most of the BBQ and satay stalls with grills are on the right edge (if facing main entrance) of the hawker centre, with 1 or 2 out back (towards the beach). The centre is open (no walls), and the positioning of the stalls with grills is, presumably, to keep as much smoke as possible of the main middle area (where the tables are and people have their meal). This is done to no avail, as a combination of the ventilation ducts of the other stalls (selling rice and noodles, and a bit closer to the middle) not working, and the large amount of smoke produced by the grills ensures a that the common area is always full of smoke. Also, the large amount of ceiling fans blowing air downwards in the middle common area make things worse. The fans keep the smoke from going up the triangular shaped roof and out of the vents on top. All this of course, does not keep the hawker centre from being always packed. This place is quite popular with the locals. Meals are best ordered \"take away\" (or \"tapau\"), and then eaten sitting on the steps right in front of the beach (out in the open). The stalls in the centre are obviously a much cheaper alternative to the \"fancy\" restaurants along the beach (next door). You'll get good value and relatively good variety to choose from."
+        }
+      ]
+    },
+    {
+      "id": "figure-0",
+      "type": "figure",
+      "figureIndex": 0,
+      "alt": "Grilled meat and smoke in the Pasillo de Humo, Mercado 20 de Noviembre, Oaxaca",
+      "caption": "A charcoal grill in the smoke corridor, where you buy tasajo by weight and eat it minutes later.",
+      "query": "Oaxaca grilled meat smoke pasillo",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37128330/pexels-photo-37128330.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37128330/pexels-photo-37128330.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Kari Alfonso",
+          "photographer_url": "https://www.pexels.com/@kari-alfonso-2151442665",
+          "credit": "Photo by Kari Alfonso on Pexels",
+          "download_location": null,
+          "depicts": "A close-up of a fresh, rustic barbecue platter filled with various grilled meats, perfect for outdoor gatherings."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37177801/pexels-photo-37177801.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37177801/pexels-photo-37177801.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Daniel Munar",
+          "photographer_url": "https://www.pexels.com/@danielem09",
+          "credit": "Photo by Daniel Munar on Pexels",
+          "download_location": null,
+          "depicts": "Traditional asado barbecue with a person tending to meat on an open fire grill."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12688938/pexels-photo-12688938.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12688938/pexels-photo-12688938.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Vidal Balielo Jr.",
+          "photographer_url": "https://www.pexels.com/@vidalbalielojrfotografia",
+          "credit": "Photo by Vidal Balielo Jr. on Pexels",
+          "download_location": null,
+          "depicts": "Close-up of meat grilling over an open fire with glowing coals."
+        },
+        {
+          "idx": 3,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Grilling_Meat_%282991446336%29.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Grilling_Meat_%282991446336%29.jpg/960px-Grilling_Meat_%282991446336%29.jpg",
+          "photographer": "Rennett Stowe from USA",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Grilling_Meat_(2991446336).jpg",
+          "credit": "Rennett Stowe from USA / Wikimedia Commons (CC BY 2.0)",
+          "license": "CC BY 2.0",
+          "download_location": null,
+          "depicts": "Grilling Meat (2991446336) — Grilling Meat (2991446336) — Grilling Meat"
+        },
+        {
+          "idx": 4,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Steaks_beef_grilling_grilled_smoke_smokey_meat.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Steaks_beef_grilling_grilled_smoke_smokey_meat.jpg/960px-Steaks_beef_grilling_grilled_smoke_smokey_meat.jpg",
+          "photographer": "Jon Sullivan",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Steaks_beef_grilling_grilled_smoke_smokey_meat.jpg",
+          "credit": "Jon Sullivan / Wikimedia Commons (Public domain)",
+          "license": "Public domain",
+          "download_location": null,
+          "depicts": "Steaks beef grilling grilled smoke smokey meat — Steaks beef grilling grilled smoke smokey meat — Image title: Steaks beef grilling grilled smoke smokey meat Image from Public domain images website, http://www.public-domain-image.com/full-image/food-and-drink-public-domain-images-pictures/steaks-beef-grilling-grilled-smoke-smokey-meat.jpg.html"
+        },
+        {
+          "idx": 5,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Smoked_burgers_and_hotdogs_flaming_on_the_bbq_grill.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Smoked_burgers_and_hotdogs_flaming_on_the_bbq_grill.jpg/960px-Smoked_burgers_and_hotdogs_flaming_on_the_bbq_grill.jpg",
+          "photographer": "Luke",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Smoked_burgers_and_hotdogs_flaming_on_the_bbq_grill.jpg",
+          "credit": "Luke / Wikimedia Commons (Public domain)",
+          "license": "Public domain",
+          "download_location": null,
+          "depicts": "Smoked burgers and hotdogs flaming on the bbq grill — Smoked burgers and hotdogs flaming on the bbq grill — Image title: Smoked burgers and hotdogs flaming on the bbq grill Image from Public domain images website, http://www.public-domain-image.com/full-image/food-and-drink-public-domain-images-pictures/barbecue-grilling-food-public-domain-images-pictures/smoked-burgers-and-hotdogs-flaming-on-the-bbq-grill.jpg.html"
+        }
+      ]
+    },
+    {
+      "id": "figure-1",
+      "type": "figure",
+      "figureIndex": 1,
+      "alt": "A clay copita of mezcal with lime and worm salt on a cantina table, Oaxaca",
+      "caption": "A copita of espadín mezcal in a local cantina — sipped slowly and neat, not as a shot.",
+      "query": "Oaxaca clay copita mezcal lime",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1562868198-be7fbd14123d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwbGltZXxlbnwwfDB8fHwxNzgxMDg4NDc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1562868198-be7fbd14123d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwbGltZXxlbnwwfDB8fHwxNzgxMDg4NDc1fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "analuisa gamboa",
+          "photographer_url": "https://unsplash.com/@anigmb",
+          "credit": "Photo by analuisa gamboa on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/lNZ5gcIIZxo/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwbGltZXxlbnwwfDB8fHwxNzgxMDg4NDc1fDA",
+          "depicts": "multicolored bird toys lot"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1780283210284-524e0015f15e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwbGltZXxlbnwwfDB8fHwxNzgxMDg4NDc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1780283210284-524e0015f15e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwbGltZXxlbnwwfDB8fHwxNzgxMDg4NDc1fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Roger Ce",
+          "photographer_url": "https://unsplash.com/@roger_ce77",
+          "credit": "Photo by Roger Ce on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/MG1ac1y6Og0/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwbGltZXxlbnwwfDB8fHwxNzgxMDg4NDc1fDA",
+          "depicts": "Rusty sign for mezcal factory valle oaxaca."
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1671225603584-8412a795a2d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwbGltZXxlbnwwfDB8fHwxNzgxMDg4NDc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1671225603584-8412a795a2d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwbGltZXxlbnwwfDB8fHwxNzgxMDg4NDc1fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Sergi Ferrete",
+          "photographer_url": "https://unsplash.com/@sergiferrete",
+          "credit": "Photo by Sergi Ferrete on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/ho-zdmck4cc/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjbGF5JTIwY29waXRhJTIwbWV6Y2FsJTIwbGltZXxlbnwwfDB8fHwxNzgxMDg4NDc1fDA",
+          "depicts": "a wooden table topped with a bowl of food"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34222954/pexels-photo-34222954.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34222954/pexels-photo-34222954.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Angel Rkaoz",
+          "photographer_url": "https://www.pexels.com/@angel-rkaoz-505465009",
+          "credit": "Photo by Angel Rkaoz on Pexels",
+          "download_location": null,
+          "depicts": "Top-down view of a spicy mezcal cocktail garnished with lime and chili powder in a rustic Mexican setting."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33703946/pexels-photo-33703946.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33703946/pexels-photo-33703946.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Miguel González",
+          "photographer_url": "https://www.pexels.com/@mikegles",
+          "credit": "Photo by Miguel González on Pexels",
+          "download_location": null,
+          "depicts": "Rustic clay bowls stacked in a traditional Oaxaca workshop, showcasing Mexican craftsmanship."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17850312/pexels-photo-17850312.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17850312/pexels-photo-17850312.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Isaac Pérez",
+          "photographer_url": "https://www.pexels.com/@isaacgraphy",
+          "credit": "Photo by Isaac Pérez on Pexels",
+          "download_location": null,
+          "depicts": "Close-up of artisans crafting handmade pottery in Oaxaca, showcasing local craftsmanship."
+        }
+      ]
+    },
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Stone temple platforms across the main plaza at Monte Albán, Oaxaca",
+      "caption": "Monte Albán's ceremonial plaza, leveled across a mountaintop with the valley falling away on every side.",
+      "query": "Oaxaca stone temple platforms main",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1530455235907-0a59ea1e04ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBzdG9uZSUyMHRlbXBsZSUyMHBsYXRmb3JtcyUyMG1haW58ZW58MHwwfHx8MTc4MTA4ODQ3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1530455235907-0a59ea1e04ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBzdG9uZSUyMHRlbXBsZSUyMHBsYXRmb3JtcyUyMG1haW58ZW58MHwwfHx8MTc4MTA4ODQ3Nnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Matthew Essman",
+          "photographer_url": "https://unsplash.com/@thetruth23",
+          "credit": "Photo by Matthew Essman on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/Kswnnx95_YU/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBzdG9uZSUyMHRlbXBsZSUyMHBsYXRmb3JtcyUyMG1haW58ZW58MHwwfHx8MTc4MTA4ODQ3Nnww",
+          "depicts": "green trees under blue cloudy sky scenery"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1626052762883-637a14cd6b54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBzdG9uZSUyMHRlbXBsZSUyMHBsYXRmb3JtcyUyMG1haW58ZW58MHwwfHx8MTc4MTA4ODQ3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1626052762883-637a14cd6b54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBzdG9uZSUyMHRlbXBsZSUyMHBsYXRmb3JtcyUyMG1haW58ZW58MHwwfHx8MTc4MTA4ODQ3Nnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Gabriel Tovar",
+          "photographer_url": "https://unsplash.com/@gabrielrana",
+          "credit": "Photo by Gabriel Tovar on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/21a5dT0G-3w/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBzdG9uZSUyMHRlbXBsZSUyMHBsYXRmb3JtcyUyMG1haW58ZW58MHwwfHx8MTc4MTA4ODQ3Nnww",
+          "depicts": "brown brick wall on green grass field under blue sky and white clouds during daytime"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1780284049072-f7b166a22418?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBzdG9uZSUyMHRlbXBsZSUyMHBsYXRmb3JtcyUyMG1haW58ZW58MHwwfHx8MTc4MTA4ODQ3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1780284049072-f7b166a22418?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBzdG9uZSUyMHRlbXBsZSUyMHBsYXRmb3JtcyUyMG1haW58ZW58MHwwfHx8MTc4MTA4ODQ3Nnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Roger Ce",
+          "photographer_url": "https://unsplash.com/@roger_ce77",
+          "credit": "Photo by Roger Ce on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/sNLwXfHBbsc/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBzdG9uZSUyMHRlbXBsZSUyMHBsYXRmb3JtcyUyMG1haW58ZW58MHwwfHx8MTc4MTA4ODQ3Nnww",
+          "depicts": "Ancient stone ball court ruins with green grass and trees."
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/35784848/pexels-photo-35784848.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/35784848/pexels-photo-35784848.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Daniel Arenas",
+          "photographer_url": "https://www.pexels.com/@daniel-arenas-1618870607",
+          "credit": "Photo by Daniel Arenas on Pexels",
+          "download_location": null,
+          "depicts": "Explore the ancient Zapotec ruins of Monte Albán in Oaxaca, Mexico, with scattered tourists."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30183233/pexels-photo-30183233.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30183233/pexels-photo-30183233.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Magaly Taboada",
+          "photographer_url": "https://www.pexels.com/@magaly-taboada-1529426891",
+          "credit": "Photo by Magaly Taboada on Pexels",
+          "download_location": null,
+          "depicts": "Ancient Zapotec architecture with intricate stonework and iconic red domes under a cloudy sky."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37846603/pexels-photo-37846603.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37846603/pexels-photo-37846603.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Roger Ce",
+          "photographer_url": "https://www.pexels.com/@roger-ce-311041755",
+          "credit": "Photo by Roger Ce on Pexels",
+          "download_location": null,
+          "depicts": "Ancient stone church in Oaxaca, Mexico, with clear blue skies, showcasing historic architecture."
+        },
+        {
+          "idx": 6,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/13th_century_Ramappa_temple%2C_Rudresvara%2C_Palampet_Telangana_India_-_186.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/13th_century_Ramappa_temple%2C_Rudresvara%2C_Palampet_Telangana_India_-_186.jpg/960px-13th_century_Ramappa_temple%2C_Rudresvara%2C_Palampet_Telangana_India_-_186.jpg",
+          "photographer": "Ms Sarah Welch",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:13th_century_Ramappa_temple,_Rudresvara,_Palampet_Telangana_India_-_186.jpg",
+          "credit": "Ms Sarah Welch / Wikimedia Commons (CC0)",
+          "license": "CC0",
+          "download_location": null,
+          "depicts": "13th century Ramappa temple, Rudresvara, Palampet Telangana India - 186 — 13th century Ramappa temple, Rudresvara, Palampet Telangana India - 186 — The Ramappa temples complex is located about 65 kilometers northeast of Warangal (NH 163) and about 2 kilometers south of Palampet village near the 12th-century man made Ramappa lake for irrigation and drinking water. What is a small village of Palampet in early 21st century, was Atukuru in 11th to 13th century, one of two major cities of the Reddys of Recerla – a Shudra caste family that had risen to be one of the most powerful governors (feudatories) within the Kakatiya empire. Devout Hindus, they built major and some of the most spectacular Shaiva, Vaishnava and Shakti temples in medieval Telingana. One group of many temples are found within 10 kilometers of Palampet, close to the Ramappa lake (another group is found in Pillalamarri). Their legacy is also recited in major Sanskrit inscriptions they left. The Ramappa temple complex consists of two temples next to each other, another trikuta temple, a Sanskrit inscription pillar, a Nandi monument and several mandapas. Above image is from the main, large temple that is locally called the Ramappa temple, but also referred to as the Ramalingeswara temple or Rudresvara temple in scholarly sources. Features: This is a square plan temple that follows the principles of temple design in early Hindu texts on architecture (vastu and silpa sastras) It is one of two largest surviving buildings from the Kakatiya era. The temple stands on a jagati platform that is 6.33 inches high from the ground and is molded. It is 125 feet wide, and including the stone stairs at the eastern entrance it is 139 feet long. The temple was built from a specially selected hard and tenacious pink stone with very fine grain size. This allowed it to survive any natural or human attempts to damage or desecrate it. The material also permitted very fine and elaborate reliefs and structural features. Some sections were made from very dense, high quality granite and artwork from these too have survived. The shilpins (artisans) must have used special tools to carve these dense materials. Dhaky and Meister, in Encyclopedia of Indian Temple Architecture (Vol 1 Part 3) call the temple and its artwork as \"spectacular as much for its dimensions as for the excellence of its masonry and decorative carving\". The temple provides an open pradakshinapatha (circumambulation path). The temple has three entrances (east, north and south), all with stone stairs. The temple has pillars with square cross sections and extensive reliefs showing Hindu legends from the Vedas (e.g. Samudra Manthan), Ramayana, Mahabharata, Shaiva Puranas, Vaishnava Puranas (e.g. Bhagavata) and Shakti Puranas. The pilasters in the temple are slender and integrated with the artwork near them. The outer walls of the temple depict mythology, dancers and musicians, along with scenes of Kama (mithuna), Artha and Dharma in horizontal sakhas, that is parallel bands. The gajapatti (dvarapalas) are presented above the kapotapali and below mancika. The placement of makaras and divine figures near the gajapatti is notable. The temple has a square ranga-mandapa (gathering hall) with three layers of decorative reliefs. The mukhya mandapa is a square, about 41 feet across. The eastern entrance has another seated Nandi. Some Jain figures (nude Jinas) are reverentially included inside the temple along with the galaxy of Hindu deities and symbolism, suggestive of close relationship between the two ancient religions of India during the Kakatiya era. The mandapas are provided with stone benches for pilgrims. Eight framed shrines exist in the northeast, northwest, southeast and southwest part of the mukhya mandapa. They once had statues, but these are all missing now. Nataraja is a common decoration found in ceiling sections. The Samudra manthan and other Vedic mythology is oft depicted at the highest layer of reliefs. The temple includes numerous salabhanjikas, particularly below the roof line and along the pillars. These are female Nayikas in delicate S-shaped poses, but curiously lengthened. They demonstrate classical Indian dance postures or carry classical instruments or both. The Vimana is a tritala, vesara style of Hindu architecture. The artwork outside near the Vimana integrates and innovates over the Maru-Gurjara style found in early temples of Gujarat and western India. The lower levels of outer wall reliefs show miniature shrines with deities, but these show signs of deliberate mutilation. The antarala has a dvisakha (two layer) doorway which is carved in all three dimensions. The architrave has Nataraja (Natesa). Goddess Ganga and Yamuna are at their traditional welcoming positions near the sanctum, all polished and serene. The sanctum is square and has a Shiva-linga. Above: example artworks in the ceiling of the main temple For additional information about this temple, other monuments in this complex including the temple kitchen and trikuta temple, the historical context, and Reddys who patronized it, please see: 1. M.A. Dhaky and Michael Meister (1996), Encyclopedia of Indian Temple Architecture, Volume 1, Part 3: Text, American Institute of Indian Studies, pp. 515–536 (particularly pp. 528–536). 2. Ghulam Yazdani (1929), Annual Report of the Archaeological Department of His Exalted Highness the Nizam's Dominions for 1336 F (1926-1927 AD), Archaeological Department of Hyderabad, pp. 1–3."
+        },
+        {
+          "idx": 7,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/13th_century_Ramappa_temple%2C_Rudresvara%2C_Palampet_Telangana_India_-_61.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/13th_century_Ramappa_temple%2C_Rudresvara%2C_Palampet_Telangana_India_-_61.jpg/960px-13th_century_Ramappa_temple%2C_Rudresvara%2C_Palampet_Telangana_India_-_61.jpg",
+          "photographer": "Ms Sarah Welch",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:13th_century_Ramappa_temple,_Rudresvara,_Palampet_Telangana_India_-_61.jpg",
+          "credit": "Ms Sarah Welch / Wikimedia Commons (CC0)",
+          "license": "CC0",
+          "download_location": null,
+          "depicts": "13th century Ramappa temple, Rudresvara, Palampet Telangana India - 61 — 13th century Ramappa temple, Rudresvara, Palampet Telangana India - 61 — The Ramappa temples complex is located about 65 kilometers northeast of Warangal (NH 163) and about 2 kilometers south of Palampet village near the 12th-century man made Ramappa lake for irrigation and drinking water. What is a small village of Palampet in early 21st century, was Atukuru in 11th to 13th century, one of two major cities of the Reddys of Recerla – a Shudra caste family that had risen to be one of the most powerful governors (feudatories) within the Kakatiya empire. Devout Hindus, they built major and some of the most spectacular Shaiva, Vaishnava and Shakti temples in medieval Telingana. One group of many temples are found within 10 kilometers of Palampet, close to the Ramappa lake (another group is found in Pillalamarri). Their legacy is also recited in major Sanskrit inscriptions they left. The Ramappa temple complex consists of two temples next to each other, another trikuta temple, a Sanskrit inscription pillar, a Nandi monument and several mandapas. Above image is from the main, large temple that is locally called the Ramappa temple, but also referred to as the Ramalingeswara temple or Rudresvara temple in scholarly sources. Features: This is a square plan temple that follows the principles of temple design in early Hindu texts on architecture (vastu and silpa sastras) It is one of two largest surviving buildings from the Kakatiya era. The temple stands on a jagati platform that is 6.33 feet high from the ground and is molded. It is 125 feet wide, and including the stone stairs at the eastern entrance it is 139 feet long. The temple was built from a specially selected hard and tenacious pink stone with very fine grain size. This allowed it to survive any natural or human attempts to damage or desecrate it. The material also permitted very fine and elaborate reliefs and structural features. Some sections were made from very dense, high quality granite and artwork from these too have survived. The shilpins (artisans) must have used special tools to carve these dense materials. Dhaky and Meister, in Encyclopedia of Indian Temple Architecture (Vol 1 Part 3) call the temple and its artwork as \"spectacular as much for its dimensions as for the excellence of its masonry and decorative carving\". The temple provides an open pradakshinapatha (circumambulation path). The temple has three entrances (east, north and south), all with stone stairs. The temple has pillars with square cross sections and extensive reliefs showing Hindu legends from the Vedas (e.g. Samudra Manthan), Ramayana, Mahabharata, Shaiva Puranas, Vaishnava Puranas (e.g. Bhagavata) and Shakti Puranas. The pilasters in the temple are slender and integrated with the artwork near them. The outer walls of the temple depict mythology, dancers and musicians, along with scenes of Kama (mithuna), Artha and Dharma in horizontal sakhas, that is parallel bands. The gajapatti (dvarapalas) are presented above the kapotapali and below mancika. The placement of makaras and divine figures near the gajapatti is notable. The temple has a square ranga-mandapa (gathering hall) with three layers of decorative reliefs. The mukhya mandapa is a square, about 41 feet across. The eastern entrance has another seated Nandi. Some Jain figures (nude Jinas) are reverentially included inside the temple along with the galaxy of Hindu deities and symbolism, suggestive of close relationship between the two ancient religions of India during the Kakatiya era. The mandapas are provided with stone benches for pilgrims. Eight framed shrines exist in the northeast, northwest, southeast and southwest part of the mukhya mandapa. They once had statues, but these are all missing now. Nataraja is a common decoration found in ceiling sections. The Samudra manthan and other Vedic mythology is oft depicted at the highest layer of reliefs. The temple includes numerous salabhanjikas, particularly below the roof line and along the pillars. These are female Nayikas in delicate S-shaped poses, but curiously lengthened. They demonstrate classical Indian dance postures or carry classical instruments or both. The Vimana is a tritala, vesara style of Hindu architecture. The artwork outside near the Vimana integrates and innovates over the Maru-Gurjara style found in early temples of Gujarat and western India. The lower levels of outer wall reliefs show miniature shrines with deities, but these show signs of deliberate mutilation. The antarala has a dvisakha (two layer) doorway which is carved in all three dimensions. The architrave has Nataraja (Natesa). Goddess Ganga and Yamuna are at their traditional welcoming positions near the sanctum, all polished and serene. The sanctum is square and has a Shiva-linga. For additional information about this temple, other monuments in this complex including the temple kitchen and trikuta temple, the historical context, and Reddys who patronized it, please see: 1. M.A. Dhaky and Michael Meister (1996), Encyclopedia of Indian Temple Architecture, Volume 1, Part 3: Text, American Institute of Indian Studies, pp. 515–536 (particularly pp. 528–536). 2. Ghulam Yazdani (1929), Annual Report of the Archaeological Department of His Exalted Highness the Nizam's Dominions for 1336 F (1926-1927 AD), Archaeological Department of Hyderabad, pp. 1–3."
+        },
+        {
+          "idx": 8,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/13th_century_Ramappa_temple%2C_Rudresvara%2C_Palampet_Telangana_India_-_145.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/13th_century_Ramappa_temple%2C_Rudresvara%2C_Palampet_Telangana_India_-_145.jpg/960px-13th_century_Ramappa_temple%2C_Rudresvara%2C_Palampet_Telangana_India_-_145.jpg",
+          "photographer": "Ms Sarah Welch",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:13th_century_Ramappa_temple,_Rudresvara,_Palampet_Telangana_India_-_145.jpg",
+          "credit": "Ms Sarah Welch / Wikimedia Commons (CC0)",
+          "license": "CC0",
+          "download_location": null,
+          "depicts": "13th century Ramappa temple, Rudresvara, Palampet Telangana India - 145 — 13th century Ramappa temple, Rudresvara, Palampet Telangana India - 145 — The Ramappa temples complex is located about 65 kilometers northeast of Warangal (NH 163) and about 2 kilometers south of Palampet village near the 12th-century man made Ramappa lake for irrigation and drinking water. What is a small village of Palampet in early 21st century, was Atukuru in 11th to 13th century, one of two major cities of the Reddys of Recerla – a Shudra caste family that had risen to be one of the most powerful governors (feudatories) within the Kakatiya empire. Devout Hindus, they built major and some of the most spectacular Shaiva, Vaishnava and Shakti temples in medieval Telingana. One group of many temples are found within 10 kilometers of Palampet, close to the Ramappa lake (another group is found in Pillalamarri). Their legacy is also recited in major Sanskrit inscriptions they left. The Ramappa temple complex consists of two temples next to each other, another trikuta temple, a Sanskrit inscription pillar, a Nandi monument and several mandapas. Above image is from the main, large temple that is locally called the Ramappa temple, but also referred to as the Ramalingeswara temple or Rudresvara temple in scholarly sources. Features: This is a square plan temple that follows the principles of temple design in early Hindu texts on architecture (vastu and silpa sastras) It is one of two largest surviving buildings from the Kakatiya era. The temple stands on a jagati platform that is 6.33 feet high from the ground and is molded. It is 125 feet wide, and including the stone stairs at the eastern entrance it is 139 feet long. The temple was built from a specially selected hard and tenacious pink stone with very fine grain size. This allowed it to survive any natural or human attempts to damage or desecrate it. The material also permitted very fine and elaborate reliefs and structural features. Some sections were made from very dense, high quality granite and artwork from these too have survived. The shilpins (artisans) must have used special tools to carve these dense materials. Dhaky and Meister, in Encyclopedia of Indian Temple Architecture (Vol 1 Part 3) call the temple and its artwork as \"spectacular as much for its dimensions as for the excellence of its masonry and decorative carving\". The temple provides an open pradakshinapatha (circumambulation path). The temple has three entrances (east, north and south), all with stone stairs. The temple has pillars with square cross sections and extensive reliefs showing Hindu legends from the Vedas (e.g. Samudra Manthan), Ramayana, Mahabharata, Shaiva Puranas, Vaishnava Puranas (e.g. Bhagavata) and Shakti Puranas. The pilasters in the temple are slender and integrated with the artwork near them. The outer walls of the temple depict mythology, dancers and musicians, along with scenes of Kama (mithuna), Artha and Dharma in horizontal sakhas, that is parallel bands. The gajapatti (dvarapalas) are presented above the kapotapali and below mancika. The placement of makaras and divine figures near the gajapatti is notable. The temple has a square ranga-mandapa (gathering hall) with three layers of decorative reliefs. The mukhya mandapa is a square, about 41 feet across. The eastern entrance has another seated Nandi. Some Jain figures (nude Jinas) are reverentially included inside the temple along with the galaxy of Hindu deities and symbolism, suggestive of close relationship between the two ancient religions of India during the Kakatiya era. The mandapas are provided with stone benches for pilgrims. Eight framed shrines exist in the northeast, northwest, southeast and southwest part of the mukhya mandapa. They once had statues, but these are all missing now. Nataraja is a common decoration found in ceiling sections. The Samudra manthan and other Vedic mythology is oft depicted at the highest layer of reliefs. The temple includes numerous salabhanjikas, particularly below the roof line and along the pillars. These are female Nayikas in delicate S-shaped poses, but curiously lengthened. They demonstrate classical Indian dance postures or carry classical instruments or both. The Vimana is a tritala, vesara style of Hindu architecture. The artwork outside near the Vimana integrates and innovates over the Maru-Gurjara style found in early temples of Gujarat and western India. The lower levels of outer wall reliefs show miniature shrines with deities, but these show signs of deliberate mutilation. The antarala has a dvisakha (two layer) doorway which is carved in all three dimensions. The architrave has Nataraja (Natesa). Goddess Ganga and Yamuna are at their traditional welcoming positions near the sanctum, all polished and serene. The sanctum is square and has a Shiva-linga. For additional information about this temple, other monuments in this complex including the temple kitchen and trikuta temple, the historical context, and Reddys who patronized it, please see: 1. M.A. Dhaky and Michael Meister (1996), Encyclopedia of Indian Temple Architecture, Volume 1, Part 3: Text, American Institute of Indian Studies, pp. 515–536 (particularly pp. 528–536). 2. Ghulam Yazdani (1929), Annual Report of the Archaeological Department of His Exalted Highness the Nizam's Dominions for 1336 F (1926-1927 AD), Archaeological Department of Hyderabad, pp. 1–3."
+        }
+      ]
+    },
+    {
+      "id": "figure-3",
+      "type": "figure",
+      "figureIndex": 3,
+      "alt": "A weaver at a treadle loom with a wool rug in progress, Teotitlán del Valle",
+      "caption": "A treadle loom in Teotitlán del Valle, where rugs are colored with cochineal, indigo, and marigold dyes.",
+      "query": "Oaxaca weaver treadle loom wool",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/13685625/pexels-photo-13685625.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/13685625/pexels-photo-13685625.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Walter Alejandro",
+          "photographer_url": "https://www.pexels.com/@walter-alejandro-228509595",
+          "credit": "Photo by Walter Alejandro on Pexels",
+          "download_location": null,
+          "depicts": "An elder artisan weaving carpets in a traditional workshop, Teotitlan del Valle, Mexico."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/32655889/pexels-photo-32655889.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/32655889/pexels-photo-32655889.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Magda Ehlers",
+          "photographer_url": "https://www.pexels.com/@magda-ehlers-pexels",
+          "credit": "Photo by Magda Ehlers on Pexels",
+          "download_location": null,
+          "depicts": "Detailed view of a weaving loom with alpaca wool threads in an artisanal setting."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/36406667/pexels-photo-36406667.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/36406667/pexels-photo-36406667.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Amjad ali",
+          "photographer_url": "https://www.pexels.com/@amjad-ali-2159823888",
+          "credit": "Photo by Amjad ali on Pexels",
+          "download_location": null,
+          "depicts": "Close-up of hands weaving a khaddi chadar on a loom in Islampur, Pakistan."
+        },
+        {
+          "idx": 3,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Loom_%28PSF%29.png",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Loom_%28PSF%29.png/960px-Loom_%28PSF%29.png",
+          "photographer": "Pearson Scott Foresman",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Loom_(PSF).png",
+          "credit": "Pearson Scott Foresman / Wikimedia Commons (Public domain)",
+          "license": "Public domain",
+          "download_location": null,
+          "depicts": "Loom (PSF) — Loom (PSF) — Line drawing of a simple treadle floor loom with two heddles. Warp is labelled. Shows warp beam, lease rods (=laze rods), heddles linked via an overhead pulley, treadles, suspended beater bar with reed, shuttle (in weaver's hand), and the wever's seat. There is also a trough suspended under the warp beam, possibly for lint?"
+        },
+        {
+          "idx": 4,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Simple_treadle_floorloom%2C_line_drawing.png",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Simple_treadle_floorloom%2C_line_drawing.png/960px-Simple_treadle_floorloom%2C_line_drawing.png",
+          "photographer": "Pearson Scott Foresman",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Simple_treadle_floorloom,_line_drawing.png",
+          "credit": "Pearson Scott Foresman / Wikimedia Commons (Public domain)",
+          "license": "Public domain",
+          "download_location": null,
+          "depicts": "Simple treadle floorloom, line drawing — Simple treadle floorloom, line drawing — Line drawing of a simple treadle floor loom with two heddles. Warp is labelled. Shows warp beam, lease rods (=laze rods), heddles linked via an overhead pulley, treadles, suspended beater bar with reed, shuttle (in weaver's hand), and the wever's seat. There is also a trough suspended under the warp beam, possibly for lint?"
+        },
+        {
+          "idx": 5,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Artisans_at_work_%28traditions_Filipino_Heritage%29_01.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Artisans_at_work_%28traditions_Filipino_Heritage%29_01.jpg/960px-Artisans_at_work_%28traditions_Filipino_Heritage%29_01.jpg",
+          "photographer": "SJasminum",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Artisans_at_work_(traditions_Filipino_Heritage)_01.jpg",
+          "credit": "SJasminum / Wikimedia Commons (CC BY-SA 4.0)",
+          "license": "CC BY-SA 4.0",
+          "download_location": null,
+          "depicts": "Artisans at work (traditions Filipino Heritage) 01 — Artisans at work (traditions Filipino Heritage) 01 — Inabel insukit is an inlaid design technique"
+        }
+      ]
+    },
+    {
+      "id": "figure-4",
+      "type": "figure",
+      "figureIndex": 4,
+      "alt": "The carved limestone facade of Templo de Santo Domingo at golden hour, Oaxaca",
+      "caption": "The Templo de Santo Domingo facade at dusk, seen up the pedestrian Andador Macedonio Alcalá.",
+      "query": "Oaxaca carved limestone facade templo",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1675523212590-cf205ac8ad71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjYXJ2ZWQlMjBsaW1lc3RvbmUlMjBmYWNhZGUlMjB0ZW1wbG98ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1675523212590-cf205ac8ad71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjYXJ2ZWQlMjBsaW1lc3RvbmUlMjBmYWNhZGUlMjB0ZW1wbG98ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jorge Fernández Salas",
+          "photographer_url": "https://unsplash.com/@jorgefdezsalas",
+          "credit": "Photo by Jorge Fernández Salas on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/M0lGZK64TuQ/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBjYXJ2ZWQlMjBsaW1lc3RvbmUlMjBmYWNhZGUlMjB0ZW1wbG98ZW58MHwwfHx8MTc4MTA4ODQ3OHww",
+          "depicts": "a group of people standing in front of a large building"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1773694180120-bd54cbb9362e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjYXJ2ZWQlMjBsaW1lc3RvbmUlMjBmYWNhZGUlMjB0ZW1wbG98ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1773694180120-bd54cbb9362e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjYXJ2ZWQlMjBsaW1lc3RvbmUlMjBmYWNhZGUlMjB0ZW1wbG98ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Krzysztof",
+          "photographer_url": "https://unsplash.com/@krzysztof_h",
+          "credit": "Photo by Krzysztof on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/IKHbr0ziIIw/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBjYXJ2ZWQlMjBsaW1lc3RvbmUlMjBmYWNhZGUlMjB0ZW1wbG98ZW58MHwwfHx8MTc4MTA4ODQ3OHww",
+          "depicts": "Ornate stone church facade with two bell towers."
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1652196282791-7fb52d36bbd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjYXJ2ZWQlMjBsaW1lc3RvbmUlMjBmYWNhZGUlMjB0ZW1wbG98ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1652196282791-7fb52d36bbd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjYXJ2ZWQlMjBsaW1lc3RvbmUlMjBmYWNhZGUlMjB0ZW1wbG98ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Sergio Mena Ferreira",
+          "photographer_url": "https://unsplash.com/@sergiomenamx",
+          "credit": "Photo by Sergio Mena Ferreira on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/4WHT89IG0Iw/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBjYXJ2ZWQlMjBsaW1lc3RvbmUlMjBmYWNhZGUlMjB0ZW1wbG98ZW58MHwwfHx8MTc4MTA4ODQ3OHww",
+          "depicts": "a stone building with a city in the background"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/14671874/pexels-photo-14671874.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/14671874/pexels-photo-14671874.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Angel Dominguez",
+          "photographer_url": "https://www.pexels.com/@angel-dominguez-382871429",
+          "credit": "Photo by Angel Dominguez on Pexels",
+          "download_location": null,
+          "depicts": "Captivating view of the Templo de la Compañía de Jesús under a clear blue sky in Oaxaca, Mexico."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37906410/pexels-photo-37906410.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37906410/pexels-photo-37906410.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Ina Ramírez",
+          "photographer_url": "https://www.pexels.com/@ina-ramirez-903018949",
+          "credit": "Photo by Ina Ramírez on Pexels",
+          "download_location": null,
+          "depicts": "A stunning example of colonial architecture in Oaxaca, featuring a grand wooden door and intricate stonework."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/28121882/pexels-photo-28121882.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/28121882/pexels-photo-28121882.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Ollie Craig",
+          "photographer_url": "https://www.pexels.com/@olliecraig1",
+          "credit": "Photo by Ollie Craig on Pexels",
+          "download_location": null,
+          "depicts": "Detailed close-up of ancient Mayan stone wall with carved skulls at Chichén Itzá, Mexico."
+        }
+      ]
+    },
+    {
+      "id": "figure-5",
+      "type": "figure",
+      "figureIndex": 5,
+      "alt": "A Mexican low-cost carrier aircraft at a boarding gate",
+      "caption": "The Mexico City connection: a one-hour hop on a low-cost carrier reaches Oaxaca from the capital.",
+      "query": "Oaxaca mexican low-cost carrier aircraft",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1780283210284-524e0015f15e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBtZXhpY2FuJTIwbG93LWNvc3QlMjBjYXJyaWVyJTIwYWlyY3JhZnR8ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1780283210284-524e0015f15e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBtZXhpY2FuJTIwbG93LWNvc3QlMjBjYXJyaWVyJTIwYWlyY3JhZnR8ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Roger Ce",
+          "photographer_url": "https://unsplash.com/@roger_ce77",
+          "credit": "Photo by Roger Ce on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/MG1ac1y6Og0/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBtZXhpY2FuJTIwbG93LWNvc3QlMjBjYXJyaWVyJTIwYWlyY3JhZnR8ZW58MHwwfHx8MTc4MTA4ODQ3OHww",
+          "depicts": "Rusty sign for mezcal factory valle oaxaca."
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1660670173026-ec491dd3dd1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBtZXhpY2FuJTIwbG93LWNvc3QlMjBjYXJyaWVyJTIwYWlyY3JhZnR8ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1660670173026-ec491dd3dd1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBtZXhpY2FuJTIwbG93LWNvc3QlMjBjYXJyaWVyJTIwYWlyY3JhZnR8ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "ryan doyle",
+          "photographer_url": "https://unsplash.com/@rdoyle99",
+          "credit": "Photo by ryan doyle on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/kO-USq1pmR4/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBtZXhpY2FuJTIwbG93LWNvc3QlMjBjYXJyaWVyJTIwYWlyY3JhZnR8ZW58MHwwfHx8MTc4MTA4ODQ3OHww",
+          "depicts": "a large building with a dome and a courtyard with people walking around — The main square and cathedral in Ciudad de Oaxaca, Mexico. Made by Ryan from MagicSalesBot.com"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1650158474392-4af97d0e148e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBtZXhpY2FuJTIwbG93LWNvc3QlMjBjYXJyaWVyJTIwYWlyY3JhZnR8ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1650158474392-4af97d0e148e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBtZXhpY2FuJTIwbG93LWNvc3QlMjBjYXJyaWVyJTIwYWlyY3JhZnR8ZW58MHwwfHx8MTc4MTA4ODQ3OHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Sergio Mena Ferreira",
+          "photographer_url": "https://unsplash.com/@sergiomenamx",
+          "credit": "Photo by Sergio Mena Ferreira on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/moev7zfpulw/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBtZXhpY2FuJTIwbG93LWNvc3QlMjBjYXJyaWVyJTIwYWlyY3JhZnR8ZW58MHwwfHx8MTc4MTA4ODQ3OHww",
+          "depicts": "a group of pyramids sitting on top of a hill — – Monte Alban west side pyramid complex –"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37848887/pexels-photo-37848887.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37848887/pexels-photo-37848887.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Tuan Vy  Spotter",
+          "photographer_url": "https://www.pexels.com/@tuan-vy-spotter-2152329497",
+          "credit": "Photo by Tuan Vy  Spotter on Pexels",
+          "download_location": null,
+          "depicts": "VietJet Air Airbus A320 with colorful livery captured mid-flight against a cloudy sky."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/14761790/pexels-photo-14761790.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/14761790/pexels-photo-14761790.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Kuiyibo Campos",
+          "photographer_url": "https://www.pexels.com/@kuiyibo",
+          "credit": "Photo by Kuiyibo Campos on Pexels",
+          "download_location": null,
+          "depicts": "Close-up view of an Aeromexico Connect aircraft during takeoff at airport runway."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33242970/pexels-photo-33242970.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33242970/pexels-photo-33242970.png?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Rafael Minguet Delgado",
+          "photographer_url": "https://www.pexels.com/@thales13",
+          "credit": "Photo by Rafael Minguet Delgado on Pexels",
+          "download_location": null,
+          "depicts": "A commercial airplane making a final approach and landing at Valencia Airport, Manises, Spain."
+        },
+        {
+          "idx": 6,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Large_cloud_over_Mexican_landscape.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Large_cloud_over_Mexican_landscape.jpg/960px-Large_cloud_over_Mexican_landscape.jpg",
+          "photographer": "Tomascastelazo",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Large_cloud_over_Mexican_landscape.jpg",
+          "credit": "Tomascastelazo / Wikimedia Commons (CC BY-SA 4.0)",
+          "license": "CC BY-SA 4.0",
+          "download_location": null,
+          "depicts": "Large cloud over Mexican landscape — Large cloud over Mexican landscape — Large cloud over Mexican landscape."
+        },
+        {
+          "idx": 7,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mexican_curious_monkey.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Mexican_curious_monkey.jpg/960px-Mexican_curious_monkey.jpg",
+          "photographer": "Tomas Castelazo",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Mexican_curious_monkey.jpg",
+          "credit": "Tomas Castelazo / Wikimedia Commons (CC BY-SA 3.0)",
+          "license": "CC BY-SA 3.0",
+          "download_location": null,
+          "depicts": "Mexican curious monkey — Mexican curious monkey — Photograph of a street stand of Mexican curious items. Mexican curiosities range from the artistic, the colorful, humorous and religious. Here we have humorous, colorful and religious content."
+        },
+        {
+          "idx": 8,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Mexican_clay_skulls.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mexican_clay_skulls.jpg/960px-Mexican_clay_skulls.jpg",
+          "photographer": "Tomascastelazo",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Mexican_clay_skulls.jpg",
+          "credit": "Tomascastelazo / Wikimedia Commons (CC BY-SA 4.0)",
+          "license": "CC BY-SA 4.0",
+          "download_location": null,
+          "depicts": "Mexican clay skulls — Mexican clay skulls — mexican clay skulls"
+        }
+      ]
+    },
+    {
+      "id": "figure-6",
+      "type": "figure",
+      "figureIndex": 6,
+      "alt": "A marigold-lit Día de Muertos altar with candles and photographs, Oaxaca",
+      "caption": "A family ofrenda during Día de Muertos in Oaxaca — a private act of remembrance, not a show.",
+      "query": "Oaxaca marigold-lit muertos altar candles",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1643584872305-9dffde0d7a0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBtYXJpZ29sZC1saXQlMjBtdWVydG9zJTIwYWx0YXIlMjBjYW5kbGVzfGVufDB8MHx8fDE3ODEwODg0ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1643584872305-9dffde0d7a0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBtYXJpZ29sZC1saXQlMjBtdWVydG9zJTIwYWx0YXIlMjBjYW5kbGVzfGVufDB8MHx8fDE3ODEwODg0ODB8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Eric Prouzet",
+          "photographer_url": "https://unsplash.com/@eprouzet",
+          "credit": "Photo by Eric Prouzet on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/zrqTixzotWE/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBtYXJpZ29sZC1saXQlMjBtdWVydG9zJTIwYWx0YXIlMjBjYW5kbGVzfGVufDB8MHx8fDE3ODEwODg0ODB8MA",
+          "depicts": "a group of stuffed animals hanging from a ceiling — Colorful Skull Ornaments Hanging in an Altar Decorated for Day of the Dead - Two colorful, embroidered skull ornaments hang above a Day of the Dead altar decorated with flowers, candles, skulls, and other traditional decorations. The altar is set up for a celebration of life and remembrance."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/14099345/pexels-photo-14099345.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/14099345/pexels-photo-14099345.png?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jhovani  Morales",
+          "photographer_url": "https://www.pexels.com/@jhovani-morales-242490132",
+          "credit": "Photo by Jhovani  Morales on Pexels",
+          "download_location": null,
+          "depicts": "A young girl lighting candles at a Día de los Muertos cemetery in Oaxaca."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/14288045/pexels-photo-14288045.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/14288045/pexels-photo-14288045.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Isai Matus",
+          "photographer_url": "https://www.pexels.com/@isai-matus-297239489",
+          "credit": "Photo by Isai Matus on Pexels",
+          "download_location": null,
+          "depicts": "Vibrant Day of the Dead altar with candles and marigolds in Oaxaca, Mexico."
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/14099362/pexels-photo-14099362.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/14099362/pexels-photo-14099362.png?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jhovani  Morales",
+          "photographer_url": "https://www.pexels.com/@jhovani-morales-242490132",
+          "credit": "Photo by Jhovani  Morales on Pexels",
+          "download_location": null,
+          "depicts": "Candles illuminate graves during a Day of the Dead celebration in Santa María Atzompa, Oaxaca, México."
+        }
+      ]
+    }
+  ]
+}

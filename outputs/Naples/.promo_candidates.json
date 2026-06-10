@@ -1,0 +1,77 @@
+{
+  "draft": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/naples-vs-rome-southern-italy-gateway_draft_polished.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "The Bay of Naples with Mount Vesuvius at golden hour",
+      "caption": "The Bay of Naples at golden hour — for a southern itinerary, this is what the arrival airport decides.",
+      "query": "Naples bay mount vesuvius",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1590143938579-f77b64e54229?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1590143938579-f77b64e54229?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Nick Fewings",
+          "photographer_url": "https://unsplash.com/@jannerboy62",
+          "credit": "Photo by Nick Fewings on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/DZyMuVWCqaY/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1560861293-84835c7b92e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1560861293-84835c7b92e7?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Belinda Fewings",
+          "photographer_url": "https://unsplash.com/@bel2000a",
+          "credit": "Photo by Belinda Fewings on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/_KCniHhhbvs/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1775188693677-559dc3849d49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1775188693677-559dc3849d49?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Meina Yin",
+          "photographer_url": "https://unsplash.com/@meinayin",
+          "credit": "Photo by Meina Yin on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/mo0AxfD_PiQ/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/9718900/pexels-photo-9718900.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/9718900/pexels-photo-9718900.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Daniel Eliashevsky",
+          "photographer_url": "https://www.pexels.com/@daniel-eliashevsky-30667400",
+          "credit": "Photo by Daniel Eliashevsky on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17311125/pexels-photo-17311125.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17311125/pexels-photo-17311125.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "K",
+          "photographer_url": "https://www.pexels.com/@kelly",
+          "credit": "Photo by K on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12496249/pexels-photo-12496249.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12496249/pexels-photo-12496249.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "K",
+          "photographer_url": "https://www.pexels.com/@kelly",
+          "credit": "Photo by K on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

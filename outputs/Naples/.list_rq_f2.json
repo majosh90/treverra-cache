@@ -1,0 +1,78 @@
+{
+  "draft": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/10-things-naples-3-day-stopover_draft_polished.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Classical sculpture gallery at the Naples National Archaeological Museum",
+      "caption": "The Farnese collection at MANN — see the museum before the ruins and Pompeii becomes legible.",
+      "query": "Naples archaeological museum statue",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1638256738714-b3f7b306ccd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBhcmNoYWVvbG9naWNhbCUyMG11c2V1bSUyMHN0YXR1ZXxlbnwwfDB8fHwxNzgwODY5NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1638256738714-b3f7b306ccd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBhcmNoYWVvbG9naWNhbCUyMG11c2V1bSUyMHN0YXR1ZXxlbnwwfDB8fHwxNzgwODY5NDQzfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Rosario Esposito La Rossa",
+          "photographer_url": "https://unsplash.com/@rosarioespositolarossa",
+          "credit": "Photo by Rosario Esposito La Rossa on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/fjZJL_ysCBQ/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBhcmNoYWVvbG9naWNhbCUyMG11c2V1bSUyMHN0YXR1ZXxlbnwwfDB8fHwxNzgwODY5NDQzfDA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1778656577096-ae514824e256?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBhcmNoYWVvbG9naWNhbCUyMG11c2V1bSUyMHN0YXR1ZXxlbnwwfDB8fHwxNzgwODY5NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1778656577096-ae514824e256?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBhcmNoYWVvbG9naWNhbCUyMG11c2V1bSUyMHN0YXR1ZXxlbnwwfDB8fHwxNzgwODY5NDQzfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Margo Evardson",
+          "photographer_url": "https://unsplash.com/@stadinstudio",
+          "credit": "Photo by Margo Evardson on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/2H8Nx1Ue6dY/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBhcmNoYWVvbG9naWNhbCUyMG11c2V1bSUyMHN0YXR1ZXxlbnwwfDB8fHwxNzgwODY5NDQzfDA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1594478683875-9ec3f559225e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBhcmNoYWVvbG9naWNhbCUyMG11c2V1bSUyMHN0YXR1ZXxlbnwwfDB8fHwxNzgwODY5NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1594478683875-9ec3f559225e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBhcmNoYWVvbG9naWNhbCUyMG11c2V1bSUyMHN0YXR1ZXxlbnwwfDB8fHwxNzgwODY5NDQzfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Vladimir De Vico",
+          "photographer_url": "https://unsplash.com/@vladimirdevico",
+          "credit": "Photo by Vladimir De Vico on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/UUBJukdThKc/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBhcmNoYWVvbG9naWNhbCUyMG11c2V1bSUyMHN0YXR1ZXxlbnwwfDB8fHwxNzgwODY5NDQzfDA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/18747111/pexels-photo-18747111.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/18747111/pexels-photo-18747111.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Ad Thiry",
+          "photographer_url": "https://www.pexels.com/@adthiry",
+          "credit": "Photo by Ad Thiry on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37857566/pexels-photo-37857566.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37857566/pexels-photo-37857566.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Osviel Rodriguez Valdés",
+          "photographer_url": "https://www.pexels.com/@osviel91",
+          "credit": "Photo by Osviel Rodriguez Valdés on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/32462645/pexels-photo-32462645.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/32462645/pexels-photo-32462645.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Nataly Nagorska",
+          "photographer_url": "https://www.pexels.com/@nataly-nagorska-76909630",
+          "credit": "Photo by Nataly Nagorska on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

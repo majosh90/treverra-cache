@@ -1,0 +1,48 @@
+{
+  "draft": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/weekend-in-vic-from-barcelona_draft_polished.md",
+  "city": "Vic",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Catedral de Sant Pere interior, Vic — wide-angle view toward the apse showing the gold-and-bronze Sert mural cycle covering the nave walls",
+      "caption": "The Sert mural cycle in Vic's Cathedral: twenty-two compositions repainted in gold-and-bronze after the originals were destroyed in 1936.",
+      "query": "Catedral de Vic cathedral interior nave",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34547289/pexels-photo-34547289.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34547289/pexels-photo-34547289.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "José Maldonado Díaz",
+          "photographer_url": "https://www.pexels.com/@jose-maldonado-diaz-789194194",
+          "credit": "Photo by José Maldonado Díaz on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33509153/pexels-photo-33509153.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33509153/pexels-photo-33509153.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "umut erdem",
+          "photographer_url": "https://www.pexels.com/@umut-erdem-2149228565",
+          "credit": "Photo by umut erdem on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/5567952/pexels-photo-5567952.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/5567952/pexels-photo-5567952.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jo Kassis",
+          "photographer_url": "https://www.pexels.com/@jokassis",
+          "credit": "Photo by Jo Kassis on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

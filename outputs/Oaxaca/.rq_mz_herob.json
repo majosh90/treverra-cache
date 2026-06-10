@@ -1,0 +1,50 @@
+{
+  "draft": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/what-is-mezcal-travelers-guide_draft_polished.md",
+  "city": "Oaxaca",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "A clay copita of mezcal poured from an unlabeled bottle, with lime and worm salt, Oaxaca",
+      "caption": "A copita of espadín mezcal in a small Oaxaca cantina — the anonymous, small-producer pour.",
+      "query": "agave field palenque mezcal Oaxaca",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17045657/pexels-photo-17045657.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17045657/pexels-photo-17045657.png?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Gustavo  Romero Monterroza",
+          "photographer_url": "https://www.pexels.com/@gustavo-romero-monterroza-296480298",
+          "credit": "Photo by Gustavo  Romero Monterroza on Pexels",
+          "download_location": null,
+          "depicts": "Beautiful scenic view of agave fields against the backdrop of Sierra Madre mountains in Oaxaca, Mexico."
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/27575885/pexels-photo-27575885.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/27575885/pexels-photo-27575885.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Ricardo Olvera",
+          "photographer_url": "https://www.pexels.com/@ricardo-olvera-225422504",
+          "credit": "Photo by Ricardo Olvera on Pexels",
+          "download_location": null,
+          "depicts": "Scenic view of an agave field in Oaxaca, Mexico at sunrise with distant mountains."
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/27561362/pexels-photo-27561362.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/27561362/pexels-photo-27561362.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Ricardo Olvera",
+          "photographer_url": "https://www.pexels.com/@ricardo-olvera-225422504",
+          "credit": "Photo by Ricardo Olvera on Pexels",
+          "download_location": null,
+          "depicts": "Stunning view of agave fields with mountains and clouds in Oaxaca, Mexico, at dawn."
+        }
+      ]
+    }
+  ]
+}

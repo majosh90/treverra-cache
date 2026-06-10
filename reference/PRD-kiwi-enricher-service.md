@@ -112,4 +112,12 @@ Secrets (`SUPABASE_DEV_URL`, service-role key) live in GitHub Actions secrets; n
 ## 12. Remaining pre-build checks
 
 - Confirm (against the site codebase, when convenient) whether the app writes to `search_cache` on user searches — gates Tier 2.
-- Verify GH Actions egress can reach `mcp.kiwi.com` on first workflow run (expected fine; the endpoint is public).
+- Verify GH Actions egress can reach `mcp.kiwi.com` on first workflow run — ✅ verified 2026-06-04 (first dispatch green: 17 refreshed, 4 skipped, 42 rows / 2,032 itineraries).
+
+> **Deployment note (2026-06-04):** the service lives in its own repo, **`majosh90/treverra-cache`** — deliberately separate from the Treverra *site* repo (different codebase; also prevents `runs.log` commit-backs from triggering site deploys).
+
+## 13. v1.1 backlog
+
+- **Expired-bucket cleanup (Josh, 2026-06-04):** add a post-run step — `DELETE FROM search_cache WHERE window_end < CURRENT_DATE - 30` — so dead travel-window rows don't accumulate forever (119 of the current rows are already-expired April/May buckets). Add after burn-in, not during.
+- **Tier 2 organic corridors** (§5) — gated on prod traffic + confirmed app write-through.
+- **Extra date bands** → superseded by the full design: **`PRD-kiwi-ladder-M6.md`** (20-rung epoch-grid bucket ladder; 300-day coverage from +14; one rung/day; sized against the verified 21-day Edge-Function read-TTL; also absorbs the cleanup item above and revises the cockpit threshold 12 → 22).

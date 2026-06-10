@@ -1,0 +1,78 @@
+{
+  "draft": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/10-things-naples-3-day-stopover_draft_polished.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-5",
+      "type": "figure",
+      "figureIndex": 5,
+      "alt": "Double-ramp Baroque staircase at Palazzo dello Spagnolo, Naples",
+      "caption": "Palazzo dello Spagnolo's double-ramp staircase in Rione Sanità, three minutes from the catacombs.",
+      "query": "Palazzo dello Spagnolo staircase",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1599778022144-a35ed12f24a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYWxhenpvJTIwZGVsbG8lMjBTcGFnbm9sbyUyMHN0YWlyY2FzZXxlbnwwfDB8fHwxNzgwODY5NDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1599778022144-a35ed12f24a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYWxhenpvJTIwZGVsbG8lMjBTcGFnbm9sbyUyMHN0YWlyY2FzZXxlbnwwfDB8fHwxNzgwODY5NDQ0fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Mert Kahveci",
+          "photographer_url": "https://unsplash.com/@mertkahveci",
+          "credit": "Photo by Mert Kahveci on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/DS8f4Gzj-Q8/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxQYWxhenpvJTIwZGVsbG8lMjBTcGFnbm9sbyUyMHN0YWlyY2FzZXxlbnwwfDB8fHwxNzgwODY5NDQ0fDA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1561632669-7f55f7975606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYWxhenpvJTIwZGVsbG8lMjBTcGFnbm9sbyUyMHN0YWlyY2FzZXxlbnwwfDB8fHwxNzgwODY5NDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1561632669-7f55f7975606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYWxhenpvJTIwZGVsbG8lMjBTcGFnbm9sbyUyMHN0YWlyY2FzZXxlbnwwfDB8fHwxNzgwODY5NDQ0fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Sam Williams",
+          "photographer_url": "https://unsplash.com/@sam_williams",
+          "credit": "Photo by Sam Williams on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/UuGAw6nF0Vw/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxQYWxhenpvJTIwZGVsbG8lMjBTcGFnbm9sbyUyMHN0YWlyY2FzZXxlbnwwfDB8fHwxNzgwODY5NDQ0fDA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1689475132729-ae3341bd9dda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYWxhenpvJTIwZGVsbG8lMjBTcGFnbm9sbyUyMHN0YWlyY2FzZXxlbnwwfDB8fHwxNzgwODY5NDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1689475132729-ae3341bd9dda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYWxhenpvJTIwZGVsbG8lMjBTcGFnbm9sbyUyMHN0YWlyY2FzZXxlbnwwfDB8fHwxNzgwODY5NDQ0fDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jorge Salazar",
+          "photographer_url": "https://unsplash.com/@jlsfilms",
+          "credit": "Photo by Jorge Salazar on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/YbO1Q6HNbfw/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxQYWxhenpvJTIwZGVsbG8lMjBTcGFnbm9sbyUyMHN0YWlyY2FzZXxlbnwwfDB8fHwxNzgwODY5NDQ0fDA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/7345781/pexels-photo-7345781.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/7345781/pexels-photo-7345781.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "antonio filigno",
+          "photographer_url": "https://www.pexels.com/@antonio-filigno-159809",
+          "credit": "Photo by antonio filigno on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/16689656/pexels-photo-16689656.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/16689656/pexels-photo-16689656.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "antonio filigno",
+          "photographer_url": "https://www.pexels.com/@antonio-filigno-159809",
+          "credit": "Photo by antonio filigno on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17319014/pexels-photo-17319014.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17319014/pexels-photo-17319014.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Keke Cheng",
+          "photographer_url": "https://www.pexels.com/@keke-cheng-586334408",
+          "credit": "Photo by Keke Cheng on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

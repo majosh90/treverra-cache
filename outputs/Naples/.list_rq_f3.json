@@ -1,0 +1,78 @@
+{
+  "draft": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/10-things-naples-3-day-stopover_draft_polished.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-3",
+      "type": "figure",
+      "figureIndex": 3,
+      "alt": "Preserved Roman room with mosaic floor and intact roof at Herculaneum",
+      "caption": "A Herculaneum interior — the intact roofs and beams are the case for choosing it over Pompeii.",
+      "query": "Herculaneum ruins ancient Roman houses",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1601231439751-b0fe5ab6f8b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxIZXJjdWxhbmV1bSUyMHJ1aW5zJTIwYW5jaWVudCUyMFJvbWFuJTIwaG91c2VzfGVufDB8MHx8fDE3ODA4NjUzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1601231439751-b0fe5ab6f8b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxIZXJjdWxhbmV1bSUyMHJ1aW5zJTIwYW5jaWVudCUyMFJvbWFuJTIwaG91c2VzfGVufDB8MHx8fDE3ODA4NjUzMjV8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "David Gabrić",
+          "photographer_url": "https://unsplash.com/@daconja",
+          "credit": "Photo by David Gabrić on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/1_lfeLKq_H4/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxIZXJjdWxhbmV1bSUyMHJ1aW5zJTIwYW5jaWVudCUyMFJvbWFuJTIwaG91c2VzfGVufDB8MHx8fDE3ODA4NjUzMjV8MA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1717518215150-dbee9416a940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxIZXJjdWxhbmV1bSUyMHJ1aW5zJTIwYW5jaWVudCUyMFJvbWFuJTIwaG91c2VzfGVufDB8MHx8fDE3ODA4NjUzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1717518215150-dbee9416a940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxIZXJjdWxhbmV1bSUyMHJ1aW5zJTIwYW5jaWVudCUyMFJvbWFuJTIwaG91c2VzfGVufDB8MHx8fDE3ODA4NjUzMjV8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Alexis Presa",
+          "photographer_url": "https://unsplash.com/@alexispresa",
+          "credit": "Photo by Alexis Presa on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/V436ENEbO3E/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxIZXJjdWxhbmV1bSUyMHJ1aW5zJTIwYW5jaWVudCUyMFJvbWFuJTIwaG91c2VzfGVufDB8MHx8fDE3ODA4NjUzMjV8MA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1707382510351-84efe366e878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxIZXJjdWxhbmV1bSUyMHJ1aW5zJTIwYW5jaWVudCUyMFJvbWFuJTIwaG91c2VzfGVufDB8MHx8fDE3ODA4NjUzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1707382510351-84efe366e878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxIZXJjdWxhbmV1bSUyMHJ1aW5zJTIwYW5jaWVudCUyMFJvbWFuJTIwaG91c2VzfGVufDB8MHx8fDE3ODA4NjUzMjV8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Mohammed Zayan Khan",
+          "photographer_url": "https://unsplash.com/@a_zayan",
+          "credit": "Photo by Mohammed Zayan Khan on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/U-Ary2Zw1RE/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxIZXJjdWxhbmV1bSUyMHJ1aW5zJTIwYW5jaWVudCUyMFJvbWFuJTIwaG91c2VzfGVufDB8MHx8fDE3ODA4NjUzMjV8MA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30204964/pexels-photo-30204964.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30204964/pexels-photo-30204964.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jiří Dočkal",
+          "photographer_url": "https://www.pexels.com/@jiri-dockal-193602865",
+          "credit": "Photo by Jiří Dočkal on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30204925/pexels-photo-30204925.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30204925/pexels-photo-30204925.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jiří Dočkal",
+          "photographer_url": "https://www.pexels.com/@jiri-dockal-193602865",
+          "credit": "Photo by Jiří Dočkal on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/33289741/pexels-photo-33289741.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/33289741/pexels-photo-33289741.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Benni Fish",
+          "photographer_url": "https://www.pexels.com/@benni-fish-40038242",
+          "credit": "Photo by Benni Fish on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

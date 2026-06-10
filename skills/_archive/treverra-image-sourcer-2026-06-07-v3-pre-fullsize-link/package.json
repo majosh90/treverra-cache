@@ -1,0 +1,18 @@
+{
+  "name": "treverra-image-sourcer",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Fill image-URL + credit slots in a polished Treverra draft from Unsplash + Pexels (license-clear, attribution captured). The 'wide polisher'.",
+  "main": "source-images.js",
+  "type": "commonjs",
+  "bin": {
+    "treverra-image-sourcer": "source-images.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "candidates": "node source-images.js",
+    "apply": "node source-images.js --apply"
+  }
+}

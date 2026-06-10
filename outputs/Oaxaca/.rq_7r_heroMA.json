@@ -1,0 +1,83 @@
+{
+  "draft": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/7-reasons-build-mexico-trip-around-oaxaca_draft_polished.md",
+  "city": "Oaxaca",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "Charcoal grills and hanging smoke in the Pasillo de Humo at Mercado 20 de Noviembre, Oaxaca",
+      "caption": "The Pasillo de Humo at Mercado 20 de Noviembre, where cooks grill tasajo to order over charcoal.",
+      "query": "Monte Albán Zapotec pyramids plaza Oaxaca panorama",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1530455235907-0a59ea1e04ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxNb250ZSUyMEFsYiVDMyVBMW4lMjBaYXBvdGVjJTIwcHlyYW1pZHMlMjBwbGF6YSUyME9heGFjYSUyMHBhbm9yYW1hfGVufDB8MHx8fDE3ODEwODkyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1530455235907-0a59ea1e04ea?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxNb250ZSUyMEFsYiVDMyVBMW4lMjBaYXBvdGVjJTIwcHlyYW1pZHMlMjBwbGF6YSUyME9heGFjYSUyMHBhbm9yYW1hfGVufDB8MHx8fDE3ODEwODkyMjF8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Matthew Essman",
+          "photographer_url": "https://unsplash.com/@thetruth23",
+          "credit": "Photo by Matthew Essman on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/Kswnnx95_YU/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxNb250ZSUyMEFsYiVDMyVBMW4lMjBaYXBvdGVjJTIwcHlyYW1pZHMlMjBwbGF6YSUyME9heGFjYSUyMHBhbm9yYW1hfGVufDB8MHx8fDE3ODEwODkyMjF8MA",
+          "depicts": "green trees under blue cloudy sky scenery"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1599596706606-70eae0feaa6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxNb250ZSUyMEFsYiVDMyVBMW4lMjBaYXBvdGVjJTIwcHlyYW1pZHMlMjBwbGF6YSUyME9heGFjYSUyMHBhbm9yYW1hfGVufDB8MHx8fDE3ODEwODkyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1599596706606-70eae0feaa6b?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxNb250ZSUyMEFsYiVDMyVBMW4lMjBaYXBvdGVjJTIwcHlyYW1pZHMlMjBwbGF6YSUyME9heGFjYSUyMHBhbm9yYW1hfGVufDB8MHx8fDE3ODEwODkyMjF8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Rogelio Gonzalez",
+          "photographer_url": "https://unsplash.com/@rgonzalezvisuals",
+          "credit": "Photo by Rogelio Gonzalez on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/nDuLYTwkhjg/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxNb250ZSUyMEFsYiVDMyVBMW4lMjBaYXBvdGVjJTIwcHlyYW1pZHMlMjBwbGF6YSUyME9heGFjYSUyMHBhbm9yYW1hfGVufDB8MHx8fDE3ODEwODkyMjF8MA",
+          "depicts": "brown concrete blocks on green grass field during daytime"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1626052762883-637a14cd6b54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxNb250ZSUyMEFsYiVDMyVBMW4lMjBaYXBvdGVjJTIwcHlyYW1pZHMlMjBwbGF6YSUyME9heGFjYSUyMHBhbm9yYW1hfGVufDB8MHx8fDE3ODEwODkyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1626052762883-637a14cd6b54?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxNb250ZSUyMEFsYiVDMyVBMW4lMjBaYXBvdGVjJTIwcHlyYW1pZHMlMjBwbGF6YSUyME9heGFjYSUyMHBhbm9yYW1hfGVufDB8MHx8fDE3ODEwODkyMjF8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Gabriel Tovar",
+          "photographer_url": "https://unsplash.com/@gabrielrana",
+          "credit": "Photo by Gabriel Tovar on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/21a5dT0G-3w/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxNb250ZSUyMEFsYiVDMyVBMW4lMjBaYXBvdGVjJTIwcHlyYW1pZHMlMjBwbGF6YSUyME9heGFjYSUyMHBhbm9yYW1hfGVufDB8MHx8fDE3ODEwODkyMjF8MA",
+          "depicts": "brown brick wall on green grass field under blue sky and white clouds during daytime"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/35784848/pexels-photo-35784848.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/35784848/pexels-photo-35784848.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Daniel Arenas",
+          "photographer_url": "https://www.pexels.com/@daniel-arenas-1618870607",
+          "credit": "Photo by Daniel Arenas on Pexels",
+          "download_location": null,
+          "depicts": "Explore the ancient Zapotec ruins of Monte Albán in Oaxaca, Mexico, with scattered tourists."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17133117/pexels-photo-17133117.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17133117/pexels-photo-17133117.png?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Josue Miranda",
+          "photographer_url": "https://www.pexels.com/@josue-miranda-593117802",
+          "credit": "Photo by Josue Miranda on Pexels",
+          "download_location": null,
+          "depicts": "Explore the ancient Monte Albán ruins in Oaxaca, Mexico."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12709979/pexels-photo-12709979.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12709979/pexels-photo-12709979.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Julio Maciel",
+          "photographer_url": "https://www.pexels.com/@juliomaciel",
+          "credit": "Photo by Julio Maciel on Pexels",
+          "download_location": null,
+          "depicts": "Explore the ancient ruins of Monte Albán, showcasing stunning architecture and scenic views in Oaxaca, Mexico."
+        }
+      ]
+    }
+  ]
+}

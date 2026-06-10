@@ -1,0 +1,647 @@
+{
+  "draft": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/10-things-naples-3-day-stopover_draft_polished.md",
+  "city": "Naples",
+  "slot_count": 11,
+  "contact_sheet": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "The Bay of Naples with Mount Vesuvius and Castel dell'Ovo at golden hour",
+      "caption": "The Bay of Naples from the Lungomare Caracciolo, Vesuvius on the horizon — the city's defining geography.",
+      "query": "Naples bay mount vesuvius",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1590143938579-f77b64e54229?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1590143938579-f77b64e54229?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Nick Fewings",
+          "photographer_url": "https://unsplash.com/@jannerboy62",
+          "credit": "Photo by Nick Fewings on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/DZyMuVWCqaY/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1560861293-84835c7b92e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1560861293-84835c7b92e7?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Belinda Fewings",
+          "photographer_url": "https://unsplash.com/@bel2000a",
+          "credit": "Photo by Belinda Fewings on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/_KCniHhhbvs/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1775188693677-559dc3849d49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1775188693677-559dc3849d49?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Meina Yin",
+          "photographer_url": "https://unsplash.com/@meinayin",
+          "credit": "Photo by Meina Yin on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/mo0AxfD_PiQ/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBiYXklMjBtb3VudCUyMHZlc3V2aXVzfGVufDB8MHx8fDE3ODA4NjUyNzV8MA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/9718900/pexels-photo-9718900.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/9718900/pexels-photo-9718900.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Daniel Eliashevsky",
+          "photographer_url": "https://www.pexels.com/@daniel-eliashevsky-30667400",
+          "credit": "Photo by Daniel Eliashevsky on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17311125/pexels-photo-17311125.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17311125/pexels-photo-17311125.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "K",
+          "photographer_url": "https://www.pexels.com/@kelly",
+          "credit": "Photo by K on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12496249/pexels-photo-12496249.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12496249/pexels-photo-12496249.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "K",
+          "photographer_url": "https://www.pexels.com/@kelly",
+          "credit": "Photo by K on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-0",
+      "type": "figure",
+      "figureIndex": 0,
+      "alt": "The Veiled Christ marble sculpture in Cappella Sansevero, Naples",
+      "caption": "Sanmartino's Veiled Christ in the Cappella Sansevero — the veil is carved marble, not cloth.",
+      "query": "Naples veiled christ marble sculpture",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1745668370523-798321871830?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjB2ZWlsZWQlMjBjaHJpc3QlMjBtYXJibGUlMjBzY3VscHR1cmV8ZW58MHwwfHx8MTc4MDg2OTQxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1745668370523-798321871830?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjB2ZWlsZWQlMjBjaHJpc3QlMjBtYXJibGUlMjBzY3VscHR1cmV8ZW58MHwwfHx8MTc4MDg2OTQxNXww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Gennaro Di Marzo",
+          "photographer_url": "https://unsplash.com/@zgends",
+          "credit": "Photo by Gennaro Di Marzo on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/Yqsh1N1lsVI/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjB2ZWlsZWQlMjBjaHJpc3QlMjBtYXJibGUlMjBzY3VscHR1cmV8ZW58MHwwfHx8MTc4MDg2OTQxNXww"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1693952354783-a1c8520288e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjB2ZWlsZWQlMjBjaHJpc3QlMjBtYXJibGUlMjBzY3VscHR1cmV8ZW58MHwwfHx8MTc4MDg2OTQxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1693952354783-a1c8520288e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjB2ZWlsZWQlMjBjaHJpc3QlMjBtYXJibGUlMjBzY3VscHR1cmV8ZW58MHwwfHx8MTc4MDg2OTQxNXww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Valerio Giannattasio",
+          "photographer_url": "https://unsplash.com/@valeographia",
+          "credit": "Photo by Valerio Giannattasio on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/jTtQDvLY_O0/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjB2ZWlsZWQlMjBjaHJpc3QlMjBtYXJibGUlMjBzY3VscHR1cmV8ZW58MHwwfHx8MTc4MDg2OTQxNXww"
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/13338382/pexels-photo-13338382.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/13338382/pexels-photo-13338382.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Debora D",
+          "photographer_url": "https://www.pexels.com/@debora-d-44735528",
+          "credit": "Photo by Debora D on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/18586683/pexels-photo-18586683.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/18586683/pexels-photo-18586683.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "MAURO FOSSATI",
+          "photographer_url": "https://www.pexels.com/@fox70",
+          "credit": "Photo by MAURO FOSSATI on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30047372/pexels-photo-30047372.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30047372/pexels-photo-30047372.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Budget Bizar",
+          "photographer_url": "https://www.pexels.com/@budget-bizar-92378004",
+          "credit": "Photo by Budget Bizar on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-1",
+      "type": "figure",
+      "figureIndex": 1,
+      "alt": "Spaccanapoli street running straight through Naples' historic center",
+      "caption": "Spaccanapoli follows the Greek grid of 470 BC — walk it before the 11 a.m. crowds.",
+      "query": "Naples spaccanapoli street running straight",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1689506859587-3f2ac305b256?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBzcGFjY2FuYXBvbGklMjBzdHJlZXQlMjBydW5uaW5nJTIwc3RyYWlnaHR8ZW58MHwwfHx8MTc4MDg2OTQxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1689506859587-3f2ac305b256?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBzcGFjY2FuYXBvbGklMjBzdHJlZXQlMjBydW5uaW5nJTIwc3RyYWlnaHR8ZW58MHwwfHx8MTc4MDg2OTQxNnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Diego Mattevi",
+          "photographer_url": "https://unsplash.com/@diegomattevi",
+          "credit": "Photo by Diego Mattevi on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/kv9yay2CwDs/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBzcGFjY2FuYXBvbGklMjBzdHJlZXQlMjBydW5uaW5nJTIwc3RyYWlnaHR8ZW58MHwwfHx8MTc4MDg2OTQxNnww"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1730346055217-61b50e436f3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBzcGFjY2FuYXBvbGklMjBzdHJlZXQlMjBydW5uaW5nJTIwc3RyYWlnaHR8ZW58MHwwfHx8MTc4MDg2OTQxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1730346055217-61b50e436f3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBzcGFjY2FuYXBvbGklMjBzdHJlZXQlMjBydW5uaW5nJTIwc3RyYWlnaHR8ZW58MHwwfHx8MTc4MDg2OTQxNnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Joshi Milestoner",
+          "photographer_url": "https://unsplash.com/@joshimilestoner",
+          "credit": "Photo by Joshi Milestoner on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/ztWTkME7Kv8/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBzcGFjY2FuYXBvbGklMjBzdHJlZXQlMjBydW5uaW5nJTIwc3RyYWlnaHR8ZW58MHwwfHx8MTc4MDg2OTQxNnww"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1517162782687-5c13404d7780?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBzcGFjY2FuYXBvbGklMjBzdHJlZXQlMjBydW5uaW5nJTIwc3RyYWlnaHR8ZW58MHwwfHx8MTc4MDg2OTQxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1517162782687-5c13404d7780?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBzcGFjY2FuYXBvbGklMjBzdHJlZXQlMjBydW5uaW5nJTIwc3RyYWlnaHR8ZW58MHwwfHx8MTc4MDg2OTQxNnww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Paola Andrea",
+          "photographer_url": "https://unsplash.com/@paola_andrea",
+          "credit": "Photo by Paola Andrea on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/k7jsksXpLSo/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBzcGFjY2FuYXBvbGklMjBzdHJlZXQlMjBydW5uaW5nJTIwc3RyYWlnaHR8ZW58MHwwfHx8MTc4MDg2OTQxNnww"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12530448/pexels-photo-12530448.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12530448/pexels-photo-12530448.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "K",
+          "photographer_url": "https://www.pexels.com/@kelly",
+          "credit": "Photo by K on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/35512922/pexels-photo-35512922.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/35512922/pexels-photo-35512922.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Zak Mir",
+          "photographer_url": "https://www.pexels.com/@zak-mir-2158162344",
+          "credit": "Photo by Zak Mir on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37724023/pexels-photo-37724023.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37724023/pexels-photo-37724023.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "George Piskov",
+          "photographer_url": "https://www.pexels.com/@george-piskov-289673052",
+          "credit": "Photo by George Piskov on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Classical sculpture gallery at the Naples National Archaeological Museum",
+      "caption": "The Farnese collection at MANN — see the museum before the ruins and Pompeii becomes legible.",
+      "query": "Naples classical sculpture gallery",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/6310428/pexels-photo-6310428.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/6310428/pexels-photo-6310428.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Plato Terentev",
+          "photographer_url": "https://www.pexels.com/@plato-terentev-3804555",
+          "credit": "Photo by Plato Terentev on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/36427833/pexels-photo-36427833.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/36427833/pexels-photo-36427833.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Patricia Bozan",
+          "photographer_url": "https://www.pexels.com/@patricia-bozan-2151752743",
+          "credit": "Photo by Patricia Bozan on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/11840357/pexels-photo-11840357.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/11840357/pexels-photo-11840357.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "dilara irem",
+          "photographer_url": "https://www.pexels.com/@dilara-irem-144475329",
+          "credit": "Photo by dilara irem on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-3",
+      "type": "figure",
+      "figureIndex": 3,
+      "alt": "Preserved Roman room with mosaic floor and intact roof at Herculaneum",
+      "caption": "A Herculaneum interior — the intact roofs and beams are the case for choosing it over Pompeii.",
+      "query": "Naples preserved roman room mosaic",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1592488881715-4bfcb5b7a911?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBwcmVzZXJ2ZWQlMjByb21hbiUyMHJvb20lMjBtb3NhaWN8ZW58MHwwfHx8MTc4MDg2OTQxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1592488881715-4bfcb5b7a911?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBwcmVzZXJ2ZWQlMjByb21hbiUyMHJvb20lMjBtb3NhaWN8ZW58MHwwfHx8MTc4MDg2OTQxN3ww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Nick Fewings",
+          "photographer_url": "https://unsplash.com/@jannerboy62",
+          "credit": "Photo by Nick Fewings on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/YViIuZgApRY/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBwcmVzZXJ2ZWQlMjByb21hbiUyMHJvb20lMjBtb3NhaWN8ZW58MHwwfHx8MTc4MDg2OTQxN3ww"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1663875850672-130418504658?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBwcmVzZXJ2ZWQlMjByb21hbiUyMHJvb20lMjBtb3NhaWN8ZW58MHwwfHx8MTc4MDg2OTQxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1663875850672-130418504658?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBwcmVzZXJ2ZWQlMjByb21hbiUyMHJvb20lMjBtb3NhaWN8ZW58MHwwfHx8MTc4MDg2OTQxN3ww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Tamal Mukhopadhyay",
+          "photographer_url": "https://unsplash.com/@tamal_mukherjee",
+          "credit": "Photo by Tamal Mukhopadhyay on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/rFHty1_0oBM/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBwcmVzZXJ2ZWQlMjByb21hbiUyMHJvb20lMjBtb3NhaWN8ZW58MHwwfHx8MTc4MDg2OTQxN3ww"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1612285476216-91b9b9932db3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBwcmVzZXJ2ZWQlMjByb21hbiUyMHJvb20lMjBtb3NhaWN8ZW58MHwwfHx8MTc4MDg2OTQxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1612285476216-91b9b9932db3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBwcmVzZXJ2ZWQlMjByb21hbiUyMHJvb20lMjBtb3NhaWN8ZW58MHwwfHx8MTc4MDg2OTQxN3ww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Yaopey Yong",
+          "photographer_url": "https://unsplash.com/@yaopey",
+          "credit": "Photo by Yaopey Yong on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/S_IAqi6liHc/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBwcmVzZXJ2ZWQlMjByb21hbiUyMHJvb20lMjBtb3NhaWN8ZW58MHwwfHx8MTc4MDg2OTQxN3ww"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/31171039/pexels-photo-31171039.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/31171039/pexels-photo-31171039.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Alfred Franz",
+          "photographer_url": "https://www.pexels.com/@alfred-franz-114875410",
+          "credit": "Photo by Alfred Franz on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34894759/pexels-photo-34894759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34894759/pexels-photo-34894759.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Mehmet Ali srsln",
+          "photographer_url": "https://www.pexels.com/@mehmet-ali-srsln-2157167990",
+          "credit": "Photo by Mehmet Ali srsln on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/35663021/pexels-photo-35663021.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/35663021/pexels-photo-35663021.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Elijah Cobb",
+          "photographer_url": "https://www.pexels.com/@elijahjcobb",
+          "credit": "Photo by Elijah Cobb on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-4",
+      "type": "figure",
+      "figureIndex": 4,
+      "alt": "Diego Maradona mural on Via Emanuele de Deo in the Quartieri Spagnoli",
+      "caption": "The Maradona mural on Via Emanuele de Deo, a Quartieri Spagnoli pilgrimage site since 2020.",
+      "query": "Naples diego maradona mural via",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1689720802494-f68d73009dd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBkaWVnbyUyMG1hcmFkb25hJTIwbXVyYWwlMjB2aWF8ZW58MHwwfHx8MTc4MDg2OTQxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1689720802494-f68d73009dd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBkaWVnbyUyMG1hcmFkb25hJTIwbXVyYWwlMjB2aWF8ZW58MHwwfHx8MTc4MDg2OTQxOHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jovan Vasiljević",
+          "photographer_url": "https://unsplash.com/@jovanvasiljevic",
+          "credit": "Photo by Jovan Vasiljević on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/cTyY5aepQHg/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBkaWVnbyUyMG1hcmFkb25hJTIwbXVyYWwlMjB2aWF8ZW58MHwwfHx8MTc4MDg2OTQxOHww"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1686399922306-9936feee3138?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBkaWVnbyUyMG1hcmFkb25hJTIwbXVyYWwlMjB2aWF8ZW58MHwwfHx8MTc4MDg2OTQxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1686399922306-9936feee3138?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBkaWVnbyUyMG1hcmFkb25hJTIwbXVyYWwlMjB2aWF8ZW58MHwwfHx8MTc4MDg2OTQxOHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Carmen Laezza",
+          "photographer_url": "https://unsplash.com/@_elleci",
+          "credit": "Photo by Carmen Laezza on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/KwmYrgeCpZA/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBkaWVnbyUyMG1hcmFkb25hJTIwbXVyYWwlMjB2aWF8ZW58MHwwfHx8MTc4MDg2OTQxOHww"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1760343885000-3e1bd281c25d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBkaWVnbyUyMG1hcmFkb25hJTIwbXVyYWwlMjB2aWF8ZW58MHwwfHx8MTc4MDg2OTQxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1760343885000-3e1bd281c25d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBkaWVnbyUyMG1hcmFkb25hJTIwbXVyYWwlMjB2aWF8ZW58MHwwfHx8MTc4MDg2OTQxOHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Ellodev",
+          "photographer_url": "https://unsplash.com/@ellodev",
+          "credit": "Photo by Ellodev on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/T6Xf50htzco/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBkaWVnbyUyMG1hcmFkb25hJTIwbXVyYWwlMjB2aWF8ZW58MHwwfHx8MTc4MDg2OTQxOHww"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/32481197/pexels-photo-32481197.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/32481197/pexels-photo-32481197.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "HAMZA YAICH",
+          "photographer_url": "https://www.pexels.com/@hamza-yaich-1076080225",
+          "credit": "Photo by HAMZA YAICH on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/32481196/pexels-photo-32481196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/32481196/pexels-photo-32481196.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "HAMZA YAICH",
+          "photographer_url": "https://www.pexels.com/@hamza-yaich-1076080225",
+          "credit": "Photo by HAMZA YAICH on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/32351032/pexels-photo-32351032.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/32351032/pexels-photo-32351032.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Tomás Asurmendi",
+          "photographer_url": "https://www.pexels.com/@tomas-asurmendi-774865545",
+          "credit": "Photo by Tomás Asurmendi on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-5",
+      "type": "figure",
+      "figureIndex": 5,
+      "alt": "Double-ramp Baroque staircase at Palazzo dello Spagnolo, Naples",
+      "caption": "Palazzo dello Spagnolo's double-ramp staircase in Rione Sanità, three minutes from the catacombs.",
+      "query": "Naples double-ramp baroque staircase palazzo",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1720197822276-0b2999acfbf9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBkb3VibGUtcmFtcCUyMGJhcm9xdWUlMjBzdGFpcmNhc2UlMjBwYWxhenpvfGVufDB8MHx8fDE3ODA4Njk0MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1720197822276-0b2999acfbf9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBkb3VibGUtcmFtcCUyMGJhcm9xdWUlMjBzdGFpcmNhc2UlMjBwYWxhenpvfGVufDB8MHx8fDE3ODA4Njk0MTl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Filip Baotić",
+          "photographer_url": "https://unsplash.com/@filipbaotic",
+          "credit": "Photo by Filip Baotić on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/Np1MqgaMC4M/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBkb3VibGUtcmFtcCUyMGJhcm9xdWUlMjBzdGFpcmNhc2UlMjBwYWxhenpvfGVufDB8MHx8fDE3ODA4Njk0MTl8MA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1762328942015-29765654beee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBkb3VibGUtcmFtcCUyMGJhcm9xdWUlMjBzdGFpcmNhc2UlMjBwYWxhenpvfGVufDB8MHx8fDE3ODA4Njk0MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1762328942015-29765654beee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBkb3VibGUtcmFtcCUyMGJhcm9xdWUlMjBzdGFpcmNhc2UlMjBwYWxhenpvfGVufDB8MHx8fDE3ODA4Njk0MTl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Manou Azadi",
+          "photographer_url": "https://unsplash.com/@manouazadi",
+          "credit": "Photo by Manou Azadi on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/l2dMoxPbMJM/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBkb3VibGUtcmFtcCUyMGJhcm9xdWUlMjBzdGFpcmNhc2UlMjBwYWxhenpvfGVufDB8MHx8fDE3ODA4Njk0MTl8MA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1762328942126-a1fcacaca025?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBkb3VibGUtcmFtcCUyMGJhcm9xdWUlMjBzdGFpcmNhc2UlMjBwYWxhenpvfGVufDB8MHx8fDE3ODA4Njk0MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1762328942126-a1fcacaca025?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBkb3VibGUtcmFtcCUyMGJhcm9xdWUlMjBzdGFpcmNhc2UlMjBwYWxhenpvfGVufDB8MHx8fDE3ODA4Njk0MTl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Manou Azadi",
+          "photographer_url": "https://unsplash.com/@manouazadi",
+          "credit": "Photo by Manou Azadi on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/MPfA68ZoPDE/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBkb3VibGUtcmFtcCUyMGJhcm9xdWUlMjBzdGFpcmNhc2UlMjBwYWxhenpvfGVufDB8MHx8fDE3ODA4Njk0MTl8MA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/7345781/pexels-photo-7345781.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/7345781/pexels-photo-7345781.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "antonio filigno",
+          "photographer_url": "https://www.pexels.com/@antonio-filigno-159809",
+          "credit": "Photo by antonio filigno on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37181381/pexels-photo-37181381.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37181381/pexels-photo-37181381.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Margo Evardson",
+          "photographer_url": "https://www.pexels.com/@margo-evardson-2158292018",
+          "credit": "Photo by Margo Evardson on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/16689656/pexels-photo-16689656.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/16689656/pexels-photo-16689656.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "antonio filigno",
+          "photographer_url": "https://www.pexels.com/@antonio-filigno-159809",
+          "credit": "Photo by antonio filigno on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-6",
+      "type": "figure",
+      "figureIndex": 6,
+      "alt": "Pizzaiolo working a wood-fired oven in a Naples pizzeria",
+      "caption": "At the oven — Neapolitan pizza is wood-fired at around 900°F, a texture that doesn't travel.",
+      "query": "Naples pizzaiolo working wood-fired oven",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30120984/pexels-photo-30120984.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30120984/pexels-photo-30120984.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Tranmautritam",
+          "photographer_url": "https://www.pexels.com/@tranmautritam",
+          "credit": "Photo by Tranmautritam on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/29793494/pexels-photo-29793494.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/29793494/pexels-photo-29793494.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Roberto Montoya",
+          "photographer_url": "https://www.pexels.com/@monty",
+          "credit": "Photo by Roberto Montoya on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/14885422/pexels-photo-14885422.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/14885422/pexels-photo-14885422.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Toni Canaj",
+          "photographer_url": "https://www.pexels.com/@tonive",
+          "credit": "Photo by Toni Canaj on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-7",
+      "type": "figure",
+      "figureIndex": 7,
+      "alt": "Sfogliatella riccia pastry broken open showing ricotta filling",
+      "caption": "A sfogliatella riccia (flaky ricotta-filled pastry) from Attanasio, near Naples Centrale — order it warm.",
+      "query": "Naples sfogliatella riccia pastry broken",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/4828369/pexels-photo-4828369.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/4828369/pexels-photo-4828369.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Polina Tankilevitch",
+          "photographer_url": "https://www.pexels.com/@polina-tankilevitch",
+          "credit": "Photo by Polina Tankilevitch on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/6287252/pexels-photo-6287252.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/6287252/pexels-photo-6287252.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Klaus Nielsen",
+          "photographer_url": "https://www.pexels.com/@klaus-nielsen",
+          "credit": "Photo by Klaus Nielsen on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/10279573/pexels-photo-10279573.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/10279573/pexels-photo-10279573.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Cristiano De Luca",
+          "photographer_url": "https://www.pexels.com/@cristiano-de-luca-137932148",
+          "credit": "Photo by Cristiano De Luca on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-8",
+      "type": "figure",
+      "figureIndex": 8,
+      "alt": "View over Naples rooftops and the bay from Castel Sant'Elmo",
+      "caption": "The sweep from Castel Sant'Elmo's ramparts on Vomero hill — arrive by funicular, late afternoon.",
+      "query": "Naples rooftops bay castel",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12530468/pexels-photo-12530468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12530468/pexels-photo-12530468.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "K",
+          "photographer_url": "https://www.pexels.com/@kelly",
+          "credit": "Photo by K on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 1,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17311124/pexels-photo-17311124.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17311124/pexels-photo-17311124.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "K",
+          "photographer_url": "https://www.pexels.com/@kelly",
+          "credit": "Photo by K on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 2,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/12464318/pexels-photo-12464318.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/12464318/pexels-photo-12464318.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "K",
+          "photographer_url": "https://www.pexels.com/@kelly",
+          "credit": "Photo by K on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-9",
+      "type": "figure",
+      "figureIndex": 9,
+      "alt": "Castel dell'Ovo fortress on its small island in the Bay of Naples",
+      "caption": "Castel dell'Ovo from the Lungomare — free ramparts, sea air, and the Virgil egg legend.",
+      "query": "Naples castel dell'ovo fortress its",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1678147407075-057c937baf3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBjYXN0ZWwlMjBkZWxsJTI3b3ZvJTIwZm9ydHJlc3MlMjBpdHN8ZW58MHwwfHx8MTc4MDg2OTQyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1678147407075-057c937baf3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBjYXN0ZWwlMjBkZWxsJTI3b3ZvJTIwZm9ydHJlc3MlMjBpdHN8ZW58MHwwfHx8MTc4MDg2OTQyMHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Antonio Vivace",
+          "photographer_url": "https://unsplash.com/@avivace",
+          "credit": "Photo by Antonio Vivace on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/K34nJBjbbsg/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxOYXBsZXMlMjBjYXN0ZWwlMjBkZWxsJTI3b3ZvJTIwZm9ydHJlc3MlMjBpdHN8ZW58MHwwfHx8MTc4MDg2OTQyMHww"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1626360975884-e947c331a0d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBjYXN0ZWwlMjBkZWxsJTI3b3ZvJTIwZm9ydHJlc3MlMjBpdHN8ZW58MHwwfHx8MTc4MDg2OTQyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1626360975884-e947c331a0d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBjYXN0ZWwlMjBkZWxsJTI3b3ZvJTIwZm9ydHJlc3MlMjBpdHN8ZW58MHwwfHx8MTc4MDg2OTQyMHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Kir Shu",
+          "photographer_url": "https://unsplash.com/@kirshu",
+          "credit": "Photo by Kir Shu on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/7XHBL_c5L7w/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxOYXBsZXMlMjBjYXN0ZWwlMjBkZWxsJTI3b3ZvJTIwZm9ydHJlc3MlMjBpdHN8ZW58MHwwfHx8MTc4MDg2OTQyMHww"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1702956892175-9154643c0702?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBjYXN0ZWwlMjBkZWxsJTI3b3ZvJTIwZm9ydHJlc3MlMjBpdHN8ZW58MHwwfHx8MTc4MDg2OTQyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1702956892175-9154643c0702?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBjYXN0ZWwlMjBkZWxsJTI3b3ZvJTIwZm9ydHJlc3MlMjBpdHN8ZW58MHwwfHx8MTc4MDg2OTQyMHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Brad Weaver",
+          "photographer_url": "https://unsplash.com/@bweaver",
+          "credit": "Photo by Brad Weaver on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/rOdczCmRRZ4/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxOYXBsZXMlMjBjYXN0ZWwlMjBkZWxsJTI3b3ZvJTIwZm9ydHJlc3MlMjBpdHN8ZW58MHwwfHx8MTc4MDg2OTQyMHww"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37166764/pexels-photo-37166764.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37166764/pexels-photo-37166764.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Margo Evardson",
+          "photographer_url": "https://www.pexels.com/@margo-evardson-2158292018",
+          "credit": "Photo by Margo Evardson on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30221967/pexels-photo-30221967.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30221967/pexels-photo-30221967.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jiří Dočkal",
+          "photographer_url": "https://www.pexels.com/@jiri-dockal-193602865",
+          "credit": "Photo by Jiří Dočkal on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30519050/pexels-photo-30519050.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30519050/pexels-photo-30519050.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Alexandru MnM",
+          "photographer_url": "https://www.pexels.com/@alexandru-mnm-1937329291",
+          "credit": "Photo by Alexandru MnM on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "draft": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/5-days-naples-campania-arc_draft_polished.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/wonderful-nice-noether/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-1",
+      "type": "figure",
+      "figureIndex": 1,
+      "alt": "Sfogliatella riccia pastry broken open showing ricotta filling",
+      "caption": "A sfogliatella riccia (flaky ricotta-filled pastry), best eaten warm and standing — the version that doesn't travel.",
+      "query": "sfogliatella pastry",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1523198205441-99fac53d157f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxzZm9nbGlhdGVsbGElMjBwYXN0cnl8ZW58MHwwfHx8MTc4MDg2NTMyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1523198205441-99fac53d157f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxzZm9nbGlhdGVsbGElMjBwYXN0cnl8ZW58MHwwfHx8MTc4MDg2NTMyNHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Daniel Masajada",
+          "photographer_url": "https://unsplash.com/@masajada",
+          "credit": "Photo by Daniel Masajada on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/Kdtd6fDxkmI/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxzZm9nbGlhdGVsbGElMjBwYXN0cnl8ZW58MHwwfHx8MTc4MDg2NTMyNHww"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1599940778173-e276d4acb2bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxzZm9nbGlhdGVsbGElMjBwYXN0cnl8ZW58MHwwfHx8MTc4MDg2NTMyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1599940778173-e276d4acb2bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxzZm9nbGlhdGVsbGElMjBwYXN0cnl8ZW58MHwwfHx8MTc4MDg2NTMyNHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jocelyn Morales",
+          "photographer_url": "https://unsplash.com/@molnj",
+          "credit": "Photo by Jocelyn Morales on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/qqIj5pV48-s/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxzZm9nbGlhdGVsbGElMjBwYXN0cnl8ZW58MHwwfHx8MTc4MDg2NTMyNHww"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1677406907092-8313789b8309?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxzZm9nbGlhdGVsbGElMjBwYXN0cnl8ZW58MHwwfHx8MTc4MDg2NTMyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1677406907092-8313789b8309?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxzZm9nbGlhdGVsbGElMjBwYXN0cnl8ZW58MHwwfHx8MTc4MDg2NTMyNHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jhunelle Francis Sardido",
+          "photographer_url": "https://unsplash.com/@iamjhunelle",
+          "credit": "Photo by Jhunelle Francis Sardido on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/pvS41lbngd8/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxzZm9nbGlhdGVsbGElMjBwYXN0cnl8ZW58MHwwfHx8MTc4MDg2NTMyNHww"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30632253/pexels-photo-30632253.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30632253/pexels-photo-30632253.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Natalia Olivera",
+          "photographer_url": "https://www.pexels.com/@nataliaolivera",
+          "credit": "Photo by Natalia Olivera on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/31997325/pexels-photo-31997325.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/31997325/pexels-photo-31997325.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Busenur Demirkan",
+          "photographer_url": "https://www.pexels.com/@buselliyy",
+          "credit": "Photo by Busenur Demirkan on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/37020184/pexels-photo-37020184.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/37020184/pexels-photo-37020184.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Ana Belén González Hernández",
+          "photographer_url": "https://www.pexels.com/@ana-belen-gonzalez-hernandez-742240489",
+          "credit": "Photo by Ana Belén González Hernández on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

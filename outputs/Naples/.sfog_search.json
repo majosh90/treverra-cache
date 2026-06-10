@@ -1,0 +1,108 @@
+{
+  "draft": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Naples/.10things_resource_check.md",
+  "city": "Naples",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Naples/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-7",
+      "type": "figure",
+      "figureIndex": 7,
+      "alt": "Sfogliatella riccia pastry broken open showing ricotta filling",
+      "caption": "A sfogliatella riccia (flaky ricotta-filled pastry) from Attanasio, near Naples Centrale — order it warm.",
+      "query": "Sfogliatella napoletana",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1657313937945-c7aa356b832b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxTZm9nbGlhdGVsbGElMjBuYXBvbGV0YW5hfGVufDB8MHx8fDE3ODEwMzAwNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1657313937945-c7aa356b832b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxTZm9nbGlhdGVsbGElMjBuYXBvbGV0YW5hfGVufDB8MHx8fDE3ODEwMzAwNjB8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Ben Stein",
+          "photographer_url": "https://unsplash.com/@benostein",
+          "credit": "Photo by Ben Stein on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/1QDNaIYlKVo/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxTZm9nbGlhdGVsbGElMjBuYXBvbGV0YW5hfGVufDB8MHx8fDE3ODEwMzAwNjB8MA",
+          "depicts": "a pile of brown and yellow food — Close up of an apple, chocolate and nut strudel"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1565181874633-cf7618b8c438?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxTZm9nbGlhdGVsbGElMjBuYXBvbGV0YW5hfGVufDB8MHx8fDE3ODEwMzAwNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1565181874633-cf7618b8c438?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxTZm9nbGlhdGVsbGElMjBuYXBvbGV0YW5hfGVufDB8MHx8fDE3ODEwMzAwNjB8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Sergio Arze",
+          "photographer_url": "https://unsplash.com/@sergich",
+          "credit": "Photo by Sergio Arze on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/tKkJj1LvnOA/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxTZm9nbGlhdGVsbGElMjBuYXBvbGV0YW5hfGVufDB8MHx8fDE3ODEwMzAwNjB8MA",
+          "depicts": "baked bread — Croissant"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1677406906690-eef3e0dfdcb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxTZm9nbGlhdGVsbGElMjBuYXBvbGV0YW5hfGVufDB8MHx8fDE3ODEwMzAwNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1677406906690-eef3e0dfdcb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxTZm9nbGlhdGVsbGElMjBuYXBvbGV0YW5hfGVufDB8MHx8fDE3ODEwMzAwNjB8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jhunelle Francis Sardido",
+          "photographer_url": "https://unsplash.com/@iamjhunelle",
+          "credit": "Photo by Jhunelle Francis Sardido on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/sG3_j_AfC4g/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxTZm9nbGlhdGVsbGElMjBuYXBvbGV0YW5hfGVufDB8MHx8fDE3ODEwMzAwNjB8MA",
+          "depicts": "a close up of a number of doughs on a tray"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/15124893/pexels-photo-15124893.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/15124893/pexels-photo-15124893.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Tuğba Kobal Yılmaz",
+          "photographer_url": "https://www.pexels.com/@visualstoriesbytugba",
+          "credit": "Photo by Tuğba Kobal Yılmaz on Pexels",
+          "download_location": null,
+          "depicts": "Beautiful morning setup with fresh pastry, coffee, and floral plates."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/28509915/pexels-photo-28509915.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/28509915/pexels-photo-28509915.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jovan Popović",
+          "photographer_url": "https://www.pexels.com/@jovan-popovic-1401806",
+          "credit": "Photo by Jovan Popović on Pexels",
+          "download_location": null,
+          "depicts": "Delicious wood-fired pizza topped with arugula and cherry tomatoes, with an open flame in the background."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/19688912/pexels-photo-19688912.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/19688912/pexels-photo-19688912.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Anthony Rahayel",
+          "photographer_url": "https://www.pexels.com/@anthony-rahayel-125801377",
+          "credit": "Photo by Anthony Rahayel on Pexels",
+          "download_location": null,
+          "depicts": "Freshly baked croissants with lemon glaze and powdered sugar on a tray."
+        },
+        {
+          "idx": 6,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sfogliatella_frolla_napoletana.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sfogliatella_frolla_napoletana.jpg/960px-Sfogliatella_frolla_napoletana.jpg",
+          "photographer": "Saggittarius A",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Sfogliatella_frolla_napoletana.jpg",
+          "credit": "Saggittarius A / Wikimedia Commons (CC BY-SA 4.0)",
+          "license": "CC BY-SA 4.0",
+          "download_location": null,
+          "depicts": "Sfogliatella frolla napoletana — Sfogliatella frolla napoletana — Sfogliatella frolla napoletana. A destra una aperta a metà."
+        },
+        {
+          "idx": 7,
+          "provider": "Wikimedia Commons",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sfogliatella_riccia_napoletana.jpg",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Sfogliatella_riccia_napoletana.jpg/960px-Sfogliatella_riccia_napoletana.jpg",
+          "photographer": "Saggittarius A",
+          "photographer_url": "https://commons.wikimedia.org/wiki/File:Sfogliatella_riccia_napoletana.jpg",
+          "credit": "Saggittarius A / Wikimedia Commons (CC BY-SA 4.0)",
+          "license": "CC BY-SA 4.0",
+          "download_location": null,
+          "depicts": "Sfogliatella riccia napoletana — Sfogliatella riccia napoletana — Sfogliatella riccia napoletana. A destra una aperta a metà."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "draft": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/weekend-in-tarragona-from-barcelona_draft_polished.md",
+  "city": "Tarragona",
+  "slot_count": 5,
+  "contact_sheet": "/sessions/adoring-beautiful-hawking/mnt/Treverra/outputs/Barcelona/_image-candidates.html",
+  "slots": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "alt": "Roman amphitheatre at Tarragona viewed from the Passeig de les Palmeres seaward side",
+      "caption": "Tarragona's 2nd-century amphitheatre from the Passeig de les Palmeres viewpoint — Roman stone, sea, and sky in the same frame.",
+      "query": "Tarragona roman amphitheatre viewed",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1769015376306-386700e93c5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjByb21hbiUyMGFtcGhpdGhlYXRyZSUyMHZpZXdlZHxlbnwwfDB8fHwxNzgwOTcwNTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1769015376306-386700e93c5d?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjByb21hbiUyMGFtcGhpdGhlYXRyZSUyMHZpZXdlZHxlbnwwfDB8fHwxNzgwOTcwNTc5fDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Howard Walsh",
+          "photographer_url": "https://unsplash.com/@hswalsh",
+          "credit": "Photo by Howard Walsh on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/r_FWpuJXvHw/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjByb21hbiUyMGFtcGhpdGhlYXRyZSUyMHZpZXdlZHxlbnwwfDB8fHwxNzgwOTcwNTc5fDA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1769015376386-5e793d65cc12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjByb21hbiUyMGFtcGhpdGhlYXRyZSUyMHZpZXdlZHxlbnwwfDB8fHwxNzgwOTcwNTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1769015376386-5e793d65cc12?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjByb21hbiUyMGFtcGhpdGhlYXRyZSUyMHZpZXdlZHxlbnwwfDB8fHwxNzgwOTcwNTc5fDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Howard Walsh",
+          "photographer_url": "https://unsplash.com/@hswalsh",
+          "credit": "Photo by Howard Walsh on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/iUAgoQeVMsE/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjByb21hbiUyMGFtcGhpdGhlYXRyZSUyMHZpZXdlZHxlbnwwfDB8fHwxNzgwOTcwNTc5fDA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1769015376428-bf0a62744bfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjByb21hbiUyMGFtcGhpdGhlYXRyZSUyMHZpZXdlZHxlbnwwfDB8fHwxNzgwOTcwNTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1769015376428-bf0a62744bfe?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjByb21hbiUyMGFtcGhpdGhlYXRyZSUyMHZpZXdlZHxlbnwwfDB8fHwxNzgwOTcwNTc5fDA&ixlib=rb-4.1.0&fit=crop&w=480&h=270&q=80&auto=format",
+          "photographer": "Howard Walsh",
+          "photographer_url": "https://unsplash.com/@hswalsh",
+          "credit": "Photo by Howard Walsh on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/3f4Rq_4ClqE/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjByb21hbiUyMGFtcGhpdGhlYXRyZSUyMHZpZXdlZHxlbnwwfDB8fHwxNzgwOTcwNTc5fDA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/6113162/pexels-photo-6113162.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/6113162/pexels-photo-6113162.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Santiago  Boada",
+          "photographer_url": "https://www.pexels.com/@santiagob",
+          "credit": "Photo by Santiago  Boada on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/5032324/pexels-photo-5032324.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/5032324/pexels-photo-5032324.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Santiago  Boada",
+          "photographer_url": "https://www.pexels.com/@santiagob",
+          "credit": "Photo by Santiago  Boada on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/15055503/pexels-photo-15055503.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/15055503/pexels-photo-15055503.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270",
+          "photographer": "Trini Calle Perez",
+          "photographer_url": "https://www.pexels.com/@trini-calle-perez-376398200",
+          "credit": "Photo by Trini Calle Perez on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-0",
+      "type": "figure",
+      "figureIndex": 0,
+      "alt": "Pretori i Circ Romà underground barrel vaults, Tarragona, with a single visitor for scale",
+      "caption": "The intact 1st-century barrel vaults of the Roman Circus run beneath the modern Part Alta — the subterranean layer of Tarraco that the open-air ruins above do not reveal.",
+      "query": "Tarragona pretori circ rom underground",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1769015376488-87299ee37020?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjBwcmV0b3JpJTIwY2lyYyUyMHJvbSUyMHVuZGVyZ3JvdW5kfGVufDB8MHx8fDE3ODA5NzA1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1769015376488-87299ee37020?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjBwcmV0b3JpJTIwY2lyYyUyMHJvbSUyMHVuZGVyZ3JvdW5kfGVufDB8MHx8fDE3ODA5NzA1Nzl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Howard Walsh",
+          "photographer_url": "https://unsplash.com/@hswalsh",
+          "credit": "Photo by Howard Walsh on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/u_2zf4o84y4/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjBwcmV0b3JpJTIwY2lyYyUyMHJvbSUyMHVuZGVyZ3JvdW5kfGVufDB8MHx8fDE3ODA5NzA1Nzl8MA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1769292580087-842f46adf821?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjBwcmV0b3JpJTIwY2lyYyUyMHJvbSUyMHVuZGVyZ3JvdW5kfGVufDB8MHx8fDE3ODA5NzA1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1769292580087-842f46adf821?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjBwcmV0b3JpJTIwY2lyYyUyMHJvbSUyMHVuZGVyZ3JvdW5kfGVufDB8MHx8fDE3ODA5NzA1Nzl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Howard Walsh",
+          "photographer_url": "https://unsplash.com/@hswalsh",
+          "credit": "Photo by Howard Walsh on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/DNd_Mtz9av0/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjBwcmV0b3JpJTIwY2lyYyUyMHJvbSUyMHVuZGVyZ3JvdW5kfGVufDB8MHx8fDE3ODA5NzA1Nzl8MA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1769015376428-bf0a62744bfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjBwcmV0b3JpJTIwY2lyYyUyMHJvbSUyMHVuZGVyZ3JvdW5kfGVufDB8MHx8fDE3ODA5NzA1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1769015376428-bf0a62744bfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjBwcmV0b3JpJTIwY2lyYyUyMHJvbSUyMHVuZGVyZ3JvdW5kfGVufDB8MHx8fDE3ODA5NzA1Nzl8MA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Howard Walsh",
+          "photographer_url": "https://unsplash.com/@hswalsh",
+          "credit": "Photo by Howard Walsh on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/3f4Rq_4ClqE/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjBwcmV0b3JpJTIwY2lyYyUyMHJvbSUyMHVuZGVyZ3JvdW5kfGVufDB8MHx8fDE3ODA5NzA1Nzl8MA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/13192458/pexels-photo-13192458.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/13192458/pexels-photo-13192458.png?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Maximilian K",
+          "photographer_url": "https://www.pexels.com/@maximilian-k-159055772",
+          "credit": "Photo by Maximilian K on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/6113162/pexels-photo-6113162.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/6113162/pexels-photo-6113162.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Santiago  Boada",
+          "photographer_url": "https://www.pexels.com/@santiagob",
+          "credit": "Photo by Santiago  Boada on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/14010367/pexels-photo-14010367.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/14010367/pexels-photo-14010367.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Manuel Torres Garcia",
+          "photographer_url": "https://www.pexels.com/@matoga",
+          "credit": "Photo by Manuel Torres Garcia on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-1",
+      "type": "figure",
+      "figureIndex": 1,
+      "alt": "Tarragona Cathedral cloister Romanesque arcade with carved capitals and garden courtyard",
+      "caption": "The 12th-to-14th-century cloister of Tarragona Cathedral — carved capitals and dappled light in a courtyard that marks the medieval layer above the Roman city.",
+      "query": "Tarragona cathedral cloister romanesque",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1723237889788-50a99e3e727b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjBjYXRoZWRyYWwlMjBjbG9pc3RlciUyMHJvbWFuZXNxdWV8ZW58MHwwfHx8MTc4MDk3MDU4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1723237889788-50a99e3e727b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjBjYXRoZWRyYWwlMjBjbG9pc3RlciUyMHJvbWFuZXNxdWV8ZW58MHwwfHx8MTc4MDk3MDU4MHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Zuska Stozicka",
+          "photographer_url": "https://unsplash.com/@zuskas",
+          "credit": "Photo by Zuska Stozicka on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/pATL4KtsZI8/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjBjYXRoZWRyYWwlMjBjbG9pc3RlciUyMHJvbWFuZXNxdWV8ZW58MHwwfHx8MTc4MDk3MDU4MHww"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1563130067-13a84798c9c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjBjYXRoZWRyYWwlMjBjbG9pc3RlciUyMHJvbWFuZXNxdWV8ZW58MHwwfHx8MTc4MDk3MDU4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1563130067-13a84798c9c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjBjYXRoZWRyYWwlMjBjbG9pc3RlciUyMHJvbWFuZXNxdWV8ZW58MHwwfHx8MTc4MDk3MDU4MHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Àlex Folguera",
+          "photographer_url": "https://unsplash.com/@afolguera",
+          "credit": "Photo by Àlex Folguera on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/9W_2FlDoK_s/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjBjYXRoZWRyYWwlMjBjbG9pc3RlciUyMHJvbWFuZXNxdWV8ZW58MHwwfHx8MTc4MDk3MDU4MHww"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1723237881650-eeba79b76475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjBjYXRoZWRyYWwlMjBjbG9pc3RlciUyMHJvbWFuZXNxdWV8ZW58MHwwfHx8MTc4MDk3MDU4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1723237881650-eeba79b76475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjBjYXRoZWRyYWwlMjBjbG9pc3RlciUyMHJvbWFuZXNxdWV8ZW58MHwwfHx8MTc4MDk3MDU4MHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Zuska Stozicka",
+          "photographer_url": "https://unsplash.com/@zuskas",
+          "credit": "Photo by Zuska Stozicka on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/gx09pdbWE8k/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjBjYXRoZWRyYWwlMjBjbG9pc3RlciUyMHJvbWFuZXNxdWV8ZW58MHwwfHx8MTc4MDk3MDU4MHww"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17881822/pexels-photo-17881822.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17881822/pexels-photo-17881822.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jan van der Wolf",
+          "photographer_url": "https://www.pexels.com/@jan-van-der-wolf-11680885",
+          "credit": "Photo by Jan van der Wolf on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17662023/pexels-photo-17662023.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17662023/pexels-photo-17662023.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Manuel Torres Garcia",
+          "photographer_url": "https://www.pexels.com/@matoga",
+          "credit": "Photo by Manuel Torres Garcia on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/17892401/pexels-photo-17892401.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/17892401/pexels-photo-17892401.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jan van der Wolf",
+          "photographer_url": "https://www.pexels.com/@jan-van-der-wolf-11680885",
+          "credit": "Photo by Jan van der Wolf on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-2",
+      "type": "figure",
+      "figureIndex": 2,
+      "alt": "Rambla Nova pedestrian promenade looking southwest toward the Balcó del Mediterrani, Tarragona",
+      "caption": "Rambla Nova looking toward the Balcó del Mediterrani — Tarragona's civic promenade ends at a cliff edge with the amphitheatre and sea directly below.",
+      "query": "Tarragona rambla nova pedestrian promenade",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1533635252955-06ccfab52306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjByYW1ibGElMjBub3ZhJTIwcGVkZXN0cmlhbiUyMHByb21lbmFkZXxlbnwwfDB8fHwxNzgwOTcwNTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1533635252955-06ccfab52306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjByYW1ibGElMjBub3ZhJTIwcGVkZXN0cmlhbiUyMHByb21lbmFkZXxlbnwwfDB8fHwxNzgwOTcwNTgwfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Isma Llanes",
+          "photographer_url": "https://unsplash.com/@ismallanes",
+          "credit": "Photo by Isma Llanes on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/9vUNa2y9GjA/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjByYW1ibGElMjBub3ZhJTIwcGVkZXN0cmlhbiUyMHByb21lbmFkZXxlbnwwfDB8fHwxNzgwOTcwNTgwfDA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1656102128360-11c6e8142584?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjByYW1ibGElMjBub3ZhJTIwcGVkZXN0cmlhbiUyMHByb21lbmFkZXxlbnwwfDB8fHwxNzgwOTcwNTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1656102128360-11c6e8142584?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjByYW1ibGElMjBub3ZhJTIwcGVkZXN0cmlhbiUyMHByb21lbmFkZXxlbnwwfDB8fHwxNzgwOTcwNTgwfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Andreea A",
+          "photographer_url": "https://unsplash.com/@andreea_a",
+          "credit": "Photo by Andreea A on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/Ef2TP7bE7jU/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjByYW1ibGElMjBub3ZhJTIwcGVkZXN0cmlhbiUyMHByb21lbmFkZXxlbnwwfDB8fHwxNzgwOTcwNTgwfDA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1769015376215-35592d9ac881?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjByYW1ibGElMjBub3ZhJTIwcGVkZXN0cmlhbiUyMHByb21lbmFkZXxlbnwwfDB8fHwxNzgwOTcwNTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1769015376215-35592d9ac881?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjByYW1ibGElMjBub3ZhJTIwcGVkZXN0cmlhbiUyMHByb21lbmFkZXxlbnwwfDB8fHwxNzgwOTcwNTgwfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Howard Walsh",
+          "photographer_url": "https://unsplash.com/@hswalsh",
+          "credit": "Photo by Howard Walsh on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/AV9wSaqsIO0/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjByYW1ibGElMjBub3ZhJTIwcGVkZXN0cmlhbiUyMHByb21lbmFkZXxlbnwwfDB8fHwxNzgwOTcwNTgwfDA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/35727858/pexels-photo-35727858.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/35727858/pexels-photo-35727858.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Zak Mir",
+          "photographer_url": "https://www.pexels.com/@zak-mir-2158162344",
+          "credit": "Photo by Zak Mir on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/5567815/pexels-photo-5567815.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/5567815/pexels-photo-5567815.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Jo Kassis",
+          "photographer_url": "https://www.pexels.com/@jokassis",
+          "credit": "Photo by Jo Kassis on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/34998181/pexels-photo-34998181.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/34998181/pexels-photo-34998181.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Vinícius Vieira ft",
+          "photographer_url": "https://www.pexels.com/@viniciusvieirafotografia",
+          "credit": "Photo by Vinícius Vieira ft on Pexels",
+          "download_location": null
+        }
+      ]
+    },
+    {
+      "id": "figure-3",
+      "type": "figure",
+      "figureIndex": 3,
+      "alt": "Les Ferreres Aqueduct (Pont del Diable) two-tiered Roman arches spanning a forested ravine near Tarragona",
+      "caption": "Les Ferreres Aqueduct at early morning — 217 metres of two-tiered Roman arches in a forested ravine 4 kilometres from the city, best before tour coaches arrive.",
+      "query": "Tarragona les ferreres aqueduct pont",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1728002629386-bf444eac70bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjBsZXMlMjBmZXJyZXJlcyUyMGFxdWVkdWN0JTIwcG9udHxlbnwwfDB8fHwxNzgwOTcwNTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1728002629386-bf444eac70bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjBsZXMlMjBmZXJyZXJlcyUyMGFxdWVkdWN0JTIwcG9udHxlbnwwfDB8fHwxNzgwOTcwNTgxfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Mac Nzombola",
+          "photographer_url": "https://unsplash.com/@mac_nzombola",
+          "credit": "Photo by Mac Nzombola on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/dqgt_2tYZjU/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxUYXJyYWdvbmElMjBsZXMlMjBmZXJyZXJlcyUyMGFxdWVkdWN0JTIwcG9udHxlbnwwfDB8fHwxNzgwOTcwNTgxfDA"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1651809274125-e47a7d9694d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjBsZXMlMjBmZXJyZXJlcyUyMGFxdWVkdWN0JTIwcG9udHxlbnwwfDB8fHwxNzgwOTcwNTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1651809274125-e47a7d9694d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjBsZXMlMjBmZXJyZXJlcyUyMGFxdWVkdWN0JTIwcG9udHxlbnwwfDB8fHwxNzgwOTcwNTgxfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jan Dommerholt",
+          "photographer_url": "https://unsplash.com/@painpt4u",
+          "credit": "Photo by Jan Dommerholt on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/98sTedxkjpM/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxUYXJyYWdvbmElMjBsZXMlMjBmZXJyZXJlcyUyMGFxdWVkdWN0JTIwcG9udHxlbnwwfDB8fHwxNzgwOTcwNTgxfDA"
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1533635252955-06ccfab52306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjBsZXMlMjBmZXJyZXJlcyUyMGFxdWVkdWN0JTIwcG9udHxlbnwwfDB8fHwxNzgwOTcwNTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1533635252955-06ccfab52306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjBsZXMlMjBmZXJyZXJlcyUyMGFxdWVkdWN0JTIwcG9udHxlbnwwfDB8fHwxNzgwOTcwNTgxfDA&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Isma Llanes",
+          "photographer_url": "https://unsplash.com/@ismallanes",
+          "credit": "Photo by Isma Llanes on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/9vUNa2y9GjA/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxUYXJyYWdvbmElMjBsZXMlMjBmZXJyZXJlcyUyMGFxdWVkdWN0JTIwcG9udHxlbnwwfDB8fHwxNzgwOTcwNTgxfDA"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30187645/pexels-photo-30187645.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30187645/pexels-photo-30187645.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "SlimMars 13",
+          "photographer_url": "https://www.pexels.com/@slimmars-13-197677686",
+          "credit": "Photo by SlimMars 13 on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/15545179/pexels-photo-15545179.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/15545179/pexels-photo-15545179.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Carsten Ruthemann",
+          "photographer_url": "https://www.pexels.com/@cannontaler",
+          "credit": "Photo by Carsten Ruthemann on Pexels",
+          "download_location": null
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/30187770/pexels-photo-30187770.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/30187770/pexels-photo-30187770.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "SlimMars 13",
+          "photographer_url": "https://www.pexels.com/@slimmars-13-197677686",
+          "credit": "Photo by SlimMars 13 on Pexels",
+          "download_location": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+[
+  {
+    "check": "4.1 Length floor",
+    "result": "pass",
+    "evidence": "2318 words (floor: 1800, delta: +518)",
+    "wc": 2318
+  },
+  {
+    "check": "4.2 Treverra gateway hook in first 150 words",
+    "result": "pass",
+    "evidence": "matched tokens: ['opening leg']",
+    "matches": [
+      "opening leg"
+    ]
+  },
+  {
+    "check": "4.2-sat Satellite voice anchor in first 150 words",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "hub_name_match": false,
+    "framing_matches": []
+  },
+  {
+    "check": "4.3 Treverra gateway hook reinforcement in body",
+    "result": "pass",
+    "evidence": "8 matches outside first 150 words: {'gateway': 2, 'opening leg': 1, 'entry': 4, 'way into': 1}",
+    "match_count": 8
+  },
+  {
+    "check": "4.3-sat Satellite voice anchor reinforcement in body",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "closing_section_found": false,
+    "hub_name_in_closing": false
+  },
+  {
+    "check": "4.4 Per-H2 answer blocks",
+    "result": "pass",
+    "evidence": "8 H2 sections checked",
+    "per_h2": [
+      {
+        "h2": "Why Naples as a gateway",
+        "wc": 40,
+        "verdict": "pass",
+        "opener": "Naples is the gateway to Campania and the Italian south \u2014 Pompeii, Herculaneum, Sorrento, the Amalfi Coast, and the onwa..."
+      },
+      {
+        "h2": "Day 1: The historic spine",
+        "wc": 36,
+        "verdict": "pass",
+        "opener": "Day 1 is the old city on foot: the dead-straight Greek street that splits Naples in two, a marble sculpture that stops p..."
+      },
+      {
+        "h2": "Day 2: The museum, the market, the hill",
+        "wc": 36,
+        "verdict": "pass",
+        "opener": "Day 2 pairs the world's great archive of Pompeii with the working-class streets that still feel like Naples' self-image ..."
+      },
+      {
+        "h2": "Day 3: The coast, with eyes open",
+        "wc": 34,
+        "verdict": "pass",
+        "opener": "Day 3 is the Amalfi Coast by train and ferry \u2014 the route that turns Italy's most over-trafficked coastline back into a p..."
+      },
+      {
+        "h2": "Day 4: The ruins call \u2014 Pompeii or Herculaneum",
+        "wc": 39,
+        "verdict": "pass",
+        "opener": "Day 4 is the eruption of 79 AD, up close \u2014 and a decision most guides won't make for you: Pompeii or Herculaneum, one si..."
+      },
+      {
+        "h2": "Day 5: Sanit\u00e0, then the fast train north",
+        "wc": 40,
+        "verdict": "pass",
+        "opener": "Day 5 ends the trip in Naples' most interesting neighborhood \u2014 and two stories underground, in 2nd-century catacombs run..."
+      },
+      {
+        "h2": "Onward to Rome",
+        "wc": 35,
+        "verdict": "pass",
+        "opener": "The exit is the **Frecciarossa**: Naples Centrale to Rome Termini in as little as 1 hour 8 minutes, with about 44 depart..."
+      },
+      {
+        "h2": "Practical notes",
+        "wc": 42,
+        "verdict": "pass",
+        "opener": "Naples runs smoothly on a few pieces of local knowledge \u2014 a cover charge that isn't a scam, a transit card that pays for..."
+      }
+    ]
+  },
+  {
+    "check": "4.5 Clich\u00e9 filter",
+    "result": "pass",
+    "evidence": "no forbidden phrases found",
+    "findings": []
+  },
+  {
+    "check": "4.6 Honest pricing language",
+    "result": "pass",
+    "evidence": "no forbidden pricing phrases",
+    "findings": []
+  },
+  {
+    "check": "4.7 Brief notes-for-drafter forbidden phrases",
+    "result": "pass",
+    "evidence": "all brief-forbidden phrases absent",
+    "findings": []
+  },
+  {
+    "check": "4.8 Source attribution format",
+    "result": "info",
+    "evidence": "19 sentences flagged as candidates for reviewer to consider (heuristic, info-only)",
+    "candidates": [
+      "Fly into Naples and you wake up 35 minutes from Pompeii, an hour from Sorrento, a ferry ride from the Amalfi Coast \u2014 no half-day backtrack from Rome.",
+      "Recent Treverra search data (June 2026) showed one-way fares from US hubs from $194 to Rome against from $528 to Naples.",
+      "What you're buying with a Naples arrival is position, and since 2024 you can buy it nonstop \u2014 Delta, American, and United all fly direct from the US East Coast.",
+      "The honest math: when Naples fares sit within about $150 of Rome's on your dates, landing in the south wins on time saved alone.",
+      "When the spread runs $300 or more in Rome's favor, fly into Rome and ride the rails south \u2014 or better, book an open-jaw: into Naples, home from Rome.",
+      "Land, take the Alibus to Piazza Garibaldi (\u20ac5, about 15 minutes, every 20 minutes on weekdays \u2014 ANM, 2026), drop your bags, and start with a warm sfogliatella (a shell-shaped flaky pastry filled with ",
+      "Give it two to three hours (\u20ac20, closed Tuesdays \u2014 museoarcheologiconapoli.it, 2026).",
+      "Mid-afternoon, ride a funicular (\u20ac1.10, part of the standard ANM fare) up Vomero hill to Castel Sant'Elmo for the 360\u00b0 sweep over the bay, then the Certosa di San Martino next door \u2014 a Carthusian mona",
+      "Take a Trenitalia train to Salerno (about 34 minutes, around \u20ac7), then board a ferry up the coast to Amalfi.",
+      "In summer, a direct hydrofoil also runs from Naples' Maritime Terminal to Positano and Amalfi (around \u20ac30\u2013\u20ac35, seasonal \u2014 NLG, 2026), which simplifies the day further.",
+      "If you go, go right: first train of the morning, before the tour buses; work the quieter southeast quadrant first; and accept that midsummer middays here are brutally exposed \u2014 the ruins have almost n",
+      "It's a third the visit time \u2014 1.5 to 3 hours \u2014 far shadier, and sees a fraction of the crowds (entry \u20ac15).",
+      "From mid-March to mid-October the Campania Express, a tourist service on the same line, runs to Pompeii for \u20ac6 with seats and air conditioning; for the Pompeii run specifically, it's worth it.",
+      "The reason to come is the Catacombe di San Gennaro: two levels of 2nd-century catacombs cut into the tufa, lined with early Christian and Byzantine art, visited on guided tours run by La Paranza, a lo",
+      "If you have days to spare, the same station also points further south: Intercity trains to Bari open up Puglia (from \u20ac14\u201323 booked ahead \u2014 Trainline, 2026), and Grimaldi's overnight ferry from Naples'",
+      "Book the Frecciarossa a few weeks out for the cheap fares \u2014 they open 90\u2013120 days ahead.\n\n## Practical notes\n\nNaples runs smoothly on a few pieces of local knowledge \u2014 a cover charge that isn't a scam",
+      "The coperto \u2014 a \u20ac1\u20133 per-person cover charge for bread and table settings \u2014 is legal, standard, and printed on the menu; read before you sit (enjoyitaly.travel, 2026).",
+      "The Naples ArteCard (\u20ac21 for 3 days) bundles all city transit with two free museums and half off the rest.\n\nSafety, once and plainly. Naples ranks below Rome, Milan, and Florence for general crime (wa",
+      "ETIAS \u2014 the EU's \u20ac20 travel authorization \u2014 is expected in late 2026; check the official site (travel-europe.europa.eu/etias) before your trip."
+    ],
+    "note": "Heuristic produces too many false positives for higher severity. Judgment gate 5.5 makes the call."
+  },
+  {
+    "check": "4.9 FlightCTA placement",
+    "result": "pass",
+    "evidence": "found: 1 paired + 0 self-closing (expected: 1); to= values: ['NAP']",
+    "paired_count": 1,
+    "self_closing_count": 0,
+    "expected": 1,
+    "to_values": [
+      "NAP"
+    ],
+    "findings": []
+  },
+  {
+    "check": "4.10 Image handling",
+    "result": "pass",
+    "evidence": "mode: polished (fm: polished, body: polished); body markers: 0; body figures: 5 open / 5 close",
+    "detected_mode": "polished",
+    "frontmatter_mode": "polished",
+    "body_mode": "polished",
+    "pipeline_stage_hint": "publish-ready",
+    "marker_count": 0,
+    "figure_count": 5,
+    "findings": []
+  },
+  {
+    "check": "4.11 Multi-destination listicle constraints",
+    "result": "n/a",
+    "evidence": "post is not a multi-destination listicle"
+  },
+  {
+    "check": "4.12 Frontmatter readiness",
+    "result": "pass",
+    "evidence": "0 finding(s)",
+    "findings": []
+  },
+  {
+    "check": "4.13 Satellite anchor count",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "h3_count": 0
+  },
+  {
+    "check": "4.14 Satellite Day-N structural cap",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "day_h2_count": 0
+  },
+  {
+    "check": "4.15 Sibling deeplink",
+    "result": "n/a",
+    "evidence": "skipped \u2014 non-satellite post type",
+    "link_present": false
+  },
+  {
+    "check": "4.16 Pipeline vocabulary forbidden (Rule A)",
+    "result": "pass",
+    "evidence": "no pipeline vocabulary detected in body or FAQ answers",
+    "findings": []
+  },
+  {
+    "check": "6.12 Destinations primary-first",
+    "result": "pass",
+    "evidence": "brief primary: 'NAP'; frontmatter destinations: ['NAP', 'FCO']",
+    "findings": []
+  }
+]

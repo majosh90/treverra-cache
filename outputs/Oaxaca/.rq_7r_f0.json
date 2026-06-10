@@ -1,0 +1,84 @@
+{
+  "draft": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/7-reasons-build-mexico-trip-around-oaxaca_draft_polished.md",
+  "city": "Oaxaca",
+  "slot_count": 1,
+  "contact_sheet": "/sessions/nifty-sharp-cannon/mnt/Treverra/outputs/Oaxaca/_image-candidates.html",
+  "slots": [
+    {
+      "id": "figure-0",
+      "type": "figure",
+      "figureIndex": 0,
+      "alt": "Grilled meat and smoke in the Pasillo de Humo, Mercado 20 de Noviembre, Oaxaca",
+      "caption": "A charcoal grill in the smoke corridor, where you buy tasajo by weight and eat it minutes later.",
+      "query": "Oaxaca market comedor grilled meat tortillas",
+      "candidates": [
+        {
+          "idx": 0,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1545504573-edac76c6a487?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBtYXJrZXQlMjBjb21lZG9yJTIwZ3JpbGxlZCUyMG1lYXQlMjB0b3J0aWxsYXN8ZW58MHwwfHx8MTc4MTA4ODYwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1545504573-edac76c6a487?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBtYXJrZXQlMjBjb21lZG9yJTIwZ3JpbGxlZCUyMG1lYXQlMjB0b3J0aWxsYXN8ZW58MHwwfHx8MTc4MTA4ODYwMHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Daniel Lerman",
+          "photographer_url": "https://unsplash.com/@dlerman6",
+          "credit": "Photo by Daniel Lerman on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/Mjw-dIbFl-w/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwxfHxPYXhhY2ElMjBtYXJrZXQlMjBjb21lZG9yJTIwZ3JpbGxlZCUyMG1lYXQlMjB0b3J0aWxsYXN8ZW58MHwwfHx8MTc4MTA4ODYwMHww",
+          "depicts": "woman cooking front of man watching over — Lady preparing artesanal food in a street market"
+        },
+        {
+          "idx": 1,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1763951719324-d1ff7eff0f7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBtYXJrZXQlMjBjb21lZG9yJTIwZ3JpbGxlZCUyMG1lYXQlMjB0b3J0aWxsYXN8ZW58MHwwfHx8MTc4MTA4ODYwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1763951719324-d1ff7eff0f7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBtYXJrZXQlMjBjb21lZG9yJTIwZ3JpbGxlZCUyMG1lYXQlMjB0b3J0aWxsYXN8ZW58MHwwfHx8MTc4MTA4ODYwMHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Zoshua Colah",
+          "photographer_url": "https://unsplash.com/@zoshuacolah",
+          "credit": "Photo by Zoshua Colah on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/V4mmnkRYBcw/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwyfHxPYXhhY2ElMjBtYXJrZXQlMjBjb21lZG9yJTIwZ3JpbGxlZCUyMG1lYXQlMjB0b3J0aWxsYXN8ZW58MHwwfHx8MTc4MTA4ODYwMHww",
+          "depicts": "Chef cooking flatbread on a griddle — A street vendor in Mumbai preparing Indian flatbread on a large, blackened tawa or griddle. The vendor's arms, dusted with flour, handle a partially cooked, round bread, emphasizing the texture of the dough against the rough iron surface. The ambient light highlights the simple, rustic process of cooking, making it ideal for content related to street food, culinary traditions, travel in India, or authentic cooking blogs and articles, conveying a sense of immediacy and cultural authenticity."
+        },
+        {
+          "idx": 2,
+          "provider": "Unsplash",
+          "url": "https://images.unsplash.com/photo-1572284922575-84efe669cee9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBtYXJrZXQlMjBjb21lZG9yJTIwZ3JpbGxlZCUyMG1lYXQlMjB0b3J0aWxsYXN8ZW58MHwwfHx8MTc4MTA4ODYwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "thumb": "https://images.unsplash.com/photo-1572284922575-84efe669cee9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBtYXJrZXQlMjBjb21lZG9yJTIwZ3JpbGxlZCUyMG1lYXQlMjB0b3J0aWxsYXN8ZW58MHwwfHx8MTc4MTA4ODYwMHww&ixlib=rb-4.1.0&q=80&w=200",
+          "photographer": "Jason Leung",
+          "photographer_url": "https://unsplash.com/@ninjason",
+          "credit": "Photo by Jason Leung on Unsplash",
+          "download_location": "https://api.unsplash.com/photos/bO-RvEC3ncU/download?ixid=M3w5NjY5MzZ8MHwxfHNlYXJjaHwzfHxPYXhhY2ElMjBtYXJrZXQlMjBjb21lZG9yJTIwZ3JpbGxlZCUyMG1lYXQlMjB0b3J0aWxsYXN8ZW58MHwwfHx8MTc4MTA4ODYwMHww",
+          "depicts": "flatbread on grill"
+        },
+        {
+          "idx": 3,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/8364557/pexels-photo-8364557.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/8364557/pexels-photo-8364557.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "ELIZABETH MIRANDA",
+          "photographer_url": "https://www.pexels.com/@elizabeth-miranda-69814441",
+          "credit": "Photo by ELIZABETH MIRANDA on Pexels",
+          "download_location": null,
+          "depicts": "Close-up of sizzling meat and tortillas grilling on a barbecue, perfect for a delicious meal."
+        },
+        {
+          "idx": 4,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/8448178/pexels-photo-8448178.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/8448178/pexels-photo-8448178.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Los Muertos Crew",
+          "photographer_url": "https://www.pexels.com/@cristian-rojas",
+          "credit": "Photo by Los Muertos Crew on Pexels",
+          "download_location": null,
+          "depicts": "Vendor skillfully prepares authentic Mexican street tacos on a grill. Perfect for food photography."
+        },
+        {
+          "idx": 5,
+          "provider": "Pexels",
+          "url": "https://images.pexels.com/photos/13201061/pexels-photo-13201061.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "thumb": "https://images.pexels.com/photos/13201061/pexels-photo-13201061.jpeg?auto=compress&cs=tinysrgb&h=350",
+          "photographer": "Miguel González",
+          "photographer_url": "https://www.pexels.com/@mikegles",
+          "credit": "Photo by Miguel González on Pexels",
+          "download_location": null,
+          "depicts": "Street view of taco vendors serving traditional tacos al pastor in Mexico City."
+        }
+      ]
+    }
+  ]
+}

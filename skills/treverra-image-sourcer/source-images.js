@@ -1,6 +1,18 @@
 #!/usr/bin/env node
 /*
- * treverra-image-sourcer v1.1 — the "wide polisher".
+ * treverra-image-sourcer v1.4.1 — the "wide polisher".
+ *
+ * v1.4.1: contact-sheet thumbnails and URLs link to the full-sized image (target=_blank) —
+ *         the cropped thumbs are previews only; click through to judge the uncropped photo.
+ *
+ * v1.4: per-slot-type previews matching the site's ACTUAL rendering (verified against the
+ *       cloned site repo, 2026-06-07 — supersedes v1.3's all-square assumption, which came
+ *       from the admin form's 80×80 ImageUrlPreview, not the public post):
+ *       - hero: 16:9 center cover crop (site: BlogPost.tsx w-full max-h-96 object-cover —
+ *         desktop letterboxes WIDER, mobile is near-square; BlogPostCard.tsx card is 16:9).
+ *         Keep the subject centered.
+ *       - body figures: NO crop (site: Figure.tsx w-full h-auto) — natural aspect ratio.
+ *       Search/apply unchanged.
  *
  * Fills the empty image slots in a POLISHED Treverra draft:
  *   - frontmatter hero_image_url / og_image_url ("TODO") + hero_image_credit ("Photo: TBD")
@@ -85,6 +97,27 @@ function buildQuery(city, text, override) {
   return out.join(' ');
 }
 
+// v1.5: Commons matches on subject/place names (accents intact), not stock-style keyword
+// bags. Use the leading subject phrase of the alt (before the first comma/dash). The stock
+// keyword() helper is ASCII-only and mangles Catalan ("romà" -> "rom"), so Commons needs its own.
+function buildCommonsQuery(slot, args) {
+  if (args.query) return args.query;
+  const t = (slot.alt || slot.caption || '').trim();
+  const head = t.split(/,| — | – | - /)[0].trim();        // subject phrase before any clause break
+  // Keep the leading proper-noun run (place/landmark name), dropping trailing descriptive filler:
+  // "Plaça Major de Vic arcaded square on a market" -> "Plaça Major de Vic".
+  const conn = new Set(['de', 'la', 'del', 'dels', 'les', 'el', 'i', "d'", "l'", 'da', 'do', 'of', 'the', 'a', 'an', 'sant', 'santa']);
+  const words = head.split(/\s+/); const out = [];
+  for (const w of words) {
+    const isCap = /^[A-ZÀ-Ý]/.test(w);
+    const isConn = conn.has(w.toLowerCase());
+    if (isCap || (isConn && out.length > 0)) out.push(w); else break;
+  }
+  let q = out.join(' ').trim();
+  if (q.split(/\s+/).filter(Boolean).length < 2) q = words.slice(0, 6).join(' ');   // fallback: first 6 words
+  return q || (args.city || '');
+}
+
 function splitFrontmatter(raw) {
   const m = raw.match(/^---\n([\s\S]*?)\n---\n?/);
   return m ? { fm: m[1], fmRaw: m[0], body: raw.slice(m[0].length) } : { fm: '', fmRaw: '', body: raw };
@@ -125,7 +158,7 @@ function collectSlots(raw, args) {
   return { city, slots };
 }
 
-async function searchUnsplash(query, key, n) {
+async function searchUnsplash(query, key, n, slotType) {
   if (!key) return [{ error: 'no_unsplash_key' }];
   const url = 'https://api.unsplash.com/search/photos?orientation=landscape&per_page=' + n +
     '&query=' + encodeURIComponent(query);
@@ -134,13 +167,20 @@ async function searchUnsplash(query, key, n) {
   if (!r.ok) return [{ error: 'unsplash_' + r.status }];
   const j = await r.json();
   return (j.results || []).map(p => ({
-    provider: 'Unsplash', url: p.urls.regular, thumb: p.urls.thumb,
+    provider: 'Unsplash', url: p.urls.regular,
+    // v1.4: hero previews as a 16:9 server center crop (imgix); body figures are shown
+    // natural-aspect because the site never crops them (Figure.tsx w-full h-auto).
+    thumb: (slotType === 'hero' && p.urls.raw)
+      ? p.urls.raw + '&fit=crop&w=480&h=270&q=80&auto=format'
+      : p.urls.thumb,
     photographer: p.user && p.user.name, photographer_url: p.user && p.user.links && p.user.links.html,
     credit: 'Photo by ' + (p.user ? p.user.name : '?') + ' on Unsplash',
     download_location: p.links && p.links.download_location,
+    // v1.6: the image's own description, for caption↔image reconciliation
+    depicts: [p.alt_description, p.description, (p.tags || []).map(t => t && t.title).filter(Boolean).slice(0, 6).join(', ')].filter(Boolean).join(' — '),
   }));
 }
-async function searchPexels(query, key, n) {
+async function searchPexels(query, key, n, slotType) {
   if (!key) return [{ error: 'no_pexels_key' }];
   const url = 'https://api.pexels.com/v1/search?orientation=landscape&per_page=' + n +
     '&query=' + encodeURIComponent(query);
@@ -151,10 +191,61 @@ async function searchPexels(query, key, n) {
   // v1.1 #3: a bad key can still 200 — treat a missing photos array / error body as auth failure.
   if (j.error || !Array.isArray(j.photos)) return [{ error: 'pexels_bad_response (likely invalid key)' }];
   return j.photos.map(p => ({
-    provider: 'Pexels', url: (p.src && (p.src.large2x || p.src.large)), thumb: p.src && p.src.tiny,
+    provider: 'Pexels', url: (p.src && (p.src.large2x || p.src.large)),
+    // v1.4: hero = 16:9 server center crop of the original (src.tiny is pre-cropped 280×200
+    // and would double-crop); body figures = src.medium (aspect-preserved, h=350) uncropped.
+    thumb: p.src && (
+      slotType === 'hero'
+        ? (p.src.original ? p.src.original + '?auto=compress&cs=tinysrgb&fit=crop&w=480&h=270' : p.src.tiny)
+        : (p.src.medium || p.src.tiny)),
     photographer: p.photographer, photographer_url: p.photographer_url,
     credit: 'Photo by ' + p.photographer + ' on Pexels', download_location: null,
+    depicts: p.alt || '',   // v1.6: Pexels alt text, for caption↔image reconciliation
   }));
+}
+
+// v1.5: Wikimedia Commons provider (license-clear, attribution captured). Fills the
+// off-radar-subject gap Unsplash/Pexels miss — heritage sites, museums, regional food,
+// specific monuments. Keyless. Honors CC/PD licensing: every credit carries author + license.
+async function searchCommons(query, n, slotType) {
+  const BAD = /\.svg$|escut|coat of arms|\bmap\b|\bmapa\b|locator|diagram|\blogo\b|plànol|seal|blason/i;
+  const url = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*' +
+    '&generator=search&gsrnamespace=6&gsrlimit=' + (n * 2) +
+    '&gsrsearch=' + encodeURIComponent(query + ' filetype:bitmap') +   // exclude PDF/DjVu book scans
+    '&prop=imageinfo&iiprop=url|extmetadata|mime|size&iiurlwidth=520';
+  let j;
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': 'Treverra-image-sourcer/1.5 (editorial; license-clear search)' } });
+    if (!r.ok) return [];
+    j = await r.json();
+  } catch (_) { return []; }
+  const pages = (j && j.query && j.query.pages) ? Object.values(j.query.pages) : [];
+  pages.sort((a, b) => (a.index || 0) - (b.index || 0));
+  const out = []; const seen = new Set();
+  for (const p of pages) {
+    const ii = p.imageinfo && p.imageinfo[0]; if (!ii) continue;
+    if (!/^image\/(jpeg|png)/.test(ii.mime || '')) continue;   // no svg/gif/tiff
+    if ((ii.width || 0) < 800) continue;                         // usable resolution
+    if (BAD.test(p.title || '')) continue;                      // skip logos/maps/coats-of-arms
+    if (seen.has(ii.url)) continue; seen.add(ii.url);
+    const em = ii.extmetadata || {};
+    const artist = ((em.Artist && em.Artist.value) || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() || 'Unknown';
+    const license = (em.LicenseShortName && em.LicenseShortName.value) || (em.License && em.License.value) || 'see source';
+    out.push({
+      provider: 'Wikimedia Commons', url: ii.url, thumb: ii.thumburl || ii.url,
+      photographer: artist, photographer_url: ii.descriptionurl,
+      credit: artist + ' / Wikimedia Commons (' + license + ')',
+      license, download_location: null,
+      // v1.6: file title + object name + description, for caption↔image reconciliation
+      depicts: [
+        (p.title || '').replace(/^File:/, '').replace(/\.[a-z0-9]+$/i, '').replace(/_/g, ' '),
+        ((em.ObjectName && em.ObjectName.value) || '').replace(/<[^>]+>/g, '').trim(),
+        ((em.ImageDescription && em.ImageDescription.value) || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(),
+      ].filter(Boolean).join(' — '),
+    });
+    if (out.length >= n) break;
+  }
+  return out;
 }
 
 // v1.1 #4: standalone HTML contact sheet (thumbnails render in a real browser).
@@ -163,16 +254,24 @@ function writeContactSheet(file, draft, slots) {
   let h = '<!doctype html><meta charset="utf-8"><title>image candidates</title>' +
     '<style>body{font:14px system-ui;margin:24px;background:#0f1117;color:#e7e9ee}h2{margin:24px 0 6px}' +
     '.row{display:flex;gap:12px;flex-wrap:wrap}.c{width:240px;border:1px solid #2a2f3c;border-radius:10px;overflow:hidden;background:#171a23}' +
-    '.c img{width:100%;height:150px;object-fit:cover;display:block}.m{padding:8px 10px;font-size:12px}.m b{color:#6ea8fe}' +
-    'code{background:#262b38;padding:1px 5px;border-radius:4px;word-break:break-all}.q{color:#9aa3b2}</style>';
-  h += '<h1>Image candidates</h1><p class="q">' + esc(draft) + '</p>';
+    // v1.4: hero rows preview the site's 16:9 center cover crop; figure rows are uncropped
+    // (the site renders body Figures w-full h-auto — natural aspect).
+    '.c img{width:100%;display:block}.row.hero .c img{aspect-ratio:16/9;object-fit:cover}.row.figure .c img{height:auto}' +
+    '.m{padding:8px 10px;font-size:12px}.m b{color:#6ea8fe}' +
+    'code{background:#262b38;padding:1px 5px;border-radius:4px;word-break:break-all}.q{color:#9aa3b2}' +
+    'a{color:inherit}.m a{color:#9ecbff;text-decoration:none}.m a:hover{text-decoration:underline}</style>';
+  h += '<h1>Image candidates</h1><p class="q">' + esc(draft) +
+    '<br>hero: 16:9 center crop (desktop letterboxes wider, mobile near-square — keep the subject centered) · body figures: uncropped, as the post renders</p>';
   for (const s of slots) {
-    h += '<h2>' + esc(s.id) + '</h2><div class="q">query: <code>' + esc(s.query) + '</code> · alt: ' + esc(s.alt || '') + '</div><div class="row">';
+    h += '<h2>' + esc(s.id) + '</h2><div class="q">query: <code>' + esc(s.query) + '</code> · alt: ' + esc(s.alt || '') + '</div>' +
+      '<div class="row ' + (s.type === 'hero' ? 'hero' : 'figure') + '">';
     (s.candidates || []).forEach(c => {
       if (c.error) { h += '<div class="c"><div class="m">⚠ ' + esc(c.error) + '</div></div>'; return; }
-      h += '<div class="c"><img src="' + esc(c.thumb || c.url) + '" loading="lazy">' +
+      // v1.4.1: thumbnail + URL both link to the full-sized image (crops are previews only).
+      h += '<div class="c"><a href="' + esc(c.url) + '" target="_blank" rel="noopener"><img src="' + esc(c.thumb || c.url) + '" loading="lazy"></a>' +
         '<div class="m"><b>' + esc(c.provider) + ' #' + c.idx + '</b><br>' + esc(c.credit) +
-        '<br><code>' + esc(c.url) + '</code></div></div>';
+        (c.depicts ? '<br><span class="q">depicts: ' + esc(String(c.depicts).slice(0, 130)) + '</span>' : '') +
+        '<br><a href="' + esc(c.url) + '" target="_blank" rel="noopener"><code>' + esc(c.url) + '</code></a></div></div>';
     });
     h += '</div>';
   }
@@ -230,9 +329,52 @@ function reconcileReport(out) {
   return out.slice(0, start) + report + out.slice(end);
 }
 
+// v1.6: caption↔image reconciliation. The script can't see pixels, but it CAN read each
+// image's own metadata (Unsplash alt/desc/tags, Pexels alt, Commons title/object/description)
+// and flag when a caption asserts a named subject the chosen image's metadata doesn't support
+// (e.g. caption says "Freixenet" but the file is titled "...Vilarnau"). Detection only — the
+// rewrite stays an editorial step; this just surfaces the suspects so they don't ship mismatched.
+function foldText(s) {
+  return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+const ENTITY_STOP = new Set(('the a an this that these those it its is are was were be of in on at to from for by with and or but ' +
+  'day days one two three four five six seven you your we our most both each every here there then when where what why how ' +
+  'take see walk plan book buy ride visit around after before near between along only first last widest world ' +
+  'morning afternoon evening night today tomorrow yesterday note have has had will would can could').split(/\s+/));
+function captionEntities(caption) {
+  const toks = String(caption || '').split(/\s+/);
+  const ents = new Set(); let phrase = [];
+  const conn = new Set(['de', 'la', 'del', 'dels', 'les', 'el', 'i', "d'", "l'", 'da', 'do']);
+  const flush = () => { if (phrase.length >= 2) ents.add(foldText(phrase.join(' '))); phrase = []; };
+  for (const w of toks) {
+    const bare = w.replace(/[’'`].*$/, '').replace(/[^A-Za-zÀ-ÿ\-]/g, '');   // drop possessive 's + punctuation
+    const f = foldText(bare);
+    const isCap = /^[A-ZÀ-Ý][A-Za-zÀ-ÿ\-]{1,}$/.test(bare);
+    const isAcr = /^[A-ZÀ-Ý]{2,5}$/.test(bare);
+    const strong = (isCap || isAcr) && f.length >= 3 && !ENTITY_STOP.has(f);
+    const connector = conn.has(f);
+    if (strong) { phrase.push(bare); ents.add(f); }
+    else if (connector && phrase.length) { phrase.push(bare); }
+    else { flush(); }
+  }
+  flush();
+  return [...ents].filter(e => e && e.length >= 3);
+}
+// Returns {asserts:[...]} when the caption names a subject absent from the image metadata, else null.
+function reconcileCaption(caption, depicts, extra) {
+  const ents = captionEntities(caption);
+  if (!ents.length) return null;                       // caption asserts no named subject — nothing to check
+  const meta = foldText((depicts || '') + ' ' + (extra || ''));
+  if (!meta || meta.length < 3) return null;           // no image metadata — can't judge, skip (don't false-flag)
+  const matched = ents.some(e => meta.includes(e));
+  return matched ? null : { asserts: ents };
+}
+
 async function apply(raw, selections, draftPath, keys) {
-  let { fmRaw, body } = splitFrontmatter(raw);
+  let { fm, fmRaw, body } = splitFrontmatter(raw);
   const filled = [];
+  const review = [];   // v1.6: caption↔image mismatches
   const heroSel = selections.find(s => s.id === 'hero');
   if (heroSel) {
     fmRaw = setFm(fmRaw, 'hero_image_url', heroSel.url);
@@ -240,6 +382,11 @@ async function apply(raw, selections, draftPath, keys) {
     fmRaw = setFm(fmRaw, 'og_image_url', (ogSel ? ogSel.url : heroSel.url));
     fmRaw = setFm(fmRaw, 'hero_image_credit', heroSel.credit);
     if (heroSel.download_location) await pingUnsplash(heroSel.download_location, keys.unsplash);
+    if (heroSel.depicts) {
+      const cap = fmField(fm, 'hero_image_caption'); const alt = fmField(fm, 'hero_image_alt');
+      const r = reconcileCaption(cap || alt, heroSel.depicts);
+      if (r) review.push({ slot: 'hero', caption: cap || alt || '', image_depicts: heroSel.depicts, asserts: r.asserts });
+    }
     filled.push('hero');
   }
   let i = -1;
@@ -249,6 +396,12 @@ async function apply(raw, selections, draftPath, keys) {
     let t = tag.replace(/src\s*=\s*"TODO"/i, 'src="' + sel.url + '"')
                .replace(/credit\s*=\s*"Photo: TBD"/i, 'credit="' + sel.credit + '"');
     if (sel.download_location) pingUnsplash(sel.download_location, keys.unsplash);
+    if (sel.depicts) {
+      const cap = (tag.match(/caption\s*=\s*"([^"]*)"/i) || [, ''])[1];
+      const alt = (tag.match(/alt\s*=\s*"([^"]*)"/i) || [, ''])[1];
+      const r = reconcileCaption(cap || alt, sel.depicts);
+      if (r) review.push({ slot: 'figure-' + i, caption: cap || alt || '', image_depicts: sel.depicts, asserts: r.asserts });
+    }
     filled.push('figure-' + i);
     return t;
   });
@@ -263,8 +416,24 @@ async function apply(raw, selections, draftPath, keys) {
         ' slot(s); polisher report HUMAN ACTION REQUIRED block not matched — review manually. -->\n';
     }
   }
+  // v1.6: emit a CAPTION REVIEW block for any caption the chosen image's metadata doesn't support.
+  if (review.length) {
+    const date = new Date().toISOString().slice(0, 10);
+    let blk = '<!--\nCAPTION REVIEW (treverra-image-sourcer v1.6, ' + date + ') — ' + review.length +
+      ' caption(s) may not match the chosen image. Each was compared against the image’s own metadata; ' +
+      'rewrite so the caption is representative of the image actually used:\n';
+    for (const r of review) {
+      blk += '  - ' + r.slot + ': caption names [' + r.asserts.join(', ') + '] — not found in the image metadata\n' +
+        '      image depicts: "' + String(r.image_depicts || '').slice(0, 180) + '"\n' +
+        '      current caption: "' + String(r.caption || '').slice(0, 200) + '"\n';
+    }
+    blk += '(Heuristic on image metadata, not pixels — ignore any false positive.)\n-->\n';
+    const rep = out.match(/<!--\s*\r?\nPOLISHER REPORT[\s\S]*?-->\n?/);
+    if (rep) { const at = rep.index + rep[0].length; out = out.slice(0, at) + blk + out.slice(at); }
+    else { out += '\n' + blk; }
+  }
   fs.writeFileSync(draftPath, out);
-  return { filled, report_reconciled };
+  return { filled, report_reconciled, caption_review: review };
 }
 
 (async () => {
@@ -283,17 +452,20 @@ async function apply(raw, selections, draftPath, keys) {
   }
 
   if (!keys.unsplash && !keys.pexels) {
-    console.error('No API keys. Pass them inline (UNSPLASH_ACCESS_KEY=... PEXELS_API_KEY=... node source-images.js ...) or set IMAGE_SOURCER_ENV / place a .env beside the script.');
-    process.exit(1);
+    // v1.5: Wikimedia Commons is keyless, so the run can still proceed with Commons-only
+    // candidates (the right mode for off-radar destinations). Stock keys just add options.
+    console.error('Note: no Unsplash/Pexels keys — sourcing from Wikimedia Commons only. Pass UNSPLASH_ACCESS_KEY / PEXELS_API_KEY inline to add stock providers.');
   }
   let { city, slots } = collectSlots(raw, args);
   if (args.slot) slots = slots.filter(s => s.id === args.slot);
   for (const s of slots) {
-    const [u, p] = await Promise.all([
-      searchUnsplash(s.query, keys.unsplash, args.perProvider),
-      searchPexels(s.query, keys.pexels, args.perProvider),
+    const cq = buildCommonsQuery(s, args);   // v1.5: subject-phrase query for Commons
+    const [u, p, w] = await Promise.all([
+      searchUnsplash(s.query, keys.unsplash, args.perProvider, s.type),
+      searchPexels(s.query, keys.pexels, args.perProvider, s.type),
+      searchCommons(cq, args.perProvider, s.type),   // v1.5: license-clear fallback for off-radar subjects
     ]);
-    s.candidates = [...u, ...p].filter(c => c && (c.url || c.error)).map((c, i) => ({ idx: i, ...c }));
+    s.candidates = [...u, ...p, ...w].filter(c => c && (c.url || c.error)).map((c, i) => ({ idx: i, ...c }));
   }
   const sheet = args.contactSheet || path.join(path.dirname(draftPath), '_image-candidates.html');
   writeContactSheet(sheet, draftPath, slots);

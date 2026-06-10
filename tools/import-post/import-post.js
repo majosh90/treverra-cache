@@ -312,6 +312,7 @@ async function main() {
     title: fm.title,
     body_markdown: body,
     hero_image_url: fm.hero_image_url ?? null,
+    hero_image_alt: fm.hero_image_alt ?? null,
     meta_description: fm.meta_description,
     og_image_url: fm.og_image_url ?? fm.hero_image_url ?? null,
     tags,

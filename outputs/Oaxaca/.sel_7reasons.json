@@ -1,0 +1,58 @@
+[
+  {
+    "id": "hero",
+    "url": "https://images.pexels.com/photos/12709979/pexels-photo-12709979.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "credit": "Photo by Julio Maciel on Pexels",
+    "download_location": null,
+    "depicts": "Explore the ancient ruins of Monte Albán, showcasing stunning architecture and scenic views in Oaxaca, Mexico."
+  },
+  {
+    "id": "figure-0",
+    "url": "https://images.pexels.com/photos/8364557/pexels-photo-8364557.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "credit": "Photo by ELIZABETH MIRANDA on Pexels",
+    "download_location": null,
+    "depicts": "Close-up of sizzling meat and tortillas grilling on a barbecue, perfect for a delicious meal."
+  },
+  {
+    "id": "figure-1",
+    "url": "https://images.pexels.com/photos/27561362/pexels-photo-27561362.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "credit": "Photo by Ricardo Olvera on Pexels",
+    "download_location": null,
+    "depicts": "Stunning view of agave fields with mountains and clouds in Oaxaca, Mexico, at dawn."
+  },
+  {
+    "id": "figure-2",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Monte_Alban%2C_Main_Plaza%2C_Building_J%2C_and_the_North_Platform_%2820498776500%29.jpg",
+    "credit": "Arian Zwegers from Brussels, Belgium / Wikimedia Commons (CC BY 2.0)",
+    "download_location": null,
+    "depicts": "Monte Alban, Main Plaza, Building J, and the North Platform (20498776500) — Monte Alban, Main Plaza, Building J, and the North Platform (20498776500) — Monte Alban, Main Plaza, Building J (aka Observatory), and the North Platform, from the South Platform Monte Albán is a large pre-Columbian archaeological site in the southern Mexican state of Oaxaca. The site is located on a low mountainous range rising above the plain in the central section of the Valley of Oaxaca. The present-day state capital Oaxaca City is located approximately 9 km east of Monte Albán. The partially excavated civic-ceremonial center of the Monte Alban site is situated atop an artificially-leveled ridge, which with an elevation of about 1,940 m above mean sea level rises some 400 m from the valley floor, in an easily defensible location. In addition to the aforementioned monumental core, the site is characterized by several hundred artificial terraces, and a dozen clusters of mounded architecture covering the entire ridgeline and surrounding flanks. The archaeological ruins on the nearby Atzompa and El Gallo hills to the north are traditionally considered to be an integral part of the ancient city as well. Besides being one of the earliest cities of Mesoamerica, Monte Albán's importance stems also from its role as the pre-eminent Zapotec socio-political and economic center for close to a thousand years. Founded toward the end of the Middle Formative period at around 500 BC, by the Terminal Formative (ca.100 BC-AD 200) Monte Alban had become the capital of a large-scale expansionist polity that dominated much of the Oaxacan highlands and interacted with other Mesoamerican regional states such as Teotihuacan to the north. The city had lost its political pre-eminence by the end of the Late Classic (ca. AD 500-750) and soon thereafter was largely abandoned. Small-scale reoccupation, opportunistic reutilization of earlier structures and tombs, and ritual visitations marked the archaeological history of the site into the Colonial period. The monumental center of Monte Albán is the Main Plaza, which measures approximately 300 meters by 200 meters. The site's main civic-ceremonial and elite-residential structures are located around it or in its immediate vicinity. To the north and south the Main Plaza is delimited by large platforms accessible from the plaza via monumental staircases. On its eastern and western sides the plaza is similarly bounded by a number of smaller platform mounds on which stood temples and elite residences, as well as one of two ballcourts known to have existed at the site. A north-south spine of mounds occupies the center of the plaza and similarly served as platforms for ceremonial structures. Building J in the center of the Main Plaza is characterized by an unusual arrow-like shape and an orientation that differs from most other structures at the site. Inserted within the building walls are over 40 large carved slabs dating to Monte Albán II and depicting place-names, occasionally accompanied by additional writing and in many cases characterized by upside-down heads. Alfonso Caso was the first to identify these stones as \"conquest slabs\", likely listing places the Monte Albán elites claimed to have conquered and/or controlled. Some of the places listed on Building J slabs have been tentatively identified, and in one case (the Cañada de Cuicatlán region in northern Oaxaca) Zapotec conquest has been confirmed through archaeological survey and excavations. (source: en.wikipedia.org/wiki/Monte_Alb%C3%A1n)"
+  },
+  {
+    "id": "figure-3",
+    "url": "https://images.pexels.com/photos/35197098/pexels-photo-35197098.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "credit": "Photo by Cc Liu on Pexels",
+    "download_location": null,
+    "depicts": "Macro shot of a textured red and beige wool fabric, highlighting fabric texture and patterns."
+  },
+  {
+    "id": "figure-4",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Templo_de_Santo_Domingo_de_Guzm%C3%A1n-_2023.jpg",
+    "credit": "nan palmero / Wikimedia Commons (CC BY 2.0)",
+    "download_location": null,
+    "depicts": "Templo de Santo Domingo de Guzmán- 2023 — Templo de Santo Domingo de Guzmán- 2023 — Oaxaca de Juárez"
+  },
+  {
+    "id": "figure-5",
+    "url": "https://images.pexels.com/photos/14761790/pexels-photo-14761790.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "credit": "Photo by Kuiyibo Campos on Pexels",
+    "download_location": null,
+    "depicts": "Close-up view of an Aeromexico Connect aircraft during takeoff at airport runway."
+  },
+  {
+    "id": "figure-6",
+    "url": "https://images.pexels.com/photos/14288045/pexels-photo-14288045.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "credit": "Photo by Isai Matus on Pexels",
+    "download_location": null,
+    "depicts": "Vibrant Day of the Dead altar with candles and marigolds in Oaxaca, Mexico."
+  }
+]

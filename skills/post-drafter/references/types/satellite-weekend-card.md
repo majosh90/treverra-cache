@@ -20,7 +20,7 @@ A two-day-frame for a satellite town/city. **Capped at 2 nights** — never 3, s
 - 8–12 H3 anchors total across both days.
 - Each Day H2 opens with a 40-word answer block summarizing the day's shape.
 
-**Image markers:** one `hero_image_marker:` in frontmatter (no body hero figure); one `[IMAGE: section-break Day 1 — ...]` before the Day 1 H2 and one `[IMAGE: section-break Day 2 — ...]` before the Day 2 H2 (mirrors itinerary placement, capped at 2 day-images).
+**Image markers (v1.2.1 — raised density; satellite posts sell an excursion, so visuals carry the inspiration):** one `hero_image_marker:` in frontmatter (no body hero figure). Target **4–5 images total per post including the hero** → **3–4 body markers**: one `[IMAGE: section-break Day 1 — ...]` before the Day 1 H2 and one `[IMAGE: section-break Day 2 — ...]` before the Day 2 H2 (the ≥1-per-day floor), PLUS **1–2 additional `[IMAGE: item N — ...]` markers** under standout landmark/activity anchor H3s. Choose anchors with abundant license-clear stock on Unsplash/Pexels (monuments, old-town streetscapes, markets, signature dishes, castles); skip niche interiors, small museums, and specific named venues where stock is thin. Pull depictions from dossier §9 (required + recommended images) and honor the §9 avoid-list.
 
 FAQ count: 4–8 (frontmatter). v2.1.2: expanded from 4–6 per Rule B.
 
