@@ -1,0 +1,69 @@
+# kiwi-enricher v2.0 configuration.
+# Corridors (destinations) live in corridors.md — NOT here. This file holds
+# origins, the fan-out window math (Tier 1), the legacy cadence/window math
+# (Tier 2), and good-citizen knobs.
+
+# --- Tier 1: fan-out EU (daily, date-driven) ---
+fanout:
+  anchor: "2026-06-12"   # first scheduled run (cycle day 0) — set 2026-06-11 at go-live
+  cycle_len: 20
+  start_offset_days: 14
+  window_width_days: 7
+  flex: 3
+  origins_iata: [JFK, LAX, ORD, EWR, BOS, MIA, SFO, ATL, LGA, DFW, MDW, DEN, SEA, IAD, YUL]
+  ramp_days_8_origins: 2     # for (today-anchor) in [0, this): use only the first 8 origins_iata
+  ttl_gate_days: 21
+
+# --- Tier 2 (legacy sweep): origin cities (flyFrom). ---
+# v1.4 merge semantics keep cross-origin results coexisting in one cache row.
+origins:
+  - "New York"
+  - "Los Angeles"
+
+# Per-origin IATA gate used by process_kiwi.py's origin-region filter (Tier 2). Only
+# itineraries whose flyFrom IATA is in the active origins' union survive.
+# (Mirrors the runbook's operator-supplied `origins` manifest field.)
+origin_iatas:
+  "New York":    ["JFK", "EWR", "LGA"]
+  "Los Angeles": ["LAX", "BUR", "ONT", "SNA", "LGB"]
+
+# Short code per Tier 2 origin — used for run-dir names and manifest prefixes
+# (e.g. nyc_<dest>, lax_<dest>). Each origin gets its own out-dir so the
+# per-destination upsert_<dest>.sql files never collide across origins.
+origin_codes:
+  "New York":    "nyc"
+  "Los Angeles": "lax"
+
+# --- Tier 2 self-gate / cadence ---
+cadence_days: 10          # refresh a Tier 2 corridor only if its newest cache row is >= this stale
+
+# --- Tier 2 window math (matches skill runbook §Step 2) ---
+target_offset_days: 56    # T = today + 56d
+target_floor_days: 30     # hard floor: T is never closer than today + 30d
+window_half_days: 7       # window = [T-7, T+7]  → 15-day cache row
+call_center_offsets: [-5, 0, 5]   # 3 calls per Tier 2 corridor, centered at T-5 / T / T+5
+flex: 3                   # departureDateFlexRange (0–3) — shared by both tiers
+
+# --- Kiwi call params ---
+curr: "USD"
+sort: "price"
+
+# --- Good-citizen policy (PRD §5) ---
+concurrency: 1            # global: 1 — reported Kiwi limit is 1 req/sec
+jitter_seconds: [1.0, 2.0]   # random pause between calls
+max_retries: 3
+timeout_seconds: 30
+consecutive_failure_abort: 3  # abort the whole run after N consecutive call failures
+
+# --- Cache row defaults ---
+trip_type: "one_way"
+default_region: "north_america"   # also writes the NULL→'all' row (see process_kiwi.py)
+
+# --- Organic demand (deferred, unrelated to the Tier 2 legacy sweep above) ---
+tier2_organic:
+  enabled: false
+  lookback_days: 30
+  top_k: 10
+
+# --- Hard guard: dev only. The upsert refuses any non-dev project ref. ---
+dev_project_ref: "cxqcdjbuxetwecztmkxe"

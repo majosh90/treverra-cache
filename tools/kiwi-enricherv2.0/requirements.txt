@@ -1,0 +1,7 @@
+# kiwi-enricher runtime dependencies.
+#
+# The MCP client (mcp_client.py) is intentionally STDLIB-ONLY (urllib) so the
+# --selftest and live Kiwi calls run with zero pip installs. The deps below are
+# only needed for config parsing (M2) and the Supabase upsert (M3+).
+PyYAML>=6.0
+psycopg2-binary>=2.9

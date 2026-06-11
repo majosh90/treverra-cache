@@ -1,11 +1,17 @@
 name: kiwi-enricher
 
-# Deterministic, zero-token refresh of treverra-DEV's search_cache.
-# Daily self-gated cron: every run refreshes only corridors whose newest
-# north_america cache row is >= cadence_days (10) stale, so the effective
-# per-corridor cadence is exactly 10 days. A failed run self-heals tomorrow.
+# Deterministic, zero-token refresh of treverra-DEV's search_cache (v2.0).
+# Daily cron, two phases per run:
+#   Phase A — fan-out (Tier 1 EU corridors): EVERY run, date-driven — one
+#             anchor-indexed 7-day window per day, 1 call per (origin IATA ×
+#             corridor); a 20-day cycle tiles 140 departure days.
+#   Phase B — legacy self-gated sweep (Tier 2): refreshes only corridors whose
+#             newest north_america cache row is >= cadence_days (10) stale, so
+#             the effective Tier 2 cadence is exactly 10 days. A failed run
+#             self-heals tomorrow.
 #
-# HARD GUARD: writes target treverra-dev (cxqcdjbuxetwecztmkxe) only. Never prod.
+# HARD GUARD (unchanged): writes target treverra-dev (cxqcdjbuxetwecztmkxe)
+# only. Never prod.
 
 on:
   schedule:
@@ -14,7 +20,7 @@ on:
   workflow_dispatch:
     inputs:
       corridor:
-        description: "Single corridor IATA to run (blank = full self-gated sweep)"
+        description: "Single corridor IATA to run (Tier 1 → fan-out, Tier 2 → legacy; blank = full run)"
         required: false
         default: ""
 
@@ -32,7 +38,7 @@ jobs:
     timeout-minutes: 60
     defaults:
       run:
-        working-directory: tools/kiwi-enricher
+        working-directory: tools/kiwi-enricherv2.0
     steps:
       - uses: actions/checkout@v4
 
@@ -54,7 +60,7 @@ jobs:
             echo "::notice::Manual single-corridor run: $CORRIDOR"
             python -m kiwi_enricher.orchestrate --corridor "$CORRIDOR" --execute
           else
-            echo "::notice::Self-gated sweep"
+            echo "::notice::Full run (fan-out + self-gated legacy sweep)"
             python -m kiwi_enricher.orchestrate --execute
           fi
 
@@ -76,7 +82,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: kiwi-enricher-runlog
-          path: tools/kiwi-enricher/runs.log
+          path: tools/kiwi-enricherv2.0/runs.log
           if-no-files-found: ignore
           retention-days: 30
 
@@ -85,12 +91,12 @@ jobs:
         continue-on-error: true
         run: |
           cd "$GITHUB_WORKSPACE"
-          if git diff --quiet -- tools/kiwi-enricher/runs.log; then
+          if git diff --quiet -- tools/kiwi-enricherv2.0/runs.log; then
             echo "runs.log unchanged — nothing to commit"
             exit 0
           fi
           git config user.name  "kiwi-enricher-bot"
           git config user.email "kiwi-enricher-bot@users.noreply.github.com"
-          git add tools/kiwi-enricher/runs.log
+          git add tools/kiwi-enricherv2.0/runs.log
           git commit -m "chore(kiwi-enricher): append run ledger [skip ci]"
           git push

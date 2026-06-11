@@ -1,0 +1,18 @@
+# Secrets — never commit. Service-role keys live here locally.
+.env
+.env.*
+!.env.example
+
+# Run artifacts (raw Kiwi responses, emitted SQL, per-corridor JSON, manifests)
+results/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# NOTE: runs.log IS tracked on purpose (the run ledger, one line per run).
