@@ -6,7 +6,7 @@ and hardens it for an unattended cron service against a free, unversioned,
 v0.0.1 public server. No third-party deps — uses urllib so `--selftest` and live
 Kiwi calls run with zero pip installs.
 
-Protocol (streamable HTTP / JSON-RPC over POST https://mcp.kiwi.com/mcp):
+Protocol (streamable HTTP / JSON-RPC over POST https://mcp.kiwi.com):
   initialize  → capture Mcp-Session-Id response header (sent on every later call)
   notifications/initialized
   tools/list  → contract check (pin search-flight inputSchema hash; abort on drift)
@@ -37,7 +37,7 @@ import time
 import urllib.error
 import urllib.request
 
-DEFAULT_ENDPOINT = "https://mcp.kiwi.com/mcp"
+DEFAULT_ENDPOINT = "https://mcp.kiwi.com"
 SEARCH_FLIGHT_TOOL = "search-flight"
 CLIENT_NAME = "kiwi-enricher"
 CLIENT_VERSION = "1.0.0"
