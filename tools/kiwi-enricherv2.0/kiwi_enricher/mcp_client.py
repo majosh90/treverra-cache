@@ -38,15 +38,19 @@ import urllib.error
 import urllib.request
 
 DEFAULT_ENDPOINT = "https://mcp.kiwi.com"
-SEARCH_FLIGHT_TOOL = "search-flight"
+# 2026-06-30: Kiwi migrated the public MCP server from the flat `search-flight`
+# tool to the nested `search-flights-structured` tool (new name, new input schema,
+# new response shape). See process_kiwi.py for the matching payload remap.
+SEARCH_FLIGHT_TOOL = "search-flights-structured"
 CLIENT_NAME = "kiwi-enricher"
 CLIENT_VERSION = "1.0.0"
 PROTOCOL_VERSION = "2025-03-26"
 
-# Pinned sha256 of search-flight's inputSchema (canonical json, sort_keys).
-# Captured live 2026-06-04 via `python -m kiwi_enricher.mcp_client --print-contract`.
-# On drift (schema changed) the run aborts before any calls — human review.
-PINNED_SCHEMA_HASH = "990e2fdd4a9d112dd682ee5a585c21e17c25caed4a4347ea256063a17f903013"
+# Pinned sha256 of the tool's inputSchema (canonical json, sort_keys).
+# Re-pinned 2026-06-30 for search-flights-structured after a clean live selftest
+# (server kiwicom-flight-search v1.15.0). On drift the run aborts before any calls
+# — re-pin via `python -m kiwi_enricher.mcp_client --print-contract`.
+PINNED_SCHEMA_HASH = "a20bab5fbba210e1a3f17927b81726e0b9629178a467073e7e567e0662ddf8b8"
 
 # Substrings that signal an expired/invalid session (→ re-initialize and replay).
 _SESSION_ERROR_HINTS = ("session", "mcp-session-id", "session id", "no valid session")
@@ -307,13 +311,14 @@ class KiwiMCPClient:
         """departure_date: a datetime.date OR an already-formatted dd/mm/yyyy str."""
         if isinstance(departure_date, datetime.date):
             departure_date = format_kiwi_date(departure_date)
+        # search-flights-structured schema (2026-06-30): departureDateFlexDays
+        # replaces departureDateFlexRange, currency replaces curr, sort is gone.
         args = {
             "flyFrom": fly_from,
             "flyTo": fly_to,
             "departureDate": departure_date,
-            "departureDateFlexRange": flex,
-            "curr": curr,
-            "sort": sort,
+            "departureDateFlexDays": flex,
+            "currency": curr,
         }
         return self.call_tool(SEARCH_FLIGHT_TOOL, args)
 

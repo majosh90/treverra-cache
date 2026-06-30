@@ -109,8 +109,32 @@ def iter_itineraries(obj):
 
 # --- Filters / normalization -----------------------------------------------
 
+# 2026-06-30: Kiwi's search-flights-structured tool nests leg fields under
+# `outbound` (from/to/departureTime/stops) and renames totalDuration*. These
+# accessors read the new shape first, then fall back to the legacy flat shape so
+# any older cached payloads still parse.
+
+def _outbound(itin):
+    """Outbound leg dict for the structured shape, or {} for the legacy flat shape."""
+    ob = itin.get("outbound")
+    return ob if isinstance(ob, dict) else {}
+
+
+def origin_of(itin):
+    """Origin IATA. Structured: outbound.from. Legacy: flyFrom."""
+    return _outbound(itin).get("from") or itin.get("flyFrom")
+
+
+def dest_of(itin):
+    """Destination IATA. Structured: outbound.to. Legacy: flyTo."""
+    return _outbound(itin).get("to") or itin.get("flyTo")
+
+
 def extract_depart_date(itin):
-    """Pull YYYY-MM-DD from departure.local (or fallback fields)."""
+    """Pull YYYY-MM-DD. Structured: outbound.departureTime (local ISO). Legacy: departure.local."""
+    dt = _outbound(itin).get("departureTime")
+    if dt:
+        return str(dt)[:10]
     dep = itin.get("departure")
     if isinstance(dep, dict):
         local = dep.get("local") or dep.get("utc")
@@ -125,21 +149,22 @@ def extract_depart_date(itin):
 
 
 def stops_of(itin):
-    """0 if `layovers` field is missing (Kiwi convention for direct), else len(layovers)."""
+    """Structured: outbound.stops (int). Legacy: len(layovers); missing = 0 (direct)."""
+    s = _outbound(itin).get("stops")
+    if isinstance(s, int):
+        return s
     lays = itin.get("layovers")
-    if lays is None:
-        return 0
     if isinstance(lays, list):
         return len(lays)
-    return 0  # treat malformed as 0; let the count filter catch it elsewhere
+    return 0  # treat missing/malformed as 0; let the count filter catch it elsewhere
 
 
 def to_normalized(itin):
     """Map one Kiwi itinerary dict → NormalizedResult dict per the canonical contract."""
-    secs = itin.get("totalDurationInSeconds") or 0
+    secs = itin.get("totalDurationSeconds") or itin.get("totalDurationInSeconds") or 0
     return {
-        "origin_iata":      itin.get("flyFrom"),
-        "destination_iata": itin.get("flyTo"),
+        "origin_iata":      origin_of(itin),
+        "destination_iata": dest_of(itin),
         "depart_date":      extract_depart_date(itin),
         "return_date":      None,
         "price":            itin.get("price"),
@@ -181,7 +206,7 @@ def process_destination(dest, files, origins, window_start, window_end):
             if stops_of(itin) > 1:
                 continue
             # Filter 5c: origin region gate (caller passes the allowed IATAs)
-            origin = itin.get("flyFrom")
+            origin = origin_of(itin)
             if origin not in origins_set:
                 continue
             # Filter 5b: date in window
