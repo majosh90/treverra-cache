@@ -43,6 +43,11 @@ DEFAULT_ENDPOINT = "https://mcp.kiwi.com"
 # 2026-07-01: Kiwi renamed that same tool back to `search-flight` — identical
 # schema (hash unchanged, still a20bab5f), only the registered name flipped.
 SEARCH_FLIGHT_TOOL = "search-flight"
+# Kiwi keeps relabeling this same flight-search tool. The contract gate anchors
+# on the pinned inputSchema hash (the stable part) and treats the name as just a
+# label, so a rename resolves automatically. These are the names seen so far; a
+# brand-new one still resolves via the schema hash and is logged for adding here.
+TOOL_NAME_ALIASES = {"search-flight", "search-flights-structured"}
 CLIENT_NAME = "kiwi-enricher"
 CLIENT_VERSION = "1.0.0"
 PROTOCOL_VERSION = "2025-03-26"
@@ -88,6 +93,7 @@ class KiwiMCPClient:
         self.backoff_cap = backoff_cap
         self.jitter_range = jitter_range
         self.session_id = None
+        self.tool_name = SEARCH_FLIGHT_TOOL  # live name resolved by check_contract()
         self._id = 0
         self._log = logger or (lambda msg: print(f"[mcp] {msg}", file=sys.stderr))
 
@@ -278,23 +284,60 @@ class KiwiMCPClient:
         return hashlib.sha256(canon.encode("utf-8")).hexdigest()
 
     def check_contract(self, tools, pinned=PINNED_SCHEMA_HASH):
-        """Return (hash, ok). ok is True/False, or None if not yet pinned.
+        """Resolve the flight-search tool and gate on its interface.
 
-        Raises ContractError if search-flight is missing or the hash drifted.
+        Anchors on the pinned inputSchema hash (the stable part) rather than the
+        tool's name, so a Kiwi rename resolves automatically as long as the tool
+        actually does the same thing. Falls back to known name aliases when there
+        is no pin (e.g. --print-contract). Sets self.tool_name to the live name so
+        tools/call uses the right label.
+
+        Returns (hash, ok): ok is True/False, or None if not yet pinned.
+        Raises ContractError if the tool's inputs genuinely changed or it's gone.
         """
-        tool = next((t for t in tools if t.get("name") == SEARCH_FLIGHT_TOOL), None)
+        have_pin = bool(pinned) and pinned != "__UNPINNED__"
+        tool = None
+        matched_by = None
+
+        # Primary: match by the pinned schema fingerprint — survives renames.
+        if have_pin:
+            candidates = [t for t in tools if self.schema_hash(t.get("inputSchema")) == pinned]
+            if len(candidates) > 1:
+                raise ContractError(
+                    f"ambiguous schema match: {len(candidates)} tools share pinned "
+                    f"hash {pinned} (saw: {[t.get('name') for t in tools]})"
+                )
+            if candidates:
+                tool, matched_by = candidates[0], "schema"
+
+        # Fallback: match by a known name alias (covers the unpinned path).
+        if tool is None:
+            tool = next((t for t in tools if t.get("name") in TOOL_NAME_ALIASES), None)
+            if tool is not None:
+                matched_by = "name"
+
         if tool is None:
             raise ContractError(
-                f"{SEARCH_FLIGHT_TOOL} missing from tools/list "
-                f"(saw: {[t.get('name') for t in tools]})"
+                f"flight-search tool not found — nothing matched pinned schema "
+                f"{pinned} or known names {sorted(TOOL_NAME_ALIASES)} "
+                f"(saw: {[t.get('name') for t in tools]}). "
+                "Kiwi changed the tool's inputs — human review before running."
             )
+
+        self.tool_name = tool.get("name")
         h = self.schema_hash(tool.get("inputSchema"))
-        if not pinned or pinned == "__UNPINNED__":
+        if not have_pin:
             return h, None
         if h != pinned:
+            # Only reachable via the name-alias fallback; the schema branch guarantees a match.
             raise ContractError(
-                f"{SEARCH_FLIGHT_TOOL} inputSchema drift: got {h}, pinned {pinned}. "
+                f"{self.tool_name} inputSchema drift: got {h}, pinned {pinned}. "
                 "Schema changed — human review before running."
+            )
+        if matched_by == "schema" and self.tool_name not in TOOL_NAME_ALIASES:
+            self._log(
+                f"tool renamed to '{self.tool_name}' (matched by pinned schema hash) "
+                f"— proceeding; consider adding it to TOOL_NAME_ALIASES."
             )
         return h, True
 
@@ -321,7 +364,7 @@ class KiwiMCPClient:
             "departureDateFlexDays": flex,
             "currency": curr,
         }
-        return self.call_tool(SEARCH_FLIGHT_TOOL, args)
+        return self.call_tool(self.tool_name, args)
 
     @staticmethod
     def _is_tool_error(result, text):

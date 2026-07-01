@@ -281,6 +281,7 @@ def fire_calls(cfg, window, specs, client_factory=None, flex=None):
         else:
             c.initialize()
             c.initialized()
+            c.tool_name = clients[0].tool_name  # reuse the name the contract gate resolved
         clients.append(c)
 
     pool = queue.Queue()
