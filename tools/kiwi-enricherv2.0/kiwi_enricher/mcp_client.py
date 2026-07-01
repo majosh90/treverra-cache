@@ -38,10 +38,11 @@ import urllib.error
 import urllib.request
 
 DEFAULT_ENDPOINT = "https://mcp.kiwi.com"
-# 2026-06-30: Kiwi migrated the public MCP server from the flat `search-flight`
-# tool to the nested `search-flight` tool (new name, new input schema,
-# new response shape). See process_kiwi.py for the matching payload remap.
-SEARCH_FLIGHT_TOOL = "search-flights-structured"
+# 2026-06-30: Kiwi migrated to the nested `search-flights-structured` tool
+# (new input schema, new response shape; see process_kiwi.py for the remap).
+# 2026-07-01: Kiwi renamed that same tool back to `search-flight` — identical
+# schema (hash unchanged, still a20bab5f), only the registered name flipped.
+SEARCH_FLIGHT_TOOL = "search-flight"
 CLIENT_NAME = "kiwi-enricher"
 CLIENT_VERSION = "1.0.0"
 PROTOCOL_VERSION = "2025-03-26"
