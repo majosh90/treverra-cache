@@ -39,7 +39,7 @@ import urllib.request
 
 DEFAULT_ENDPOINT = "https://mcp.kiwi.com"
 # 2026-06-30: Kiwi migrated the public MCP server from the flat `search-flight`
-# tool to the nested `search-flights-structured` tool (new name, new input schema,
+# tool to the nested `search-flight` tool (new name, new input schema,
 # new response shape). See process_kiwi.py for the matching payload remap.
 SEARCH_FLIGHT_TOOL = "search-flights-structured"
 CLIENT_NAME = "kiwi-enricher"
