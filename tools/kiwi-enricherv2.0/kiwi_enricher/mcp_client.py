@@ -56,7 +56,7 @@ PROTOCOL_VERSION = "2025-03-26"
 # Re-pinned 2026-06-30 for search-flights-structured after a clean live selftest
 # (server kiwicom-flight-search v1.15.0). On drift the run aborts before any calls
 # — re-pin via `python -m kiwi_enricher.mcp_client --print-contract`.
-PINNED_SCHEMA_HASH = "a20bab5fbba210e1a3f17927b81726e0b9629178a467073e7e567e0662ddf8b8"
+PINNED_SCHEMA_HASH = "b903440688d9b00e21302f13300319318a05c036ed4ca8545f1a7f36d45b661f"
 
 # Substrings that signal an expired/invalid session (→ re-initialize and replay).
 _SESSION_ERROR_HINTS = ("session", "mcp-session-id", "session id", "no valid session")
